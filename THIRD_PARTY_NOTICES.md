@@ -83,4 +83,4 @@ Each photograph below is cropped to a square and compressed. Modified copies rem
 
 ## Original assets
 
-The mascot artwork is the user-selected image preserved in design/brand/avatar-source.png. The avatar, home illustration and share card are resized exports of that same source. Interface icons and twelve category illustrations are created for this project. Legacy category illustrations are retained only for compatibility; current missing-photo entries show a neutral no-photo placeholder.
+The mascot artwork is the user-selected image preserved in design/brand/avatar-source.png. The avatar, home illustration and share card are resized exports of that same source. Interface icons and twelve category illustrations are created for this project. The legacy category illustration generator is retained for design reference outside the mini-program package; current missing-photo entries show a neutral no-photo placeholder.

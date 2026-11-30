@@ -5,7 +5,8 @@
   "description": "薛定谔的饭 · 原生微信小程序与同源浏览器预览",
   "scripts": {
     "dev": "node preview/server.mjs",
-    "assets": "node scripts/render-assets.mjs && node scripts/render-food.mjs",
+    "assets": "node scripts/render-assets.mjs && node scripts/check-package.mjs",
+    "check:package": "node scripts/check-package.mjs",
     "catalog:build": "node scripts/build-catalog.mjs",
     "catalog:fetch": "node scripts/fetch-catalog.mjs",
     "test": "node --test tests/*.test.cjs",

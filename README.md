@@ -62,7 +62,8 @@ npm run dev
 ```powershell
 npm test                 # 14 项原生模块加载、数据、迁移、偏好、饭库和记录检查
 npm run test:ui          # 先 npm run dev；检查双页与完整操作流程
-npm run assets           # 从选定原图导出品牌图片，并重建图标与兼容素材
+npm run assets           # 导出品牌图片和实际引用的图标，清理旧素材并检查包体积
+npm run check:package    # 检查源文件包预算与未引用图片，报告本地图片总量建议
 npm run catalog:build    # 用已保存的快照重新整理基础库，离线可执行
 npm run catalog:fetch    # 联网获取指定提交的原始菜谱及 MIT 许可
 ```
@@ -70,6 +71,8 @@ npm run catalog:fetch    # 联网获取指定提交的原始菜谱及 MIT 许可
 界面检查使用 Playwright；需要时运行 `npx playwright install chromium`，或用 `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` 指定浏览器。照片已包含在项目中；按已核对的来源重新下载和处理时执行 `node scripts/fetch-photos.mjs`、`python scripts/prepare-photos.py`，后者使用 Pillow。
 
 品牌原图保存在 `design/brand/avatar-source.png`，使用用户最终选定的戴眼镜猫咪与量子饭盒图。`npm run assets` 使用 sharp 从原图导出后台上传头像 `design/brand/wechat-avatar.png`（512 × 512）、小程序和网页品牌图标、首页形象及好友分享卡片。原图不进入小程序包；包内图片经过压缩，重建素材不会恢复旧版矢量猫。
+
+包内仅保留实际引用的界面图标和菜品实拍，源文件包预算为 1.5MB。250 张菜品照片保持本地加载，因此图片总量仍高于代码质量检查的 200KB 优化建议；该建议与上传大小硬限制分别处理，编译后的实际体积以微信开发者工具为准。旧分类插画可手动执行 `node scripts/render-food.mjs` 导出至 `output/legacy-food/`，不会重新进入小程序代码包。
 
 ```text
 miniprogram/               原生入口、双页界面、业务逻辑、本地数据和素材

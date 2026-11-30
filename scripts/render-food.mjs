@@ -1,6 +1,7 @@
 import { Resvg } from '@resvg/resvg-js';
 import { mkdir, writeFile } from 'node:fs/promises';
-const assets = new URL('../miniprogram/assets/', import.meta.url);
+// Archive-only generator: these illustrations are not used as dish photos.
+const assets = new URL('../output/legacy-food/', import.meta.url);
 await mkdir(new URL('food/', assets), { recursive: true });
 
 const ink = '#2A2520';
@@ -119,4 +120,4 @@ for (const [name, body] of Object.entries(art)) {
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="540" height="390" viewBox="0 0 360 260">${body}</svg>`;
   await writeFile(new URL(`food/${name}.png`, assets), new Resvg(svg).render().asPng());
 }
-console.log('Rendered 12 legacy food category illustrations. Brand artwork is exported by render-assets.mjs.');
+console.log('Rendered 12 legacy food category illustrations outside the mini-program package.');

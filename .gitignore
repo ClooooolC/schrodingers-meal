@@ -2,6 +2,7 @@ node_modules/
 project.private.config.json
 test-results/
 output/imagegen/
+output/legacy-food/
 .DS_Store
 data-sources/photo-originals/
 data-sources/recipe-cache/
