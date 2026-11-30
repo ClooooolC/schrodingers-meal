@@ -51,11 +51,11 @@ npm run dev
 ## 微信开发者工具
 
 1. 在 [微信开发者工具](https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html) 导入本仓库根目录。
-2. `project.config.json` 已设置 `miniprogramRoot: "miniprogram/"`。当前为 `touristappid`；真机预览和上传时换成你的 AppID。
+2. `project.config.json` 已设置 `miniprogramRoot: "miniprogram/"`，并配置正式 AppID `wx9d587153dd7a80a3`。使用该小程序管理员或具有开发权限的微信账号登录开发者工具。
 3. 普通小程序编译即可，不需要云开发、构建 npm 或启动预览服务器。原生资源与基础库已包含在项目中。
 4. 正式提审前仍须微信开发者工具编译及 iOS/Android 真机验收。流程见 [发布准备](docs/RELEASE.md)。
 
-浏览器预览是开发辅助环境，不等同于微信编译器。本版已通过业务和浏览器操作检查，尚未使用正式 AppID 编译、真机验证、上传或发布。
+浏览器预览是开发辅助环境，不等同于微信编译器。本版已通过业务和浏览器操作检查，已配置正式 AppID，尚未完成微信开发者工具编译、真机验证、上传或发布。
 
 ## 开发与检查
 

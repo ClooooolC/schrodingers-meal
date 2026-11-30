@@ -2,7 +2,7 @@
   "description": "薛定谔的饭 · 把今天吃什么交给一点点随机",
   "miniprogramRoot": "miniprogram/",
   "compileType": "miniprogram",
-  "appid": "touristappid",
+  "appid": "wx9d587153dd7a80a3",
   "projectname": "schrodingers-meal",
   "setting": {
     "es6": true,
