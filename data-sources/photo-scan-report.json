@@ -1,0 +1,114 @@
+{
+  "recipesChecked": 328,
+  "candidates": 129,
+  "failures": [
+    {
+      "name": "炒茄子",
+      "error": "fetch failed"
+    },
+    {
+      "name": "炒滑蛋",
+      "error": "fetch failed"
+    },
+    {
+      "name": "虎皮青椒",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "清炒花菜",
+      "error": "fetch failed"
+    },
+    {
+      "name": "干煸仔鸡",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "回锅肉",
+      "error": "fetch failed"
+    },
+    {
+      "name": "桂林十八酿",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "老式锅包肉",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "老妈蹄花",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "田螺酿",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "小炒鸡肝",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "柱候牛腩",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "小龙虾",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "油焖大虾",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "河南蒸面条",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "火腿饭团",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "日式肥牛丼饭",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "番茄牛肉蛋花汤",
+      "error": "fetch failed"
+    },
+    {
+      "name": "奇异果菠菜特调",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "酸梅汤",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "魔芋蛋糕",
+      "error": "fetch failed"
+    },
+    {
+      "name": "反沙芋头",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "咖啡椰奶冻",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "玛格丽特饼干",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "无厨师机蜂蜜面包",
+      "error": "fetch failed"
+    },
+    {
+      "name": "戚风蛋糕",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "name": "酸奶意式奶冻",
+      "error": "The operation was aborted due to timeout"
+    }
+  ]
+}

@@ -1,0 +1,1015 @@
+{
+  "reviewed": 144,
+  "added": 132,
+  "totalApproved": 250,
+  "decisions": [
+    {
+      "name": "照烧鸡腿饭",
+      "sourcePage": "https://icook.tw/recipes/447830",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/447830/19393ab7d7fb9244.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "滑蛋牛肉饭",
+      "sourcePage": "https://icook.tw/recipes/286786",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/286786/02fe5eea5ae43824.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "番茄鸡蛋面",
+      "sourcePage": "https://icook.tw/recipes/462681",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/462681/76ee96d930a2980d.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "蔬菜鸡肉卷",
+      "sourcePage": "https://icook.tw/recipes/463141",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/463141/fea4585aa7d9875a.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "香菇鸡肉粥",
+      "sourcePage": "https://icook.tw/recipes/479972",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/479972/be0ab74e4b1de57c.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "西芹炒虾仁",
+      "sourcePage": "https://icook.tw/recipes/160505",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/160505/0879b907a59b48b0.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "鸡肉藜麦饭",
+      "sourcePage": "https://icook.tw/recipes/247734",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/247734/5035c59f9a84f5df.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "鸡蛋豆腐煲",
+      "sourcePage": "https://icook.tw/recipes/386427",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/386427/9c05b5baa8847121.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "韭菜猪肉水饺",
+      "sourcePage": "https://icook.tw/recipes/447933",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/447933/c0f400dbd0d6366c.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "红烧牛肉面",
+      "sourcePage": "https://icook.tw/recipes/495645",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/495645/5eed6886732d9681.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "家常豆腐",
+      "sourcePage": "https://icook.tw/recipes/486389",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/486389/c0b9d0c1c51d3008.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "豆角焖面",
+      "sourcePage": "https://icook.tw/recipes/210119",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/210119/ae2183bc9822eda3.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "海带豆腐味噌汤",
+      "sourcePage": "https://icook.tw/recipes/424858",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/424858/c969a832f67eb0b2.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "莓果燕麦杯",
+      "sourcePage": "https://icook.tw/recipes/367149",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/367149/8d80780c9bbff246.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "清蒸鱼",
+      "sourcePage": "https://icook.tw/recipes/491805",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/491805/b48d15dec2e3e9b0.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "冬瓜汤",
+      "sourcePage": "https://icook.tw/recipes/495114",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/495114/95c94f191fb0c44a.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "蒸南瓜",
+      "sourcePage": "https://icook.tw/recipes/470568",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/470568/51383bfda62dd542.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "蒜蓉蒸娃娃菜",
+      "sourcePage": "https://icook.tw/recipes/183119",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/183119/096bb2c10239b105.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "盐水虾",
+      "sourcePage": "https://icook.tw/recipes/456729",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/456729/2e22b283fe48d1df.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "卤牛肉",
+      "sourcePage": "https://icook.tw/recipes/483993",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/483993/b5d6177c1cb86214.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "鸡胸肉饼",
+      "sourcePage": "https://icook.tw/recipes/436968",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/436968/3b77a83850082ca8.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "牛肉豆腐煲",
+      "sourcePage": "https://icook.tw/recipes/495794",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/495794/1379ad3db54c661b.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "葱爆羊肉",
+      "sourcePage": "https://icook.tw/recipes/486918",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/486918/d3d9fcdb08ffe489.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "香煎三文鱼",
+      "sourcePage": "https://icook.tw/recipes/424131",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/424131/f8bf2c2b28c09ca9.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "家常炒饼",
+      "sourcePage": "https://icook.tw/recipes/293000",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/293000/4db834a8550cc68d.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "牛肉炒河粉",
+      "sourcePage": "https://icook.tw/recipes/475026",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/475026/139bfc2868cb7d2c.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "红烧鸡块",
+      "sourcePage": "https://icook.tw/recipes/178994",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/178994/bf160efd98cb9f91.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "鱼香豆腐",
+      "sourcePage": "https://icook.tw/recipes/449559",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/449559/b8e6acffbd9ab222.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "香辣虾",
+      "sourcePage": "https://icook.tw/recipes/456275",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/456275/0f55be29e2bdee37.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "杂粮饭",
+      "sourcePage": "https://icook.tw/recipes/167787",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/167787/1f2c12b672ca4603.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "冰糖银耳莲子羹",
+      "sourcePage": "https://icook.tw/recipes/281417",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/281417/d154bb16670d7e79.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "红豆薏米粥",
+      "sourcePage": "https://icook.tw/recipes/404466",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/404466/4e8d935987ac585c.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "核桃芝麻糊",
+      "sourcePage": "https://icook.tw/recipes/340352",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/340352/bdf9b65f32d8a34a.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "蔬果沙拉",
+      "sourcePage": "https://icook.tw/recipes/411606",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/411606/75b9890e9bb03e5f.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "蒸三文鱼",
+      "sourcePage": "https://icook.tw/recipes/485056",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/485056/fac341d3edb31c5d.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "清蒸豆腐",
+      "sourcePage": "https://icook.tw/recipes/435697",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/435697/cb7dacf5575f5f4e.jpg",
+      "approved": false,
+      "reason": "Preparation stage, empty frame, screenshot, obscuring text or nonmatching food"
+    },
+    {
+      "name": "杂粮粥",
+      "sourcePage": "https://icook.tw/recipes/217547",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/217547/72e49a259d8fc160.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "凉拌鸡胸",
+      "sourcePage": "https://icook.tw/recipes/493015",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/493015/25b866ed36355a04.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "上汤菠菜",
+      "sourcePage": "https://icook.tw/recipes/364646",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/364646/ba1b23ab1b137393.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "蒸蛋羹",
+      "sourcePage": "https://icook.tw/recipes/408099",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/408099/ebb2fa9d674a6953.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "虾仁滑蛋",
+      "sourcePage": "https://icook.tw/recipes/427714",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/427714/ebea717afe9f20fa.jpg",
+      "approved": false,
+      "reason": "Preparation stage, empty frame, screenshot, obscuring text or nonmatching food"
+    },
+    {
+      "name": "孜然牛肉",
+      "sourcePage": "https://icook.tw/recipes/390040",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/390040/c4ea9fca31eff43a.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "牛肉丸汤",
+      "sourcePage": "https://icook.tw/recipes/488187",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/488187/44cca26a6fefad25.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "红烧排骨",
+      "sourcePage": "https://icook.tw/recipes/490727",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/490727/cd3b305c038871bf.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "青椒炒蛋",
+      "sourcePage": "https://icook.tw/recipes/485338",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/485338/29b8ed40836eebc4.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "蒜香排骨",
+      "sourcePage": "https://icook.tw/recipes/461969",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/461969/e6d3c53a3ec06afa.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "酱爆鸡丁",
+      "sourcePage": "https://icook.tw/recipes/423091",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/423091/8086806a8fd9b80c.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "土豆烧肉",
+      "sourcePage": "https://icook.tw/recipes/424636",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/424636/2e3b6f746b57524a.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "冬瓜烧肉",
+      "sourcePage": "https://icook.tw/recipes/491645",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/491645/66bf2bf8c0b56305.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "秋葵蒸蛋",
+      "sourcePage": "https://icook.tw/recipes/476663",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/476663/4d4981b0d216fc95.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "菌菇豆腐汤",
+      "sourcePage": "https://icook.tw/recipes/460270",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/460270/5c5f14d933a6b835.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "红枣枸杞鸡汤",
+      "sourcePage": "https://icook.tw/recipes/431878",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/431878/87e7a580a7720452.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "清蒸鸡胸肉",
+      "sourcePage": "https://icook.tw/recipes/433998",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/433998/df3aedc29f5040c0.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "清蒸鳕鱼",
+      "sourcePage": "https://icook.tw/recipes/483625",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/483625/a9f9d6e8460dbc6e.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "虾仁蒸豆腐",
+      "sourcePage": "https://icook.tw/recipes/485125",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/485125/c271b09adb7989fd.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "白灼芥兰",
+      "sourcePage": "https://icook.tw/recipes/232743",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/232743/b15d725d371e914e.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "白灼鱿鱼",
+      "sourcePage": "https://icook.tw/recipes/415621",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/415621/385dec40fdf31f26.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "凉拌海带丝",
+      "sourcePage": "https://icook.tw/recipes/481185",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/481185/7f994c8313c23a2e.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "凉拌藕片",
+      "sourcePage": "https://icook.tw/recipes/167468",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/167468/dbd486e59b538632.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "冬瓜薏米汤",
+      "sourcePage": "https://icook.tw/recipes/296799",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/296799/b39fd60a7eaded18.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "香菇豆腐汤",
+      "sourcePage": "https://icook.tw/recipes/394505",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/394505/34e586913935d526.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "芦笋炒虾仁",
+      "sourcePage": "https://icook.tw/recipes/495411",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/495411/4cf537047802eb12.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "西芹百合",
+      "sourcePage": "https://icook.tw/recipes/408978",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/408978/e0fcfa44ca5e1d3d.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "香菇炒青菜",
+      "sourcePage": "https://icook.tw/recipes/433236",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/433236/8faf60722883d069.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "鸡肉丸子汤",
+      "sourcePage": "https://icook.tw/recipes/335545",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/335545/da062f56c74eadfb.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "牛肉粉丝煲",
+      "sourcePage": "https://icook.tw/recipes/371476",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/371476/34acabd902117578.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "照烧鸡胸",
+      "sourcePage": "https://icook.tw/recipes/496416",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/496416/55b7cd39b33996c5.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "清蒸石斑",
+      "sourcePage": "https://icook.tw/recipes/400051",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/400051/fb63ce963962fcf8.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "牛肉糙米饭",
+      "sourcePage": "https://icook.tw/recipes/403236",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/403236/1c9f90c2910d0d93.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "丝瓜炒蛋",
+      "sourcePage": "https://icook.tw/recipes/479469",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/479469/e5e4e7821b4fea39.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "白菜炖粉条",
+      "sourcePage": "https://icook.tw/recipes/357443",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/357443/2518c275c07547d3.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "凉拌三丝",
+      "sourcePage": "https://icook.tw/recipes/476737",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/476737/642056d1cf4aacc8.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "凉拌菠菜",
+      "sourcePage": "https://icook.tw/recipes/488539",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/488539/5929bf668f9f6640.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "丝瓜虾仁汤",
+      "sourcePage": "https://icook.tw/recipes/415184",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/415184/fd85e1e7cc5f2f98.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "蛤蜊豆腐汤",
+      "sourcePage": "https://icook.tw/recipes/486396",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/486396/0b5b9fc064f9d4cd.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "土豆豆角焖饭",
+      "sourcePage": "https://icook.tw/recipes/459543",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/459543/275992b1150c0904.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "韭菜鸡蛋水饺",
+      "sourcePage": "https://icook.tw/recipes/441280",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/441280/9f5acbacfd82a2f8.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "香蕉牛奶燕麦粥",
+      "sourcePage": "https://icook.tw/recipes/376638",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/376638/e559e5fdcdbbd073.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "燕麦糙米饭",
+      "sourcePage": "https://icook.tw/recipes/153403",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/153403/87866f991049bf41.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "银耳百合羹",
+      "sourcePage": "https://icook.tw/recipes/271376",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/271376/6e4fbab0b77c6c22.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "山药红枣粥",
+      "sourcePage": "https://icook.tw/recipes/230522",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/230522/e64d272c53cd6f5b.jpg",
+      "approved": false,
+      "reason": "Preparation stage, empty frame, screenshot, obscuring text or nonmatching food"
+    },
+    {
+      "name": "隔夜燕麦杯",
+      "sourcePage": "https://icook.tw/recipes/298911",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/298911/1939639cacf6564d.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "虾仁蒸蛋",
+      "sourcePage": "https://icook.tw/recipes/483392",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/483392/21260f048d10aae9.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "蛤蜊蒸蛋",
+      "sourcePage": "https://icook.tw/recipes/474418",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/474418/53d17424db218490.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "肉末蒸蛋",
+      "sourcePage": "https://icook.tw/recipes/474112",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/474112/86f98a066b5b2fbb.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "银耳莲子羹",
+      "sourcePage": "https://icook.tw/recipes/469388",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/469388/db941bfd5decd465.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "酸菜炖粉条",
+      "sourcePage": "https://icook.tw/recipes/468630",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/468630/d0e4b457f924cbf3.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "酱油炒饭",
+      "sourcePage": "https://icook.tw/recipes/452981",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/452981/5ef02b11583d57b1.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "油泼面",
+      "sourcePage": "https://icook.tw/recipes/437432",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/437432/035a4577227cd9c8.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "西红柿打卤面",
+      "sourcePage": "https://icook.tw/recipes/262832",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/262832/89e88d20362f2a90.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "阳春面",
+      "sourcePage": "https://icook.tw/recipes/470928",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/470928/0db2fd6703286e62.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "雪菜肉丝面",
+      "sourcePage": "https://icook.tw/recipes/422240",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/422240/526c8cf24a515003.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "葱油饼",
+      "sourcePage": "https://icook.tw/recipes/486602",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/486602/89c38fd9af4a04fa.jpg",
+      "approved": false,
+      "reason": "Preparation stage, empty frame, screenshot, obscuring text or nonmatching food"
+    },
+    {
+      "name": "猪肉白菜饺子",
+      "sourcePage": "https://icook.tw/recipes/460659",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/460659/5077822fedc19883.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "鲜肉馄饨",
+      "sourcePage": "https://icook.tw/recipes/456618",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/456618/f8b7e7ae6232f172.jpg",
+      "approved": false,
+      "reason": "Preparation stage, empty frame, screenshot, obscuring text or nonmatching food"
+    },
+    {
+      "name": "炒河粉",
+      "sourcePage": "https://icook.tw/recipes/480905",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/480905/780b7b4de26781f1.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "花卷",
+      "sourcePage": "https://icook.tw/recipes/490860",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/490860/2a9fb313a4979dcc.jpg",
+      "approved": false,
+      "reason": "Preparation stage, empty frame, screenshot, obscuring text or nonmatching food"
+    },
+    {
+      "name": "馒头",
+      "sourcePage": "https://icook.tw/recipes/495889",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/495889/bdcd1e084ac70fc5.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "手抓饼",
+      "sourcePage": "https://icook.tw/recipes/401682",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/401682/5c4b41bfaf668ee0.jpg",
+      "approved": false,
+      "reason": "Preparation stage, empty frame, screenshot, obscuring text or nonmatching food"
+    },
+    {
+      "name": "糯米饭团",
+      "sourcePage": "https://icook.tw/recipes/490850",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/490850/483ac3ce40e07bce.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "腊肠焖饭",
+      "sourcePage": "https://icook.tw/recipes/253784",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/253784/fa406d4f7816d444.jpg",
+      "approved": false,
+      "reason": "Preparation stage, empty frame, screenshot, obscuring text or nonmatching food"
+    },
+    {
+      "name": "排骨焖饭",
+      "sourcePage": "https://icook.tw/recipes/375959",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/375959/bc8abd7b407314a7.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "香菇鸡肉焖饭",
+      "sourcePage": "https://icook.tw/recipes/257935",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/257935/2cca7df63cc9c358.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "煎饼果子",
+      "sourcePage": "https://icook.tw/recipes/203274",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/203274/40816b8dc834bb51.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "烧麦",
+      "sourcePage": "https://icook.tw/recipes/274257",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/274257/ea4a0e825bf5bd7d.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "锅贴",
+      "sourcePage": "https://icook.tw/recipes/479415",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/479415/a7a656fbf138328a.jpg",
+      "approved": false,
+      "reason": "Preparation stage, empty frame, screenshot, obscuring text or nonmatching food"
+    },
+    {
+      "name": "生煎包",
+      "sourcePage": "https://icook.tw/recipes/405725",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/405725/6298c2ede358edd1.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "戚风蛋糕",
+      "sourcePage": "https://icook.tw/recipes/496112",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/496112/47a17dcdebdbf677.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "海绵蛋糕",
+      "sourcePage": "https://icook.tw/recipes/420253",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/420253/df8afdeb618b0fa1.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "磅蛋糕",
+      "sourcePage": "https://icook.tw/recipes/485011",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/485011/002b00f6eeef8114.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "纸杯蛋糕",
+      "sourcePage": "https://icook.tw/recipes/194256",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/194256/f4a8af2146a5afc3.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "巴斯克芝士蛋糕",
+      "sourcePage": "https://icook.tw/recipes/409818",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/409818/486fb7b8e4e5da30.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "古早味蛋糕",
+      "sourcePage": "https://icook.tw/recipes/474808",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/474808/3dc33e829d5457ae.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "红丝绒蛋糕",
+      "sourcePage": "https://icook.tw/recipes/425753",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/425753/29e28bb80f3f4393.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "熔岩巧克力蛋糕",
+      "sourcePage": "https://icook.tw/recipes/479024",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/479024/9a2cdcbe5b9f56a9.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "枣糕",
+      "sourcePage": "https://icook.tw/recipes/472477",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/472477/5893c3292f90a039.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "全麦吐司",
+      "sourcePage": "https://icook.tw/recipes/494579",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/494579/765561ebe348cbe8.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "北海道牛奶吐司",
+      "sourcePage": "https://icook.tw/recipes/194462",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/194462/b461180c258ab2ba.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "贝果",
+      "sourcePage": "https://icook.tw/recipes/479801",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/479801/4f4a63b07804faa5.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "乡村欧包",
+      "sourcePage": "https://icook.tw/recipes/480721",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/480721/313c92417799e2ba.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "可颂",
+      "sourcePage": "https://icook.tw/recipes/491519",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/491519/a4f929bafff791a4.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "肉夹馍",
+      "sourcePage": "https://icook.tw/recipes/454674",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/454674/f06f1e9e47b0ce68.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "驴打滚",
+      "sourcePage": "https://icook.tw/recipes/450629",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/450629/b75377a0b640f59c.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "糖葫芦",
+      "sourcePage": "https://icook.tw/recipes/474473",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/474473/83e064b7ba75fe18.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "糖炒栗子",
+      "sourcePage": "https://icook.tw/recipes/312302",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/312302/c2a0ebb9e2d0674e.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "狼牙土豆",
+      "sourcePage": "https://icook.tw/recipes/468628",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/468628/bf4f3b24a85f5524.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "蛋烘糕",
+      "sourcePage": "https://icook.tw/recipes/351162",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/351162/8ce08e5bdb965139.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "凉糕",
+      "sourcePage": "https://icook.tw/recipes/493379",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/493379/0db2ab99a5f6d6ca.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "小笼包",
+      "sourcePage": "https://icook.tw/recipes/468146",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/468146/597c003a1a55a6bb.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "虾饺",
+      "sourcePage": "https://icook.tw/recipes/353721",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/353721/0ba3c25bba70173a.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "烧卖",
+      "sourcePage": "https://icook.tw/recipes/460845",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/460845/73b477065f3ffcf4.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "马蹄糕",
+      "sourcePage": "https://icook.tw/recipes/294426",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/294426/3ff3118c1d049663.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "萝卜糕",
+      "sourcePage": "https://icook.tw/recipes/487248",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/487248/3c246d11afe4f4c0.jpg",
+      "approved": false,
+      "reason": "Preparation stage, empty frame, screenshot, obscuring text or nonmatching food"
+    },
+    {
+      "name": "钵仔糕",
+      "sourcePage": "https://icook.tw/recipes/107080",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/107080/467fba9255c0c08c.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "臭豆腐",
+      "sourcePage": "https://icook.tw/recipes/449824",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/449824/8e5ada5a1c9430da.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "糖油粑粑",
+      "sourcePage": "https://icook.tw/recipes/174022",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/174022/1a2ce3ddca7ef422.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "米酒",
+      "sourcePage": "https://icook.tw/recipes/489010",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/489010/63e1de3e8c2f2a7d.jpg",
+      "approved": false,
+      "reason": "Preparation stage, empty frame, screenshot, obscuring text or nonmatching food"
+    },
+    {
+      "name": "蚵仔煎",
+      "sourcePage": "https://icook.tw/recipes/478836",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/478836/1d9eba9382e5c22a.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "芋圆",
+      "sourcePage": "https://icook.tw/recipes/490514",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/490514/453e1697c05f0690.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "麻酱烧饼",
+      "sourcePage": "https://icook.tw/recipes/439488",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/439488/c8e3bd3ea05c6fdb.jpg",
+      "approved": false,
+      "reason": "Preparation stage, empty frame, screenshot, obscuring text or nonmatching food"
+    },
+    {
+      "name": "印度奶茶",
+      "sourcePage": "https://icook.tw/recipes/450304",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/450304/729b6e9a93ef4705.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "印度烤饼",
+      "sourcePage": "https://icook.tw/recipes/422917",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/422917/e49e88d402f0b756.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "披萨饼皮",
+      "sourcePage": "https://icook.tw/recipes/364339",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/364339/776003d8659ec37c.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    },
+    {
+      "name": "火腿饭团",
+      "sourcePage": "https://icook.tw/recipes/268228",
+      "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/268228/0020d74724a4bcad.jpg",
+      "approved": true,
+      "reason": "Recipe title and finished-food photo manually checked"
+    }
+  ]
+}

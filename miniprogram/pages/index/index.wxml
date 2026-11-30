@@ -1,57 +1,377 @@
 <view class="app-shell">
   <view class="nav-space" style="height: {{statusTop}}px;"></view>
-  <view class="top-nav" style="height: {{navHeight}}px;"><view class="brand"><image class="brand-icon" src="/assets/bowl.png" /><text>薛定谔的饭</text></view></view>
+  <view class="top-nav" style="height: {{navHeight}}px;">
+    <view class="brand">
+      <view class="brand-badge"><image class="brand-icon" src="/assets/brand-icon.png" mode="aspectFit" /></view>
+      <text class="brand-name">薛定谔的饭</text>
+    </view>
+  </view>
 
   <view wx:if="{{tab === 'home'}}" class="page home-page">
-    <view class="home-heading"><text class="main-title">今天吃什么？</text><text class="page-description">打开饭盒，就有答案。</text></view>
-    <view wx:if="{{!result}}" class="home-stage {{opening ? 'is-opening' : ''}}"><view class="mascot-ground"></view><image class="mascot" src="/assets/fanfan-simple.png" mode="aspectFit" /></view>
-    <view wx:else class="result-card">
-      <view class="result-picture" style="background: {{result.color}};"><image class="result-image" src="{{result.image}}" mode="{{result.imageKind === 'photo' ? 'aspectFill' : 'aspectFit'}}" /><text wx:if="{{result.imageKind === 'illustration'}}" class="image-caption">分类插画</text></view>
-      <view class="result-copy"><text class="result-overline">今天就吃</text><text class="result-name">{{result.name}}</text><view class="result-energy"><text>{{result.energyLabel}}</text><text class="muted">{{result.portionLabel}}</text></view><view class="result-bottom"><text class="muted">{{result.calorieNote}} · {{result.categoryName}}</text><button class="text-link" bindtap="openDetails" data-id="{{result.id}}">菜品详情 →</button></view></view>
+    <view class="home-heading">
+      <text class="main-title">今天吃什么？</text>
+      <text class="page-description">打开饭盒，就有答案。</text>
     </view>
-    <view class="home-pool"><text>从我的 <text class="emphasis">{{myCount}}</text> 道菜里，选一份喜欢的</text><text class="pool-status">{{opening ? '正在开盒…' : availableCount + ' 道符合当前偏好'}}</text></view>
-    <view wx:if="{{!result}}" class="home-actions"><button class="primary-button open-button" bindtap="openBox" disabled="{{opening}}"><image class="button-icon" src="/assets/box-light.png" /><text>{{opening ? '正在打开饭盒…' : '开个饭盒，决定吃啥'}}</text></button></view>
-    <view wx:else class="result-actions"><button class="primary-button accept-button" bindtap="acceptMeal" disabled="{{resultSaved || opening}}">{{resultSaved ? '已记下，开饭吧' : '就吃这个'}}</button><button class="secondary-button reroll-button" bindtap="openBox" disabled="{{opening}}"><image class="icon-small" src="/assets/refresh.png" /><text>{{opening ? '开盒中…' : '换一个'}}</text></button></view>
+
+    <view wx:if="{{!result}}" class="home-stage {{opening ? 'is-opening' : ''}}">
+      <image class="mascot" src="/assets/fanfan.jpg" mode="aspectFit" />
+    </view>
+
+    <view wx:else class="result-card">
+      <view class="result-picture {{result.imageKind === 'placeholder' ? 'is-placeholder-stage' : ''}}" style="background: {{result.color}};">
+        <view wx:if="{{result.imageKind !== 'photo'}}" class="picture-glow"></view>
+        <image class="result-image {{result.imageKind === 'placeholder' ? 'is-placeholder-icon' : ''}}" src="{{result.image}}" mode="{{result.imageKind === 'photo' ? 'aspectFill' : 'aspectFit'}}" />
+        <text wx:if="{{result.imageKind !== 'photo'}}" class="image-caption">{{result.imageKind === 'placeholder' ? '暂无实拍' : '分类插画'}}</text>
+      </view>
+      <view class="result-copy">
+        <view class="result-top-row">
+          <text class="result-overline">今天就吃</text>
+          <text class="result-category-pill">{{result.categoryName}}</text>
+        </view>
+        <text class="result-name">{{result.name}}</text>
+        <view class="result-energy">
+          <text class="energy-value">{{result.energyLabel}}</text>
+          <text class="portion-pill">{{result.portionLabel}}</text>
+        </view>
+        <view class="result-bottom">
+          <text class="muted">{{result.calorieNote}} · {{result.categoryName}}</text>
+          <button class="text-link detail-trigger" bindtap="openDetails" data-id="{{result.id}}">菜品详情 →</button>
+        </view>
+      </view>
+    </view>
+
+    <view class="home-pool">
+      <view class="pool-line">
+        <text>从我的 <text class="emphasis">{{myCount}}</text> 道菜里，选一份喜欢的</text>
+      </view>
+      <view class="pool-pill">
+        <view class="pool-dot {{availableCount ? 'pool-dot-ready' : 'pool-dot-empty'}}"></view>
+        <text class="pool-status">{{opening ? '正在开盒…' : availableCount + ' 道符合当前偏好'}}</text>
+      </view>
+    </view>
+
+    <view wx:if="{{!result}}" class="home-actions">
+      <button class="primary-button open-button" bindtap="openBox" disabled="{{opening}}">
+        <image class="button-icon" src="/assets/box-light.png" />
+        <text>{{opening ? '正在打开饭盒…' : '开个饭盒，决定吃啥'}}</text>
+      </button>
+    </view>
+
+    <view wx:else class="result-actions">
+      <button class="primary-button accept-button {{resultSaved ? 'is-saved' : ''}}" bindtap="acceptMeal" disabled="{{resultSaved || opening}}">
+        <image wx:if="{{resultSaved}}" class="icon-small" src="/assets/check-light.png" />
+        <text>{{resultSaved ? '已记下，开饭吧' : '就吃这个'}}</text>
+      </button>
+      <button class="secondary-button reroll-button" bindtap="openBox" disabled="{{opening}}">
+        <image class="icon-small" src="/assets/refresh.png" />
+        <text>{{opening ? '开盒中…' : '换一个'}}</text>
+      </button>
+    </view>
+
     <text class="home-record-note">{{resultSaved ? '这一餐已保存到小饭记' : '选好后再确认，才会记入吃饭记录'}}</text>
-    <view class="home-settings"><button class="home-setting" bindtap="switchTab" data-tab="journal" data-section="preferences"><image class="icon-small" src="/assets/sliders.png" /><view><text class="setting-title">饮食偏好</text><text class="setting-note">{{preferenceSummary}}</text></view><text class="chevron">›</text></button><button class="home-setting" bindtap="switchTab" data-tab="journal" data-section="library"><image class="icon-small" src="/assets/bowl.png" /><view><text class="setting-title">我的饭库</text><text class="setting-note">{{myCount}} 道菜 · 去管理</text></view><text class="chevron">›</text></button></view>
+
+    <view class="home-settings">
+      <button class="home-setting" bindtap="switchTab" data-tab="journal" data-section="preferences">
+        <view class="setting-badge setting-badge-warm"><image class="icon-small" src="/assets/sliders-coral.png" /></view>
+        <view class="setting-copy">
+          <text class="setting-title">饮食偏好</text>
+          <text class="setting-note">{{preferenceSummary}}</text>
+        </view>
+        <text class="chevron">›</text>
+      </button>
+      <button class="home-setting" bindtap="switchTab" data-tab="journal" data-section="library">
+        <view class="setting-badge"><image class="icon-small" src="/assets/bowl.png" /></view>
+        <view class="setting-copy">
+          <text class="setting-title">我的饭库</text>
+          <text class="setting-note">{{myCount}} 道菜 · 去管理</text>
+        </view>
+        <text class="chevron">›</text>
+      </button>
+    </view>
+
     <button wx:if="{{resultSaved}}" class="journal-link" bindtap="switchTab" data-tab="journal" data-section="history">查看这一餐的记录 →</button>
   </view>
 
   <view wx:else class="page journal-page">
-    <text class="main-title">小饭记</text><text class="page-description">偏好、饭库和每一餐，都在这里。</text>
-    <view class="section-shortcuts"><button bindtap="jumpSection" data-section="preferences">饮食偏好</button><button bindtap="jumpSection" data-section="library">我的饭库 <text>{{myCount}}</text></button><button bindtap="jumpSection" data-section="history">吃饭记录 <text>{{historyCount}}</text></button></view>
+    <view class="journal-header">
+      <text class="main-title">小饭记</text>
+      <text class="page-description">偏好、饭库和每一餐，都在这里。</text>
+    </view>
 
-    <view class="section-card" id="section-preferences"><view class="section-heading"><text class="section-title">饮食偏好</text><text class="saved-label">自动保存</text></view><text class="section-description">不想吃的先排除，开盒时会自动避开。</text><view class="preference-options"><button wx:for="{{exclusions}}" wx:key="*this" class="option-chip {{excludeFlags[item] ? 'option-selected' : ''}}" bindtap="toggleExclude" data-tag="{{item}}">不吃{{item}}<text wx:if="{{excludeFlags[item]}}"> ✓</text></button></view><view class="preference-toggle"><view><text class="field-label">最近 3 天不重复</text><text class="field-description">跳过已经确认吃过的菜</text></view><button class="toggle-switch {{preferences.noRepeat ? 'toggle-on' : ''}}" bindtap="toggleNoRepeat" role="switch" aria-checked="{{preferences.noRepeat}}" aria-label="最近三天不重复"><view class="toggle-knob"></view></button></view></view>
+    <view class="section-shortcuts">
+      <button class="{{activeSection === 'preferences' ? 'shortcut-active' : ''}}" bindtap="jumpSection" data-section="preferences">饮食偏好</button>
+      <button class="{{activeSection === 'library' ? 'shortcut-active' : ''}}" bindtap="jumpSection" data-section="library">我的饭库 <text class="shortcut-count">{{myCount}}</text></button>
+      <button class="{{activeSection === 'history' ? 'shortcut-active' : ''}}" bindtap="jumpSection" data-section="history">吃饭记录 <text class="shortcut-count">{{historyCount}}</text></button>
+    </view>
 
-    <view class="section-card" id="section-library"><view class="section-heading"><view class="heading-with-count"><text class="section-title">我的饭库</text><text class="count-tag">{{myCount}} 道</text></view><button wx:if="{{myCount}}" class="subtle-link" bindtap="clearMyMeals">清空</button></view><text class="section-description">只有加入这里的菜，才会参与随机选择。</text><view class="library-entry-buttons"><button class="primary-button small-button" bindtap="openLibrary"><image src="/assets/plus-light.png" class="icon-small" /><text>从基础库选菜</text></button><button class="secondary-button small-button" bindtap="addMeal">自己添加</button></view><text class="base-library-hint">基础库已有 {{baseCount}} 道菜 · 按分类选择，也可搜索菜名和食材</text>
-      <view wx:if="{{myCount > 6}}" class="search-box my-search-box"><image src="/assets/search-muted.png" class="icon-small" /><input class="search-input" bindinput="mySearchInput" value="{{mySearch}}" placeholder="搜索我的饭库" maxlength="30" /></view>
-      <view wx:if="{{myVisible.length}}" class="my-meal-list"><view wx:for="{{myVisible}}" wx:key="id" class="my-meal-row"><button class="meal-info" bindtap="openDetails" data-id="{{item.id}}"><image class="meal-thumb" src="{{item.image}}" mode="{{item.imageKind === 'photo' ? 'aspectFill' : 'aspectFit'}}" style="background: {{item.color}};" /><view class="meal-text"><text class="meal-name">{{item.name}}</text><text class="meal-meta">{{item.categoryName}} · {{item.energyLabel}}</text></view></button><view class="row-actions"><button wx:if="{{item.custom}}" class="row-text-button" bindtap="editMeal" data-id="{{item.id}}">编辑</button><button class="row-text-button" bindtap="removeMeal" data-id="{{item.id}}">移出</button></view></view></view>
-      <view wx:else class="plain-empty"><text>{{mySearch ? '没有找到这道菜，换个词试试' : '饭库还空着，从基础库挑几道喜欢的吧。'}}</text></view>
+    <view class="section-card" id="section-preferences">
+      <view class="section-heading">
+        <text class="section-title">饮食偏好</text>
+        <view class="saved-badge"><view class="saved-dot"></view><text class="saved-label">自动保存</text></view>
+      </view>
+      <text class="section-description">不想吃的先排除，开盒时会自动避开。</text>
+      <view class="preference-options">
+        <button wx:for="{{exclusions}}" wx:key="*this" class="option-chip {{excludeFlags[item] ? 'option-selected' : ''}}" bindtap="toggleExclude" data-tag="{{item}}">不吃{{item}}<text wx:if="{{excludeFlags[item]}}" class="chip-check"> ✓</text></button>
+      </view>
+      <view class="preference-toggle">
+        <view class="toggle-copy">
+          <text class="field-label">最近 3 天不重复</text>
+          <text class="field-description">跳过已经确认吃过的菜</text>
+        </view>
+        <button class="toggle-switch {{preferences.noRepeat ? 'toggle-on' : ''}}" bindtap="toggleNoRepeat" role="switch" aria-checked="{{preferences.noRepeat}}" aria-label="最近三天不重复">
+          <view class="toggle-knob"></view>
+        </button>
+      </view>
+    </view>
+
+    <view class="section-card" id="section-library">
+      <view class="section-heading">
+        <view class="heading-with-count">
+          <text class="section-title">我的饭库</text>
+          <text class="count-tag">{{myCount}} 道</text>
+        </view>
+        <button wx:if="{{myCount}}" class="subtle-link" bindtap="clearMyMeals">清空</button>
+      </view>
+      <text class="section-description">只有加入这里的菜，才会参与随机选择。</text>
+      <view class="library-entry-buttons">
+        <button class="primary-button small-button" bindtap="openLibrary">
+          <image src="/assets/plus-light.png" class="icon-small" />
+          <text>从基础库选菜</text>
+        </button>
+        <button class="secondary-button small-button" bindtap="addMeal">自己添加</button>
+      </view>
+      <text class="base-library-hint">基础库已有 {{baseCount}} 道菜 · 按分类选择，也可搜索菜名和食材</text>
+      <view wx:if="{{myCount > 6}}" class="search-box my-search-box">
+        <image src="/assets/search-muted.png" class="icon-small" />
+        <input class="search-input" bindinput="mySearchInput" value="{{mySearch}}" placeholder="搜索我的饭库" maxlength="30" />
+      </view>
+      <view wx:if="{{myVisible.length}}" class="my-meal-list">
+        <view wx:for="{{myVisible}}" wx:key="id" class="my-meal-row">
+          <button class="meal-info" bindtap="openDetails" data-id="{{item.id}}">
+            <image class="meal-thumb {{item.imageKind === 'placeholder' ? 'is-thumb-placeholder' : ''}}" src="{{item.image}}" mode="{{item.imageKind === 'photo' ? 'aspectFill' : 'aspectFit'}}" style="background: {{item.color}};" />
+            <view class="meal-text">
+              <text class="meal-name">{{item.name}}</text>
+              <text class="meal-meta">{{item.categoryName}} · {{item.energyLabel}}</text>
+            </view>
+          </button>
+          <view class="row-actions">
+            <button wx:if="{{item.custom}}" class="row-text-button" bindtap="editMeal" data-id="{{item.id}}">编辑</button>
+            <button class="row-text-button row-remove" bindtap="removeMeal" data-id="{{item.id}}">移出</button>
+          </view>
+        </view>
+      </view>
+      <view wx:else class="plain-empty">
+        <text>{{mySearch ? '没有找到这道菜，换个词试试' : '饭库还空着，从基础库挑几道喜欢的吧。'}}</text>
+      </view>
       <button wx:if="{{myFilteredCount > myVisible.length}}" class="load-more" bindtap="loadMoreMine">查看更多（共 {{myFilteredCount}} 道）⌄</button>
     </view>
 
-    <view class="section-card" id="section-history"><view class="section-heading"><view class="heading-with-count"><text class="section-title">吃饭记录</text><text class="count-tag">{{historyCount}} 餐</text></view><button wx:if="{{historyCount}}" class="subtle-link" bindtap="clearHistory">清空记录</button></view><text class="section-description">点击「就吃这个」才会记录，换一个不会记录。</text>
-      <view wx:if="{{historyCount}}" class="history-list"><view wx:for="{{historyGroups}}" wx:key="key" wx:for-item="group" class="history-group"><text class="day-label">{{group.label}}</text><view wx:for="{{group.items}}" wx:key="id" class="history-row"><image class="history-thumb" src="{{item.image}}" mode="aspectFit" /><view class="meal-text"><text class="history-name">{{item.name}}</text><text class="meal-meta">{{item.clock}} · {{item.energyLabel}}</text></view><button class="row-text-button history-delete" bindtap="removeHistory" data-id="{{item.id}}">删除</button></view></view><button wx:if="{{historyCount > historyLimit}}" class="load-more" bindtap="loadMoreHistory">查看更多记录 ⌄</button></view>
-      <view wx:else class="plain-empty history-empty"><image class="empty-book" src="/assets/book-muted.png" /><text>还没有记录，先去好好吃一顿。</text></view>
-      <view class="record-explanation"><text>保留最近 100 餐，仅存当前设备。清理缓存或更换设备可能丢失记录。</text></view>
+    <view class="section-card" id="section-history">
+      <view class="section-heading">
+        <view class="heading-with-count">
+          <text class="section-title">吃饭记录</text>
+          <text class="count-tag">{{historyCount}} 餐</text>
+        </view>
+        <button wx:if="{{historyCount}}" class="subtle-link" bindtap="clearHistory">清空记录</button>
+      </view>
+      <text class="section-description">点击「就吃这个」才会记录，换一个不会记录。</text>
+      <view wx:if="{{historyCount}}" class="history-list">
+        <view wx:for="{{historyGroups}}" wx:key="key" wx:for-item="group" class="history-group">
+          <text class="day-label">{{group.label}}</text>
+          <view wx:for="{{group.items}}" wx:key="id" class="history-row">
+            <image class="history-thumb {{item.imageKind === 'placeholder' ? 'is-thumb-placeholder' : ''}}" src="{{item.image}}" mode="{{item.imageKind === 'photo' ? 'aspectFill' : 'aspectFit'}}" />
+            <view class="meal-text">
+              <text class="history-name">{{item.name}}</text>
+              <text class="meal-meta">{{item.clock}} · {{item.energyLabel}}</text>
+            </view>
+            <button class="row-text-button history-delete" bindtap="removeHistory" data-id="{{item.id}}">删除</button>
+          </view>
+        </view>
+        <button wx:if="{{historyCount > historyLimit}}" class="load-more" bindtap="loadMoreHistory">查看更多记录 ⌄</button>
+      </view>
+      <view wx:else class="plain-empty history-empty">
+        <view class="empty-icon-wrap"><image class="empty-book" src="/assets/book-muted.png" /></view>
+        <text>还没有记录，先去好好吃一顿。</text>
+      </view>
+      <view class="record-explanation">
+        <text>保留最近 100 餐，仅存当前设备。清理缓存或更换设备可能丢失记录。</text>
+      </view>
     </view>
+
     <button class="about-link" bindtap="openAbout">数据来源、热量与隐私说明 →</button>
   </view>
 
-  <view class="bottom-nav"><button class="nav-item {{tab === 'home' ? 'nav-active' : ''}}" bindtap="switchTab" data-tab="home"><image src="{{tab === 'home' ? '/assets/box.png' : '/assets/box-muted.png'}}" class="nav-icon" /><text>开饭啦</text></button><button class="nav-item {{tab === 'journal' ? 'nav-active' : ''}}" bindtap="switchTab" data-tab="journal"><image src="{{tab === 'journal' ? '/assets/book.png' : '/assets/book-muted.png'}}" class="nav-icon" /><text>小饭记</text></button></view>
+  <view class="bottom-nav">
+    <button class="nav-item {{tab === 'home' ? 'nav-active' : ''}}" bindtap="switchTab" data-tab="home">
+      <image src="{{tab === 'home' ? '/assets/box-coral.png' : '/assets/box-muted.png'}}" class="nav-icon" />
+      <text>开饭啦</text>
+    </button>
+    <button class="nav-item {{tab === 'journal' ? 'nav-active' : ''}}" bindtap="switchTab" data-tab="journal">
+      <image src="{{tab === 'journal' ? '/assets/book-coral.png' : '/assets/book-muted.png'}}" class="nav-icon" />
+      <text>小饭记</text>
+    </button>
+  </view>
 
-  <view wx:if="{{sheet}}" class="sheet-backdrop" bindtap="closeSheet"><view class="sheet {{sheet === 'library' ? 'library-sheet' : ''}}" catchtap="stopTap"><button class="sheet-close" bindtap="closeSheet" aria-label="关闭"><image src="/assets/close.png" class="icon-small" /></button>
+  <view wx:if="{{sheet}}" class="sheet-backdrop" bindtap="closeSheet">
+    <view class="sheet {{sheet === 'library' ? 'library-sheet' : ''}}" catchtap="stopTap">
+      <view class="sheet-handle"></view>
+      <button class="sheet-close" bindtap="closeSheet" aria-label="关闭">
+        <image src="/assets/close.png" class="icon-small" />
+      </button>
 
-    <block wx:if="{{sheet === 'library'}}"><view class="library-header"><text class="sheet-title">挑选我的饭库</text><text class="sheet-description">点「加入」，这道菜就会参与开饭随机。</text><view class="scope-tabs"><button class="{{libraryScope === 'base' ? 'scope-active' : ''}}" bindtap="setLibraryScope" data-scope="base">基础库 {{baseCount}}</button><button class="{{libraryScope === 'custom' ? 'scope-active' : ''}}" bindtap="setLibraryScope" data-scope="custom">我添加的 {{customCount}}</button></view><view class="search-box"><image src="/assets/search-muted.png" class="icon-small" /><input class="search-input library-search" value="{{librarySearch}}" bindinput="librarySearchInput" placeholder="搜菜名、食材或菜系，如番茄、川菜" maxlength="40" /><button wx:if="{{librarySearch}}" class="clear-search" bindtap="clearLibrarySearch" aria-label="清空搜索">×</button></view><scroll-view class="category-scroll" scroll-x="{{true}}" show-scrollbar="{{false}}"><view class="category-row"><button class="category-chip {{libraryCategory === 'all' ? 'active' : ''}}" bindtap="setLibraryCategory" data-id="all">全部分类</button><button wx:for="{{categories}}" wx:key="id" class="category-chip {{libraryCategory === item.id ? 'active' : ''}}" bindtap="setLibraryCategory" data-id="{{item.id}}">{{item.name}}</button></view></scroll-view><view class="library-results-heading"><text>找到 {{libraryCount}} 道菜</text><button class="text-link" bindtap="addFilteredMeals" disabled="{{!libraryCount}}">加入当前筛选（{{libraryCount}}）</button></view></view>
-      <scroll-view scroll-y="{{true}}" class="library-scroll"><view wx:for="{{libraryItems}}" wx:key="id" class="catalog-row"><button class="meal-info" bindtap="openDetails" data-id="{{item.id}}"><view class="catalog-picture"><image class="catalog-image" src="{{item.image}}" mode="{{item.imageKind === 'photo' ? 'aspectFill' : 'aspectFit'}}" style="background: {{item.color}};" /><text wx:if="{{item.imageKind === 'illustration'}}" class="thumb-caption">分类插画</text></view><view class="meal-text"><text class="meal-name">{{item.name}}</text><text class="meal-meta">{{item.categoryName}} · {{item.cuisine}}</text><text class="catalog-energy">{{item.energyLabel}}<text class="energy-portion"> / {{item.servingGrams ? item.servingGrams + 'g' : '份'}}</text></text></view></button><button class="select-meal {{item.selected ? 'meal-selected' : ''}}" bindtap="toggleMeal" data-id="{{item.id}}">{{item.selected ? '已加入 ✓' : '+ 加入'}}</button></view><view wx:if="{{!libraryCount}}" class="plain-empty"><text>没有找到，换个关键词或分类试试。</text><button wx:if="{{libraryScope === 'custom'}}" class="text-link" bindtap="addMeal">自己添加一道菜 →</button></view><button wx:if="{{libraryCount > libraryItems.length}}" class="load-more" bindtap="loadMoreLibrary">加载更多（已显示 {{libraryItems.length}} / {{libraryCount}}）</button></scroll-view>
-      <view class="library-footer"><text>我的饭库 {{myCount}} 道</text><button class="primary-button done-button" bindtap="closeSheet">选好了</button></view>
-    </block>
+      <block wx:if="{{sheet === 'library'}}">
+        <view class="library-header">
+          <text class="sheet-title">挑选我的饭库</text>
+          <text class="sheet-description">点「加入」，这道菜就会参与开饭随机。</text>
+          <view class="scope-tabs">
+            <button class="{{libraryScope === 'base' ? 'scope-active' : ''}}" bindtap="setLibraryScope" data-scope="base">基础库 {{baseCount}}</button>
+            <button class="{{libraryScope === 'custom' ? 'scope-active' : ''}}" bindtap="setLibraryScope" data-scope="custom">我添加的 {{customCount}}</button>
+          </view>
+          <view class="search-box">
+            <image src="/assets/search-muted.png" class="icon-small" />
+            <input class="search-input library-search" value="{{librarySearch}}" bindinput="librarySearchInput" placeholder="搜菜名、食材或菜系，如番茄、川菜" maxlength="40" />
+            <button wx:if="{{librarySearch}}" class="clear-search" bindtap="clearLibrarySearch" aria-label="清空搜索">×</button>
+          </view>
+          <scroll-view class="category-scroll" scroll-x="{{true}}" show-scrollbar="{{false}}">
+            <view class="category-row">
+              <button class="category-chip {{libraryCategory === 'all' ? 'active' : ''}}" bindtap="setLibraryCategory" data-id="all">全部分类</button>
+              <button wx:for="{{categories}}" wx:key="id" class="category-chip {{libraryCategory === item.id ? 'active' : ''}}" bindtap="setLibraryCategory" data-id="{{item.id}}">{{item.name}}</button>
+            </view>
+          </scroll-view>
+          <view class="library-results-heading">
+            <text>找到 {{libraryCount}} 道菜</text>
+            <button class="text-link" bindtap="addFilteredMeals" disabled="{{!libraryCount}}">加入当前筛选（{{libraryCount}}）</button>
+          </view>
+        </view>
 
-    <view wx:elif="{{sheet === 'editor'}}" class="editor-content"><text class="sheet-title">{{editId ? '编辑菜品' : '自己添加一道菜'}}</text><text class="sheet-description">写下菜名就能保存，其他内容可以以后补。</text><scroll-view class="editor-scroll" scroll-y="{{true}}"><view class="form-fields"><text class="field-label">菜名 <text class="required">*</text></text><input class="form-input" data-field="name" value="{{form.name}}" bindinput="formInput" placeholder="例如：家里的蛋炒饭" maxlength="30" /><text class="field-label">分类</text><view class="form-category-grid"><button wx:for="{{categories}}" wx:key="id" class="option-chip {{form.category === item.id ? 'option-selected' : ''}}" data-id="{{item.id}}" bindtap="pickFormCategory">{{item.name}}</button></view><view class="form-two-columns"><view><text class="field-label">每份热量 <text class="optional">选填</text></text><input class="form-input" type="number" data-field="kcal" value="{{form.kcal}}" bindinput="formInput" placeholder="千卡，例如 500" maxlength="4" /></view><view><text class="field-label">每份分量 <text class="optional">选填</text></text><input class="form-input" type="number" data-field="servingGrams" value="{{form.servingGrams}}" bindinput="formInput" placeholder="克，例如 350" maxlength="4" /></view></view><text class="field-label">主要食材 <text class="optional">选填</text></text><input class="form-input" data-field="ingredients" value="{{form.ingredients}}" bindinput="formInput" placeholder="例如：米饭、鸡蛋、青菜" maxlength="200" /><text class="field-label">口味与食材标签 <text class="optional">用于偏好筛选</text></text><view class="preference-options"><button wx:for="{{tags}}" wx:key="*this" class="option-chip {{formTagFlags[item] ? 'option-selected' : ''}}" bindtap="toggleFormTag" data-tag="{{item}}">{{item}}</button></view></view></scroll-view><text wx:if="{{formError}}" class="form-error">{{formError}}</text><button class="primary-button save-meal" bindtap="saveMeal">保存到我的饭库</button><button wx:if="{{editId}}" class="delete-custom" bindtap="deleteCustomMeal">删除这道自建菜品</button></view>
+        <scroll-view scroll-y="{{true}}" class="library-scroll">
+          <view wx:for="{{libraryItems}}" wx:key="id" class="catalog-row">
+            <button class="meal-info" bindtap="openDetails" data-id="{{item.id}}">
+              <view class="catalog-picture">
+                <image class="catalog-image {{item.imageKind === 'placeholder' ? 'is-thumb-placeholder' : ''}}" src="{{item.image}}" mode="{{item.imageKind === 'photo' ? 'aspectFill' : 'aspectFit'}}" style="background: {{item.color}};" />
+                <text wx:if="{{item.imageKind === 'illustration'}}" class="thumb-caption">插画</text>
+              </view>
+              <view class="meal-text">
+                <text class="meal-name">{{item.name}}</text>
+                <text class="meal-meta">{{item.categoryName}} · {{item.cuisine}}</text>
+                <text class="catalog-energy">{{item.energyLabel}}<text class="energy-portion"> / {{item.servingGrams ? item.servingGrams + 'g' : '份'}}</text></text>
+              </view>
+            </button>
+            <button class="select-meal {{item.selected ? 'meal-selected' : ''}}" bindtap="toggleMeal" data-id="{{item.id}}">{{item.selected ? '已加入 ✓' : '+ 加入'}}</button>
+          </view>
+          <view wx:if="{{!libraryCount}}" class="plain-empty">
+            <text>没有找到，换个关键词或分类试试。</text>
+            <button wx:if="{{libraryScope === 'custom'}}" class="text-link" bindtap="addMeal">自己添加一道菜 →</button>
+          </view>
+          <button wx:if="{{libraryCount > libraryItems.length}}" class="load-more" bindtap="loadMoreLibrary">加载更多（已显示 {{libraryItems.length}} / {{libraryCount}}）</button>
+        </scroll-view>
 
-    <view wx:elif="{{sheet === 'detail'}}" class="detail-content"><view class="detail-picture" style="background: {{detail.color}};"><image src="{{detail.image}}" mode="{{detail.imageKind === 'photo' ? 'aspectFill' : 'aspectFit'}}" class="detail-image" /><text class="image-caption">{{detail.imageKind === 'photo' ? '菜品照片' : '分类插画，非菜品实拍'}}</text></view><text class="sheet-title detail-name">{{detail.name}}</text><text class="sheet-description">{{detail.categoryName}} · {{detail.cuisine}}</text><view class="nutrition-summary"><view><text class="nutrition-number">{{detail.kcal || '—'}}<text> 千卡</text></text><text>每份{{detail.custom ? ' · 用户填写' : ' · 食谱估算'}}</text></view><view><text class="nutrition-number">{{detail.servingGrams || '—'}}<text> g</text></text><text>参考份量</text></view><view><text class="nutrition-number">{{detail.kcalPer100g || '—'}}</text><text>千卡 / 100g</text></view></view><text class="nutrition-explanation">按上游食谱的参考分量估算，油量、配料和做法不同会改变热量。单菜的热量不包含另外搭配的米饭或饮料。</text><text class="field-label">参考食材</text><view wx:if="{{detail.ingredients.length}}" class="ingredients-list"><text wx:for="{{detail.ingredients}}" wx:key="*this">{{item}}</text></view><text wx:else class="muted">还没有填写食材</text><view class="detail-tags"><text wx:for="{{detail.tags}}" wx:key="*this">{{item}}</text></view><button wx:if="{{detail.custom}}" class="secondary-button detail-edit" bindtap="editMeal" data-id="{{detail.id}}">编辑这道菜</button><button class="primary-button detail-done" bindtap="closeDetails">{{detailReturn ? '返回选菜' : '知道了'}}</button></view>
+        <view class="library-footer">
+          <view class="footer-count">
+            <text class="footer-label">我的饭库</text>
+            <text class="footer-number">{{myCount}} 道</text>
+          </view>
+          <button class="primary-button done-button" bindtap="closeSheet">选好了</button>
+        </view>
+      </block>
 
-    <view wx:else class="about-content"><text class="sheet-title">数据与记录说明</text><view class="about-section"><text class="field-label">菜品与图片</text><text>基础菜谱整理自「每日食光 EveryDay Food」（MIT 授权），保留食材、参考份量和热量字段，并按日常选菜方式重新分类。原始 1500 条，经去重和筛选后保留 {{baseCount}} 道。</text><text>已配 8 张对应菜品照片，来自 HowToCook（Unlicense）。其余使用本项目制作的分类插画，并明确标注；分类插画不代表菜品实际外观。</text></view><view class="about-section"><text class="field-label">热量说明</text><text>基础库热量均为食谱估算，按各菜品所示的参考克数计算，不是餐厅实测值。可在菜品详情查看每份、每 100g 热量和食材。自建菜品热量由用户填写；未填写时不会自动编造。</text><text>不同做法、油量及配料会有差异。食材标签用于日常偏好筛选，不能保证排除所有过敏原。</text></view><view class="about-section"><text class="field-label">吃饭记录与隐私</text><text>只有点击「就吃这个」才会记一餐，随机和换一个不记录。最近 3 天不重复按过去 72 小时计算。</text><text>无需登录。饭库、偏好和最近 100 餐记录仅存当前设备，不上传服务器。清理缓存或更换设备可能丢失记录。</text></view><view class="about-section license-section"><text class="field-label">开源许可 · EveryDay Food</text><text selectable="{{true}}" class="license-copy">{{sourceLicense}}</text></view><button class="primary-button" bindtap="closeSheet">知道了</button></view>
-  </view></view>
+      <view wx:elif="{{sheet === 'editor'}}" class="editor-content">
+        <text class="sheet-title">{{editId ? '编辑菜品' : '自己添加一道菜'}}</text>
+        <text class="sheet-description">写下菜名就能保存，其他内容可以以后补。</text>
+        <scroll-view class="editor-scroll" scroll-y="{{true}}">
+          <view class="form-fields">
+            <text class="field-label">菜名 <text class="required">*</text></text>
+            <input class="form-input" data-field="name" value="{{form.name}}" bindinput="formInput" placeholder="例如：家里的蛋炒饭" maxlength="30" />
+            <text class="field-label">分类</text>
+            <view class="form-category-grid">
+              <button wx:for="{{categories}}" wx:key="id" class="option-chip {{form.category === item.id ? 'option-selected' : ''}}" data-id="{{item.id}}" bindtap="pickFormCategory">{{item.name}}</button>
+            </view>
+            <view class="form-two-columns">
+              <view>
+                <text class="field-label">每份热量 <text class="optional">选填</text></text>
+                <input class="form-input" type="number" data-field="kcal" value="{{form.kcal}}" bindinput="formInput" placeholder="千卡，例如 500" maxlength="4" />
+              </view>
+              <view>
+                <text class="field-label">每份分量 <text class="optional">选填</text></text>
+                <input class="form-input" type="number" data-field="servingGrams" value="{{form.servingGrams}}" bindinput="formInput" placeholder="克，例如 350" maxlength="4" />
+              </view>
+            </view>
+            <text class="field-label">主要食材 <text class="optional">选填</text></text>
+            <input class="form-input" data-field="ingredients" value="{{form.ingredients}}" bindinput="formInput" placeholder="例如：米饭、鸡蛋、青菜" maxlength="200" />
+            <text class="field-label">口味与食材标签 <text class="optional">用于偏好筛选</text></text>
+            <view class="preference-options">
+              <button wx:for="{{tags}}" wx:key="*this" class="option-chip {{formTagFlags[item] ? 'option-selected' : ''}}" bindtap="toggleFormTag" data-tag="{{item}}">{{item}}</button>
+            </view>
+          </view>
+        </scroll-view>
+        <text wx:if="{{formError}}" class="form-error">{{formError}}</text>
+        <button class="primary-button save-meal" bindtap="saveMeal">保存到我的饭库</button>
+        <button wx:if="{{editId}}" class="delete-custom" bindtap="deleteCustomMeal">删除这道自建菜品</button>
+      </view>
+
+      <view wx:elif="{{sheet === 'detail'}}" class="detail-content">
+        <text class="detail-eyebrow">菜品详情</text>
+        <view class="detail-picture {{detail.imageKind === 'placeholder' ? 'is-placeholder-stage' : ''}}" style="background: {{detail.color}};">
+          <view wx:if="{{detail.imageKind !== 'photo'}}" class="picture-glow"></view>
+          <image src="{{detail.image}}" mode="{{detail.imageKind === 'photo' ? 'aspectFill' : 'aspectFit'}}" class="detail-image {{detail.imageKind === 'placeholder' ? 'is-placeholder-icon' : ''}}" />
+          <text class="image-caption">{{detail.imageKind === 'photo' ? '菜品照片' : detail.imageKind === 'placeholder' ? '暂无实拍' : '分类插画，非菜品实拍'}}</text>
+        </view>
+        <text class="sheet-title detail-name">{{detail.name}}</text>
+        <text class="sheet-description detail-subtitle">{{detail.categoryName}} · {{detail.cuisine}}</text>
+        <view class="nutrition-summary">
+          <view class="nutrition-cell">
+            <text class="nutrition-number nutrition-accent">{{detail.kcal || '—'}}<text> 千卡</text></text>
+            <text class="nutrition-label">每份{{detail.custom ? ' · 用户填写' : ' · 食谱估算'}}</text>
+          </view>
+          <view class="nutrition-divider"></view>
+          <view class="nutrition-cell">
+            <text class="nutrition-number">{{detail.servingGrams || '—'}}<text> g</text></text>
+            <text class="nutrition-label">参考份量</text>
+          </view>
+          <view class="nutrition-divider"></view>
+          <view class="nutrition-cell">
+            <text class="nutrition-number">{{detail.kcalPer100g || '—'}}</text>
+            <text class="nutrition-label">千卡 / 100g</text>
+          </view>
+        </view>
+        <text class="nutrition-explanation">按上游食谱的参考分量估算，油量、配料和做法不同会改变热量。单菜的热量不包含另外搭配的米饭或饮料。</text>
+        <text class="field-label">参考食材</text>
+        <view wx:if="{{detail.ingredients.length}}" class="ingredients-list">
+          <text wx:for="{{detail.ingredients}}" wx:key="*this">{{item}}</text>
+        </view>
+        <text wx:else class="muted">还没有填写食材</text>
+        <view wx:if="{{detail.tags.length}}" class="detail-tags">
+          <text wx:for="{{detail.tags}}" wx:key="*this" class="detail-tag">{{item}}</text>
+        </view>
+        <button wx:if="{{detail.custom}}" class="secondary-button detail-edit" bindtap="editMeal" data-id="{{detail.id}}">编辑这道菜</button>
+        <button class="primary-button detail-done" bindtap="closeDetails">{{detailReturn ? '返回选菜' : '知道了'}}</button>
+      </view>
+
+      <view wx:else class="about-content">
+        <text class="sheet-title">数据与记录说明</text>
+        <view class="about-section">
+          <text class="field-label">菜品与图片</text>
+          <text>基础菜谱整理自「每日食光 EveryDay Food」（MIT 授权），保留食材、参考份量和热量字段，并按日常选菜方式重新分类。原始 1500 条，经去重和筛选后保留 {{baseCount}} 道。</text>
+          <text>已配 8 张对应菜品照片，来自 HowToCook（Unlicense）。其余使用本项目制作的分类插画，并明确标注；分类插画不代表菜品实际外观。</text>
+        </view>
+        <view class="about-section">
+          <text class="field-label">热量说明</text>
+          <text>基础库热量均为食谱估算，按各菜品所示的参考克数计算，不是餐厅实测值。可在菜品详情查看每份、每 100g 热量和食材。自建菜品热量由用户填写；未填写时不会自动编造。</text>
+          <text>不同做法、油量及配料会有差异。食材标签用于日常偏好筛选，不能保证排除所有过敏原。</text>
+        </view>
+        <view class="about-section">
+          <text class="field-label">吃饭记录与隐私</text>
+          <text>只有点击「就吃这个」才会记一餐，随机和换一个不记录。最近 3 天不重复按过去 72 小时计算。</text>
+          <text>无需登录。饭库、偏好和最近 100 餐记录仅存当前设备，不上传服务器。清理缓存或更换设备可能丢失记录。</text>
+        </view>
+        <view class="about-section license-section">
+          <text class="field-label">开源许可 · EveryDay Food</text>
+          <text selectable="{{true}}" class="license-copy">{{sourceLicense}}</text>
+        </view>
+        <button class="primary-button" bindtap="closeSheet">知道了</button>
+      </view>
+    </view>
+  </view>
+
   <view wx:if="{{toast}}" class="toast"><text>{{toast}}</text></view>
 </view>

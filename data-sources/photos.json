@@ -9,8 +9,12 @@
     "license": "Unlicense",
     "recipePath": "dishes/meat_dish/宫保鸡丁/宫保鸡丁.md",
     "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81.jpg",
-    "originalFile": "data-sources/photo-originals/dish-3.source",
-    "localPath": "/assets/photos/dish-3.jpg"
+    "originalFile": "data-sources/photo-originals/htc-f727a804d31845.source",
+    "localPath": "/assets/photos/htc-f727a804d31845.jpg",
+    "coverHint": "宫保鸡丁",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
   },
   {
     "names": [
@@ -21,9 +25,13 @@
     "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
     "license": "Unlicense",
     "recipePath": "dishes/meat_dish/糖醋排骨/糖醋排骨.md",
-    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E7%B3%96%E9%86%8B%E6%8E%92%E9%AA%A8/1.jpeg",
-    "originalFile": "data-sources/photo-originals/dish-5.source",
-    "localPath": "/assets/photos/dish-5.jpg"
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E7%B3%96%E9%86%8B%E6%8E%92%E9%AA%A8/2.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-39425dec38664a.source",
+    "localPath": "/assets/photos/htc-39425dec38664a.jpg",
+    "coverHint": "糖醋排骨-预览图-2",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
   },
   {
     "names": [
@@ -35,8 +43,12 @@
     "license": "Unlicense",
     "recipePath": "dishes/meat_dish/麻婆豆腐/麻婆豆腐.md",
     "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90/1.jpeg",
-    "originalFile": "data-sources/photo-originals/dish-10.source",
-    "localPath": "/assets/photos/dish-10.jpg"
+    "originalFile": "data-sources/photo-originals/htc-c68aaa42a6ac9d.source",
+    "localPath": "/assets/photos/htc-c68aaa42a6ac9d.jpg",
+    "coverHint": "麻婆豆腐-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
   },
   {
     "names": [
@@ -49,7 +61,9 @@
     "recipePath": "dishes/meat_dish/回锅肉/回锅肉.md",
     "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%9B%9E%E9%94%85%E8%82%89/1.jpeg",
     "originalFile": "data-sources/photo-originals/dish-11.source",
-    "localPath": "/assets/photos/dish-11.jpg"
+    "localPath": "/assets/photos/dish-11.jpg",
+    "reviewStatus": "approved",
+    "reviewNote": "Previously reviewed matching dish photograph"
   },
   {
     "names": [
@@ -60,9 +74,13 @@
     "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
     "license": "Unlicense",
     "recipePath": "dishes/vegetable_dish/手撕包菜/手撕包菜.md",
-    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C/1.jpeg",
-    "originalFile": "data-sources/photo-originals/dish-12.source",
-    "localPath": "/assets/photos/dish-12.jpg"
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C/4.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-cf8cf91d51ff6f.source",
+    "localPath": "/assets/photos/htc-cf8cf91d51ff6f.jpg",
+    "coverHint": "手撕包菜-预览图-4",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
   },
   {
     "names": [
@@ -74,8 +92,12 @@
     "license": "Unlicense",
     "recipePath": "dishes/vegetable_dish/地三鲜/地三鲜.md",
     "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E5%9C%B0%E4%B8%89%E9%B2%9C/%E5%9C%B0%E4%B8%89%E9%B2%9C.jpg",
-    "originalFile": "data-sources/photo-originals/dish-14.source",
-    "localPath": "/assets/photos/dish-14.jpg"
+    "originalFile": "data-sources/photo-originals/htc-0250e6ee464f70.source",
+    "localPath": "/assets/photos/htc-0250e6ee464f70.jpg",
+    "coverHint": "地三鲜成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
   },
   {
     "names": [
@@ -86,9 +108,13 @@
     "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
     "license": "Unlicense",
     "recipePath": "dishes/aquatic/清蒸鲈鱼/清蒸鲈鱼.md",
-    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC/%E6%94%B9%E5%88%80.jpg",
-    "originalFile": "data-sources/photo-originals/dish-15.source",
-    "localPath": "/assets/photos/dish-15.jpg"
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC.jpg",
+    "originalFile": "data-sources/photo-originals/htc-547705f2774cf0.source",
+    "localPath": "/assets/photos/htc-547705f2774cf0.jpg",
+    "coverHint": "清蒸鲈鱼-预览图-3",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
   },
   {
     "names": [
@@ -101,6 +127,4122 @@
     "recipePath": "dishes/aquatic/油焖大虾/油焖大虾.md",
     "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE.jpg",
     "originalFile": "data-sources/photo-originals/dish-18.source",
-    "localPath": "/assets/photos/dish-18.jpg"
+    "localPath": "/assets/photos/dish-18.jpg",
+    "reviewStatus": "approved",
+    "reviewNote": "Previously reviewed matching dish photograph"
+  },
+  {
+    "names": [
+      "白灼虾"
+    ],
+    "title": "白灼虾",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/aquatic/白灼虾/白灼虾.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E7%99%BD%E7%81%BC%E8%99%BE/%E7%99%BD%E7%81%BC%E8%99%BE.webp",
+    "originalFile": "data-sources/photo-originals/htc-61ffbcb05ceb03.source",
+    "localPath": "/assets/photos/htc-61ffbcb05ceb03.jpg",
+    "coverHint": "白灼虾",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "鳊鱼炖豆腐"
+    ],
+    "title": "鳊鱼炖豆腐",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90.jpg",
+    "originalFile": "data-sources/photo-originals/htc-4211c36ff61d4f.source",
+    "localPath": "/assets/photos/htc-4211c36ff61d4f.jpg",
+    "coverHint": "鳊鱼炖豆腐",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "蛏抱蛋"
+    ],
+    "title": "蛏抱蛋",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/aquatic/蛏抱蛋/蛏抱蛋.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E8%9B%8F%E6%8A%B1%E8%9B%8B/3.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-9c598d5ae0973c.source",
+    "localPath": "/assets/photos/htc-9c598d5ae0973c.jpg",
+    "coverHint": "蛏抱蛋-预览图-3",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "干煎阿根廷红虾"
+    ],
+    "title": "干煎阿根廷红虾",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/aquatic/干煎阿根廷红虾/干煎阿根廷红虾.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E5%B9%B2%E7%85%8E%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%BA%A2%E8%99%BE/%E5%B9%B2%E7%85%8E%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%BA%A2%E8%99%BE.jpg",
+    "originalFile": "data-sources/photo-originals/htc-6417780c575ca5.source",
+    "localPath": "/assets/photos/htc-6417780c575ca5.jpg",
+    "coverHint": "干煎阿根廷红虾-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "黄油煎虾"
+    ],
+    "title": "黄油煎虾",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/aquatic/黄油煎虾/黄油煎虾.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE.jpg",
+    "originalFile": "data-sources/photo-originals/htc-2aba0e13c9d647.source",
+    "localPath": "/assets/photos/htc-2aba0e13c9d647.jpg",
+    "coverHint": "黄油煎虾-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "烤鱼"
+    ],
+    "title": "烤鱼",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/aquatic/混合烤鱼/烤鱼.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E6%B7%B7%E5%90%88%E7%83%A4%E9%B1%BC/%E7%83%A4%E9%B1%BC.jpg",
+    "originalFile": "data-sources/photo-originals/htc-711ab5d8b4ee07.source",
+    "localPath": "/assets/photos/htc-711ab5d8b4ee07.jpg",
+    "coverHint": "烤鱼-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "芥末黄油罗氏虾"
+    ],
+    "title": "芥末黄油罗氏虾",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/aquatic/芥末黄油罗氏虾/芥末黄油罗氏虾.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E8%8A%A5%E6%9C%AB%E9%BB%84%E6%B2%B9%E7%BD%97%E6%B0%8F%E8%99%BE/%E8%8A%A5%E6%9C%AB%E9%BB%84%E6%B2%B9%E7%BD%97%E6%B0%8F%E8%99%BE.jpg",
+    "originalFile": "data-sources/photo-originals/htc-93eb7c24408934.source",
+    "localPath": "/assets/photos/htc-93eb7c24408934.jpg",
+    "coverHint": "芥末黄油罗氏虾",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "鲤鱼炖白菜"
+    ],
+    "title": "鲤鱼炖白菜",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/aquatic/鲤鱼炖白菜/鲤鱼炖白菜.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-f8c41af7879a19.source",
+    "localPath": "/assets/photos/htc-f8c41af7879a19.jpg",
+    "coverHint": "鲤鱼炖白菜",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "蒜蓉虾"
+    ],
+    "title": "蒜蓉虾",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/aquatic/蒜蓉虾/蒜蓉虾.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E8%92%9C%E8%93%89%E8%99%BE/2.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-4a879c3b12a8a4.source",
+    "localPath": "/assets/photos/htc-4a879c3b12a8a4.jpg",
+    "coverHint": "蒜蓉虾-预览图-2",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "糖醋鲤鱼"
+    ],
+    "title": "糖醋鲤鱼",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/aquatic/糖醋鲤鱼/糖醋鲤鱼.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E7%B3%96%E9%86%8B%E9%B2%A4%E9%B1%BC/%E6%88%90%E5%93%81.jpg",
+    "originalFile": "data-sources/photo-originals/htc-95caf6ad1a8ca8.source",
+    "localPath": "/assets/photos/htc-95caf6ad1a8ca8.jpg",
+    "coverHint": "糖醋鲤鱼-预览图-2",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "苏格兰蛋"
+    ],
+    "title": "苏格兰蛋",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/breakfast/苏格兰蛋/苏格兰蛋.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/breakfast/%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%9B%8B/egg1.png",
+    "originalFile": "data-sources/photo-originals/htc-aef1ffb7e9d0cc.source",
+    "localPath": "/assets/photos/htc-aef1ffb7e9d0cc.jpg",
+    "coverHint": "简易版苏格兰蛋",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "龟苓膏"
+    ],
+    "title": "龟苓膏",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/dessert/龟苓膏/龟苓膏.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/dessert/%E9%BE%9F%E8%8B%93%E8%86%8F/%E9%BE%9F%E8%8B%93%E8%86%8F%E6%88%90%E5%93%81.jpg",
+    "originalFile": "data-sources/photo-originals/htc-43027c68c00095.source",
+    "localPath": "/assets/photos/htc-43027c68c00095.jpg",
+    "coverHint": "龟苓膏成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "烤蛋挞"
+    ],
+    "title": "烤蛋挞",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/dessert/烤蛋挞/烤蛋挞.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/dessert/%E7%83%A4%E8%9B%8B%E6%8C%9E/%E7%83%A4%E8%9B%8B%E6%8C%9E.png",
+    "originalFile": "data-sources/photo-originals/htc-ebf90ccaf451ad.source",
+    "localPath": "/assets/photos/htc-ebf90ccaf451ad.jpg",
+    "coverHint": "烤蛋挞",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "提拉米苏"
+    ],
+    "title": "提拉米苏",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/dessert/提拉米苏/提拉米苏.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/dessert/%E6%8F%90%E6%8B%89%E7%B1%B3%E8%8B%8F/%E6%8F%90%E6%8B%89%E7%B1%B3%E8%8B%8F%E6%88%90%E5%93%81.jpg",
+    "originalFile": "data-sources/photo-originals/htc-8c3af213e85c41.source",
+    "localPath": "/assets/photos/htc-8c3af213e85c41.jpg",
+    "coverHint": "自家提拉米苏成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "雪花酥"
+    ],
+    "title": "雪花酥",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/dessert/雪花酥/雪花酥.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/dessert/%E9%9B%AA%E8%8A%B1%E9%85%A5/%E9%9B%AA%E8%8A%B1%E9%85%A5%E6%88%90%E5%93%81.jpg",
+    "originalFile": "data-sources/photo-originals/htc-0175adf06f5fdd.source",
+    "localPath": "/assets/photos/htc-0175adf06f5fdd.jpg",
+    "coverHint": "雪花酥成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "英式司康"
+    ],
+    "title": "英式司康",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/dessert/英式司康/英式司康.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/dessert/%E8%8B%B1%E5%BC%8F%E5%8F%B8%E5%BA%B7/%E8%8B%B1%E5%BC%8F%E5%8F%B8%E5%BA%B7.png",
+    "originalFile": "data-sources/photo-originals/htc-91bc15e9352de9.source",
+    "localPath": "/assets/photos/htc-91bc15e9352de9.jpg",
+    "coverHint": "英式司康-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "炸鲜奶"
+    ],
+    "title": "炸鲜奶",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/dessert/炸鲜奶/炸鲜奶.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/dessert/%E7%82%B8%E9%B2%9C%E5%A5%B6/%E7%82%B8%E9%B2%9C%E5%A5%B6.jpg",
+    "originalFile": "data-sources/photo-originals/htc-85c01e8fd94ff7.source",
+    "localPath": "/assets/photos/htc-85c01e8fd94ff7.jpg",
+    "coverHint": "炸鲜奶成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "豉汁蒸白鱔"
+    ],
+    "title": "豉汁蒸白鱔",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/豉汁蒸白鱔/豉汁蒸白鱔.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E8%B1%89%E6%B1%81%E8%92%B8%E7%99%BD%E9%B1%94/%E8%B1%89%E6%B1%81%E8%92%B8%E7%99%BD%E9%B1%94.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-945e60912113bb.source",
+    "localPath": "/assets/photos/htc-945e60912113bb.jpg",
+    "coverHint": "豉汁蒸白鱔示例菜成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "冬瓜酿肉"
+    ],
+    "title": "冬瓜酿肉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/冬瓜酿肉/冬瓜酿肉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%86%AC%E7%93%9C%E9%85%BF%E8%82%89/%E5%86%AC%E7%93%9C%E9%85%BF%E8%82%89%E6%88%90%E5%93%81.jpg",
+    "originalFile": "data-sources/photo-originals/htc-40e28313bc713f.source",
+    "localPath": "/assets/photos/htc-40e28313bc713f.jpg",
+    "coverHint": "冬瓜酿肉成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "豆豉鲮鱼油麦菜"
+    ],
+    "title": "豆豉鲮鱼油麦菜",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/豆豉鲮鱼油麦菜/豆豉鲮鱼油麦菜.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E8%B1%86%E8%B1%89%E9%B2%AE%E9%B1%BC%E6%B2%B9%E9%BA%A6%E8%8F%9C/%E8%B1%86%E8%B1%89%E9%B2%AE%E9%B1%BC%E6%B2%B9%E9%BA%A6%E8%8F%9C%E6%88%90%E5%93%81.jpg",
+    "originalFile": "data-sources/photo-originals/htc-6f41690d80c8a8.source",
+    "localPath": "/assets/photos/htc-6f41690d80c8a8.jpg",
+    "coverHint": "豆豉鲮鱼油麦菜",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "广式萝卜牛腩"
+    ],
+    "title": "广式萝卜牛腩",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/广式萝卜牛腩/广式萝卜牛腩.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%B9%BF%E5%BC%8F%E8%90%9D%E5%8D%9C%E7%89%9B%E8%85%A9/%E5%B9%BF%E5%BC%8F%E8%90%9D%E5%8D%9C%E7%89%9B%E8%85%A9.webp",
+    "originalFile": "data-sources/photo-originals/htc-e4f312a87ba6fa.source",
+    "localPath": "/assets/photos/htc-e4f312a87ba6fa.jpg",
+    "coverHint": "广式萝卜牛腩",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "贵州辣子鸡"
+    ],
+    "title": "贵州辣子鸡",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/贵州辣子鸡/贵州辣子鸡.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E8%B4%B5%E5%B7%9E%E8%BE%A3%E5%AD%90%E9%B8%A1/%E8%B4%B5%E5%B7%9E%E8%BE%A3%E5%AD%90%E9%B8%A1.jpg",
+    "originalFile": "data-sources/photo-originals/htc-280e1f88f772ec.source",
+    "localPath": "/assets/photos/htc-280e1f88f772ec.jpg",
+    "coverHint": "贵州辣子鸡",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "荷兰豆炒腊肠"
+    ],
+    "title": "荷兰豆炒腊肠",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/荷兰豆炒腊肠/荷兰豆炒腊肠.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E8%8D%B7%E5%85%B0%E8%B1%86%E7%82%92%E8%85%8A%E8%82%A0/1.png",
+    "originalFile": "data-sources/photo-originals/htc-48dd3251882e15.source",
+    "localPath": "/assets/photos/htc-48dd3251882e15.jpg",
+    "coverHint": "荷兰豆炒腊肠",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "黑椒牛柳"
+    ],
+    "title": "黑椒牛柳",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/黑椒牛柳/黑椒牛柳.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E9%BB%91%E6%A4%92%E7%89%9B%E6%9F%B3/%E9%BB%91%E6%A4%92%E7%89%9B%E6%9F%B3.jpg",
+    "originalFile": "data-sources/photo-originals/htc-e38c861fa4b779.source",
+    "localPath": "/assets/photos/htc-e38c861fa4b779.jpg",
+    "coverHint": "黑椒牛柳成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "红烧猪蹄"
+    ],
+    "title": "红烧猪蹄",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/红烧猪蹄/红烧猪蹄.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E7%BA%A2%E7%83%A7%E7%8C%AA%E8%B9%84/%E7%BA%A2%E7%83%A7%E7%8C%AA%E8%B9%84.jpg",
+    "originalFile": "data-sources/photo-originals/htc-18f5ac325209fa.source",
+    "localPath": "/assets/photos/htc-18f5ac325209fa.jpg",
+    "coverHint": "红烧猪蹄",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "湖南家常红烧肉"
+    ],
+    "title": "湖南家常红烧肉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/湖南家常红烧肉/湖南家常红烧肉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E6%B9%96%E5%8D%97%E5%AE%B6%E5%B8%B8%E7%BA%A2%E7%83%A7%E8%82%89/%E6%B9%96%E5%8D%97%E5%AE%B6%E5%B8%B8%E7%BA%A2%E7%83%A7%E8%82%89.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-c57bcc7e941906.source",
+    "localPath": "/assets/photos/htc-c57bcc7e941906.jpg",
+    "coverHint": "湖南家常红烧肉",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "徽派红烧肉"
+    ],
+    "title": "徽派红烧肉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/徽派红烧肉/徽派红烧肉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%BE%BD%E6%B4%BE%E7%BA%A2%E7%83%A7%E8%82%89/2.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-ca670c5a113ea8.source",
+    "localPath": "/assets/photos/htc-ca670c5a113ea8.jpg",
+    "coverHint": "徽派红烧肉-预览图-2",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "尖叫牛蛙"
+    ],
+    "title": "尖叫牛蛙",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/尖叫牛蛙/尖叫牛蛙.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%B0%96%E5%8F%AB%E7%89%9B%E8%9B%99/%E5%B0%96%E5%8F%AB%E7%89%9B%E8%9B%99.jpg",
+    "originalFile": "data-sources/photo-originals/htc-801600c707bb7f.source",
+    "localPath": "/assets/photos/htc-801600c707bb7f.jpg",
+    "coverHint": "尖叫牛蛙-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "姜炒鸡"
+    ],
+    "title": "姜炒鸡",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/姜炒鸡/姜炒鸡.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%A7%9C%E7%82%92%E9%B8%A1/%E5%A7%9C%E7%82%92%E9%B8%A1.jpg",
+    "originalFile": "data-sources/photo-originals/htc-0a5faf76b239b0.source",
+    "localPath": "/assets/photos/htc-0a5faf76b239b0.jpg",
+    "coverHint": "姜炒鸡",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "酱牛肉"
+    ],
+    "title": "酱牛肉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/酱牛肉/酱牛肉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E9%85%B1%E7%89%9B%E8%82%89/%E9%85%B1%E7%89%9B%E8%82%89.jpg",
+    "originalFile": "data-sources/photo-originals/htc-aaa0f1f2119119.source",
+    "localPath": "/assets/photos/htc-aaa0f1f2119119.jpg",
+    "coverHint": "酱牛肉",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "酱排骨"
+    ],
+    "title": "酱排骨",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/酱排骨/酱排骨.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E9%85%B1%E6%8E%92%E9%AA%A8/2.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-34fadc2fa76793.source",
+    "localPath": "/assets/photos/htc-34fadc2fa76793.jpg",
+    "coverHint": "酱排骨-预览图-2",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "茭白炒肉"
+    ],
+    "title": "茭白炒肉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/茭白炒肉/茭白炒肉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E8%8C%AD%E7%99%BD%E7%82%92%E8%82%89/2.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-77632e4f909da5.source",
+    "localPath": "/assets/photos/htc-77632e4f909da5.jpg",
+    "coverHint": "茭白炒肉-预览图-2",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "芥末罗氏虾"
+    ],
+    "title": "芥末罗氏虾",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/芥末罗氏虾/芥末罗氏虾.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E8%8A%A5%E6%9C%AB%E7%BD%97%E6%B0%8F%E8%99%BE/%E8%8A%A5%E6%9C%AB%E7%BD%97%E6%B0%8F%E8%99%BE%E6%88%90%E5%93%81.jpg",
+    "originalFile": "data-sources/photo-originals/htc-c61aa113077b5c.source",
+    "localPath": "/assets/photos/htc-c61aa113077b5c.jpg",
+    "coverHint": "芥末罗氏虾成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "口水鸡"
+    ],
+    "title": "口水鸡",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/口水鸡/口水鸡.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%8F%A3%E6%B0%B4%E9%B8%A1/%E5%8F%A3%E6%B0%B4%E9%B8%A1.jpg",
+    "originalFile": "data-sources/photo-originals/htc-dc93ff485c88a7.source",
+    "localPath": "/assets/photos/htc-dc93ff485c88a7.jpg",
+    "coverHint": "口水鸡",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "荔枝肉"
+    ],
+    "title": "荔枝肉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/荔枝肉/荔枝肉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E8%8D%94%E6%9E%9D%E8%82%89/7.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-1157639fe340eb.source",
+    "localPath": "/assets/photos/htc-1157639fe340eb.jpg",
+    "coverHint": "荔枝肉-预览图-7",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "凉拌鸡丝"
+    ],
+    "title": "凉拌鸡丝",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/凉拌鸡丝/凉拌鸡丝.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D.jpg",
+    "originalFile": "data-sources/photo-originals/htc-d9904098db67b3.source",
+    "localPath": "/assets/photos/htc-d9904098db67b3.jpg",
+    "coverHint": "凉拌鸡丝成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "卤菜"
+    ],
+    "title": "卤菜",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/卤菜/卤菜.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%8D%A4%E8%8F%9C/%E5%8D%A4%E7%89%9B%E8%82%89.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-ad28ce802c9228.source",
+    "localPath": "/assets/photos/htc-ad28ce802c9228.jpg",
+    "coverHint": "卤牛肉",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "梅菜扣肉"
+    ],
+    "title": "梅菜扣肉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/梅菜扣肉/梅菜扣肉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E6%A2%85%E8%8F%9C%E6%89%A3%E8%82%89/4.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-4217ebd7f1e5c4.source",
+    "localPath": "/assets/photos/htc-4217ebd7f1e5c4.jpg",
+    "coverHint": "梅菜扣肉-预览图-4",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "奶酪培根通心粉"
+    ],
+    "title": "奶酪培根通心粉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/奶酪培根通心粉/奶酪培根通心粉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%A5%B6%E9%85%AA%E5%9F%B9%E6%A0%B9%E9%80%9A%E5%BF%83%E7%B2%89/onepot.png",
+    "originalFile": "data-sources/photo-originals/htc-c9c1689e47ff76.source",
+    "localPath": "/assets/photos/htc-c9c1689e47ff76.jpg",
+    "coverHint": "非烘烤成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "农家一碗香"
+    ],
+    "title": "农家一碗香",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/农家一碗香/农家一碗香.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%86%9C%E5%AE%B6%E4%B8%80%E7%A2%97%E9%A6%99/%E5%86%9C%E5%AE%B6%E4%B8%80%E7%A2%97%E9%A6%99%E6%88%90%E5%93%81.jpg",
+    "originalFile": "data-sources/photo-originals/htc-cd64270612fa1d.source",
+    "localPath": "/assets/photos/htc-cd64270612fa1d.jpg",
+    "coverHint": "农家一碗香",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "啤酒鸭"
+    ],
+    "title": "啤酒鸭",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/啤酒鸭/啤酒鸭.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%95%A4%E9%85%92%E9%B8%AD/%E5%95%A4%E9%85%92%E9%B8%AD.jpg",
+    "originalFile": "data-sources/photo-originals/htc-fce469feac21f4.source",
+    "localPath": "/assets/photos/htc-fce469feac21f4.jpg",
+    "coverHint": "啤酒鸭成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "青椒酿"
+    ],
+    "title": "青椒酿",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/青椒酿/青椒酿.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E9%9D%92%E6%A4%92%E9%85%BF/%E6%88%90%E5%93%81.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-f3bcbbe6cbfb35.source",
+    "localPath": "/assets/photos/htc-f3bcbbe6cbfb35.jpg",
+    "coverHint": "青椒酿成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "清蒸鳜鱼"
+    ],
+    "title": "清蒸鳜鱼",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/清蒸鳜鱼/清蒸鳜鱼.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E6%B8%85%E8%92%B8%E9%B3%9C%E9%B1%BC/%E6%B8%85%E8%92%B8%E9%B3%9C%E9%B1%BC%E6%88%90%E5%93%81%E5%9B%BE.jpg",
+    "originalFile": "data-sources/photo-originals/htc-575da7e2ff66ea.source",
+    "localPath": "/assets/photos/htc-575da7e2ff66ea.jpg",
+    "coverHint": "清蒸鳜鱼成品图",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "瘦肉土豆片"
+    ],
+    "title": "瘦肉土豆片",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/瘦肉土豆片/瘦肉土豆片.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E7%98%A6%E8%82%89%E5%9C%9F%E8%B1%86%E7%89%87/%E7%98%A6%E8%82%89%E5%9C%9F%E8%B1%86%E7%89%87.jpg",
+    "originalFile": "data-sources/photo-originals/htc-6e1381b6647edb.source",
+    "localPath": "/assets/photos/htc-6e1381b6647edb.jpg",
+    "coverHint": "瘦肉土豆片-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "水煮牛肉"
+    ],
+    "title": "水煮牛肉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/水煮牛肉/水煮牛肉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E6%B0%B4%E7%85%AE%E7%89%9B%E8%82%89/sznr1.jpg",
+    "originalFile": "data-sources/photo-originals/htc-0d138afee09924.source",
+    "localPath": "/assets/photos/htc-0d138afee09924.jpg",
+    "coverHint": "水煮牛肉-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "无骨鸡爪"
+    ],
+    "title": "无骨鸡爪",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/无骨鸡爪/无骨鸡爪.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E6%97%A0%E9%AA%A8%E9%B8%A1%E7%88%AA/%E6%97%A0%E9%AA%A8%E9%B8%A1%E7%88%AA.jpg",
+    "originalFile": "data-sources/photo-originals/htc-2616a5a03457ab.source",
+    "localPath": "/assets/photos/htc-2616a5a03457ab.jpg",
+    "coverHint": "无骨鸡爪成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "西红柿土豆炖牛肉"
+    ],
+    "title": "西红柿土豆炖牛肉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/西红柿土豆炖牛肉/西红柿土豆炖牛肉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E5%9C%9F%E8%B1%86%E7%82%96%E7%89%9B%E8%82%89/abaaba_1.png",
+    "originalFile": "data-sources/photo-originals/htc-90f04c224709ac.source",
+    "localPath": "/assets/photos/htc-90f04c224709ac.jpg",
+    "coverHint": "西红柿土豆炖牛肉-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "香干芹菜炒肉"
+    ],
+    "title": "香干芹菜炒肉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/香干芹菜炒肉/香干芹菜炒肉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E9%A6%99%E5%B9%B2%E8%8A%B9%E8%8F%9C%E7%82%92%E8%82%89/%E9%A6%99%E5%B9%B2%E8%8A%B9%E8%8F%9C%E7%82%92%E8%82%89.jpg",
+    "originalFile": "data-sources/photo-originals/htc-a2902089367ef8.source",
+    "localPath": "/assets/photos/htc-a2902089367ef8.jpg",
+    "coverHint": "香干芹菜炒肉",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "香菇滑鸡"
+    ],
+    "title": "香菇滑鸡",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/香菇滑鸡/香菇滑鸡.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1.jpg",
+    "originalFile": "data-sources/photo-originals/htc-4f1a2679eb8404.source",
+    "localPath": "/assets/photos/htc-4f1a2679eb8404.jpg",
+    "coverHint": "香菇滑鸡",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "香辣鸡爪煲"
+    ],
+    "title": "香辣鸡爪煲",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/香辣鸡爪煲/香辣鸡爪煲.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E9%A6%99%E8%BE%A3%E9%B8%A1%E7%88%AA%E7%85%B2/result1.jpg",
+    "originalFile": "data-sources/photo-originals/htc-36958538b5b1ee.source",
+    "localPath": "/assets/photos/htc-36958538b5b1ee.jpg",
+    "coverHint": "煮鸡爪",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "湘祁米夫鸭"
+    ],
+    "title": "湘祁米夫鸭",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/湘祁米夫鸭/湘祁米夫鸭.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E6%B9%98%E7%A5%81%E7%B1%B3%E5%A4%AB%E9%B8%AD/%E6%B9%98%E7%A5%81%E7%B1%B3%E5%A4%AB%E9%B8%AD.jpg",
+    "originalFile": "data-sources/photo-originals/htc-6a4a7145b1369b.source",
+    "localPath": "/assets/photos/htc-6a4a7145b1369b.jpg",
+    "coverHint": "湘祁米夫鸭",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "小炒黄牛肉"
+    ],
+    "title": "小炒黄牛肉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/小炒黄牛肉/小炒黄牛肉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%B0%8F%E7%82%92%E9%BB%84%E7%89%9B%E8%82%89/%E5%B0%8F%E7%82%92%E9%BB%84%E7%89%9B%E8%82%89.jpg",
+    "originalFile": "data-sources/photo-originals/htc-824114aa00bd36.source",
+    "localPath": "/assets/photos/htc-824114aa00bd36.jpg",
+    "coverHint": "小炒黄牛肉成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "新疆大盘鸡"
+    ],
+    "title": "新疆大盘鸡",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/新疆大盘鸡/新疆大盘鸡.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E6%96%B0%E7%96%86%E5%A4%A7%E7%9B%98%E9%B8%A1/%E5%A4%A7%E7%9B%98%E9%B8%A1.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-96dd22806c8012.source",
+    "localPath": "/assets/photos/htc-96dd22806c8012.jpg",
+    "coverHint": "大盘鸡",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "羊排焖面"
+    ],
+    "title": "羊排焖面",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/羊排焖面/羊排焖面.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E7%BE%8A%E6%8E%92%E7%84%96%E9%9D%A2/%E7%BE%8A%E6%8E%92%E7%84%96%E9%9D%A2.jpg",
+    "originalFile": "data-sources/photo-originals/htc-dba23a8f0c47dd.source",
+    "localPath": "/assets/photos/htc-dba23a8f0c47dd.jpg",
+    "coverHint": "羊排焖面",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "鱼香茄子"
+    ],
+    "title": "鱼香茄子",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/鱼香茄子/鱼香茄子.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E9%B1%BC%E9%A6%99%E8%8C%84%E5%AD%90/yxqz1.jpg",
+    "originalFile": "data-sources/photo-originals/htc-bfaaef2163ddf7.source",
+    "localPath": "/assets/photos/htc-bfaaef2163ddf7.jpg",
+    "coverHint": "鱼香茄子-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "淄博烧烤"
+    ],
+    "title": "淄博烧烤",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/淄博烧烤/淄博烧烤.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E6%B7%84%E5%8D%9A%E7%83%A7%E7%83%A4/%E6%B7%84%E5%8D%9A%E7%83%A7%E7%83%A4.jpg",
+    "originalFile": "data-sources/photo-originals/htc-abe023d4963738.source",
+    "localPath": "/assets/photos/htc-abe023d4963738.jpg",
+    "coverHint": "淄博烧烤",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "醉排骨"
+    ],
+    "title": "醉排骨",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/醉排骨/醉排骨.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E9%86%89%E6%8E%92%E9%AA%A8/1.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-249efab791e102.source",
+    "localPath": "/assets/photos/htc-249efab791e102.jpg",
+    "coverHint": "醉排骨-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "炸薯条"
+    ],
+    "title": "炸薯条",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/semi-finished/炸薯条/炸薯条.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/semi-finished/%E7%82%B8%E8%96%AF%E6%9D%A1/%E7%82%B8%E8%96%AF%E6%9D%A1.jpg",
+    "originalFile": "data-sources/photo-originals/htc-f3e472bcc3e687.source",
+    "localPath": "/assets/photos/htc-f3e472bcc3e687.jpg",
+    "coverHint": "炸薯条",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "昂刺鱼豆腐汤"
+    ],
+    "title": "昂刺鱼豆腐汤",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/soup/昂刺鱼豆腐汤/昂刺鱼豆腐汤.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/soup/%E6%98%82%E5%88%BA%E9%B1%BC%E8%B1%86%E8%85%90%E6%B1%A4/%E6%98%82%E5%88%BA%E9%B1%BC%E8%B1%86%E8%85%90%E6%B1%A402.jpg",
+    "originalFile": "data-sources/photo-originals/htc-e511d3a4430aac.source",
+    "localPath": "/assets/photos/htc-e511d3a4430aac.jpg",
+    "coverHint": "昂刺鱼豆腐汤-预览图-3",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "菌菇炖乳鸽"
+    ],
+    "title": "菌菇炖乳鸽",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/soup/菌菇炖乳鸽/菌菇炖乳鸽.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/soup/%E8%8F%8C%E8%8F%87%E7%82%96%E4%B9%B3%E9%B8%BD/%E8%8F%8C%E8%8F%87%E7%82%96%E4%B9%B3%E9%B8%BD.jpg",
+    "originalFile": "data-sources/photo-originals/htc-12b1c244a100ef.source",
+    "localPath": "/assets/photos/htc-12b1c244a100ef.jpg",
+    "coverHint": "菌菇炖乳鸽-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "羊肉汤"
+    ],
+    "title": "羊肉汤",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/soup/羊肉汤/羊肉汤.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/soup/%E7%BE%8A%E8%82%89%E6%B1%A4/%E7%BE%8A%E8%82%89%E6%B1%A4.jpg",
+    "originalFile": "data-sources/photo-originals/htc-949bd05cd61f98.source",
+    "localPath": "/assets/photos/htc-949bd05cd61f98.jpg",
+    "coverHint": "羊杂汤",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "银耳莲子粥"
+    ],
+    "title": "银耳莲子粥",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/soup/银耳莲子粥/银耳莲子粥.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/soup/%E9%93%B6%E8%80%B3%E8%8E%B2%E5%AD%90%E7%B2%A5/%E9%93%B6%E8%80%B3%E8%8E%B2%E5%AD%90%E7%B2%A5.png",
+    "originalFile": "data-sources/photo-originals/htc-38acd3af9efb50.source",
+    "localPath": "/assets/photos/htc-38acd3af9efb50.jpg",
+    "coverHint": "银耳莲子粥",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "玉米排骨汤"
+    ],
+    "title": "玉米排骨汤",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/soup/玉米排骨汤/玉米排骨汤.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/soup/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-38f5fbfaae4052.source",
+    "localPath": "/assets/photos/htc-38f5fbfaae4052.jpg",
+    "coverHint": "玉米排骨汤-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "朱雀汤"
+    ],
+    "title": "朱雀汤",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/soup/朱雀汤/朱雀汤.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/soup/%E6%9C%B1%E9%9B%80%E6%B1%A4/%E6%9C%B1%E9%9B%80%E6%B1%A4.jpg",
+    "originalFile": "data-sources/photo-originals/htc-bb2673fc51ecaa.source",
+    "localPath": "/assets/photos/htc-bb2673fc51ecaa.jpg",
+    "coverHint": "朱雀汤-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "炒凉粉"
+    ],
+    "title": "炒凉粉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/staple/炒凉粉/炒凉粉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/staple/%E7%82%92%E5%87%89%E7%B2%89/chaoliangfen.jpg",
+    "originalFile": "data-sources/photo-originals/htc-414dff648871bb.source",
+    "localPath": "/assets/photos/htc-414dff648871bb.jpg",
+    "coverHint": "炒凉粉成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "炒意大利面"
+    ],
+    "title": "炒意大利面",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/staple/炒意大利面/炒意大利面.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/staple/%E7%82%92%E6%84%8F%E5%A4%A7%E5%88%A9%E9%9D%A2/a.jpg",
+    "originalFile": "data-sources/photo-originals/htc-392047faad0436.source",
+    "localPath": "/assets/photos/htc-392047faad0436.jpg",
+    "coverHint": "意大利面",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "基础牛奶面包"
+    ],
+    "title": "基础牛奶面包",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/staple/基础牛奶面包/基础牛奶面包.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/staple/%E5%9F%BA%E7%A1%80%E7%89%9B%E5%A5%B6%E9%9D%A2%E5%8C%85/5-1%E6%88%90%E5%93%81.jpg",
+    "originalFile": "data-sources/photo-originals/htc-ec9f0780bddb3f.source",
+    "localPath": "/assets/photos/htc-ec9f0780bddb3f.jpg",
+    "coverHint": "基础牛奶面包-预览图-10",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "鲣鱼海苔玉米饭"
+    ],
+    "title": "鲣鱼海苔玉米饭",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/staple/鲣鱼海苔玉米饭/鲣鱼海苔玉米饭.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/staple/%E9%B2%A3%E9%B1%BC%E6%B5%B7%E8%8B%94%E7%8E%89%E7%B1%B3%E9%A5%AD/%E7%B1%B3%E9%A5%AD.jpg",
+    "originalFile": "data-sources/photo-originals/htc-c3250cf8bae4fd.source",
+    "localPath": "/assets/photos/htc-c3250cf8bae4fd.jpg",
+    "coverHint": "鲣鱼海苔玉米饭-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "酱拌荞麦面"
+    ],
+    "title": "酱拌荞麦面",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/staple/酱拌荞麦面/酱拌荞麦面.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/staple/%E9%85%B1%E6%8B%8C%E8%8D%9E%E9%BA%A6%E9%9D%A2/2.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-c638d9f85df8f0.source",
+    "localPath": "/assets/photos/htc-c638d9f85df8f0.jpg",
+    "coverHint": "酱拌荞麦面-预览图-2",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "烙饼"
+    ],
+    "title": "烙饼",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/staple/烙饼/烙饼.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/staple/%E7%83%99%E9%A5%BC/%E6%88%90%E5%93%81.jpg",
+    "originalFile": "data-sources/photo-originals/htc-f5276d1d68214b.source",
+    "localPath": "/assets/photos/htc-f5276d1d68214b.jpg",
+    "coverHint": "烙饼-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "凉粉"
+    ],
+    "title": "凉粉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/staple/凉粉/凉粉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/staple/%E5%87%89%E7%B2%89/lf1.jpg",
+    "originalFile": "data-sources/photo-originals/htc-83c2759e7cb25a.source",
+    "localPath": "/assets/photos/htc-83c2759e7cb25a.jpg",
+    "coverHint": "凉粉-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "日式咖喱饭"
+    ],
+    "title": "日式咖喱饭",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/staple/日式咖喱饭/日式咖喱饭.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/staple/%E6%97%A5%E5%BC%8F%E5%92%96%E5%96%B1%E9%A5%AD/%E6%88%90%E5%93%81.jpg",
+    "originalFile": "data-sources/photo-originals/htc-571da379bc04a5.source",
+    "localPath": "/assets/photos/htc-571da379bc04a5.jpg",
+    "coverHint": "日式咖喱饭成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "陕西油泼面"
+    ],
+    "title": "陕西油泼面",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/staple/陕西油泼面/陕西油泼面.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/staple/%E9%99%95%E8%A5%BF%E6%B2%B9%E6%B3%BC%E9%9D%A2/%E6%88%90%E5%93%81.png",
+    "originalFile": "data-sources/photo-originals/htc-9835d25396e158.source",
+    "localPath": "/assets/photos/htc-9835d25396e158.jpg",
+    "coverHint": "陕西油泼面",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "芝麻烧饼"
+    ],
+    "title": "芝麻烧饼",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/staple/烧饼/芝麻烧饼.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/staple/%E7%83%A7%E9%A5%BC/%E8%8A%9D%E9%BA%BB%E7%83%A7%E9%A5%BC.jpg",
+    "originalFile": "data-sources/photo-originals/htc-44c3bb871ebac6.source",
+    "localPath": "/assets/photos/htc-44c3bb871ebac6.jpg",
+    "coverHint": "芝麻烧饼-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "西红柿鸡蛋挂面"
+    ],
+    "title": "西红柿鸡蛋挂面",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/staple/西红柿鸡蛋挂面/西红柿鸡蛋挂面.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/staple/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E9%B8%A1%E8%9B%8B%E6%8C%82%E9%9D%A2/tomatoNoodle.jpg",
+    "originalFile": "data-sources/photo-originals/htc-49e4e1e85bbfe8.source",
+    "localPath": "/assets/photos/htc-49e4e1e85bbfe8.jpg",
+    "coverHint": "西红柿鸡蛋面",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "白灼菜心"
+    ],
+    "title": "白灼菜心",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/白灼菜心/白灼菜心.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E7%99%BD%E7%81%BC%E8%8F%9C%E5%BF%83/%E7%99%BD%E7%81%BC%E8%8F%9C%E5%BF%83.jpg",
+    "originalFile": "data-sources/photo-originals/htc-c8756846df80e0.source",
+    "localPath": "/assets/photos/htc-c8756846df80e0.jpg",
+    "coverHint": "白灼菜心",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "包菜炒鸡蛋粉丝"
+    ],
+    "title": "包菜炒鸡蛋粉丝",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/包菜炒鸡蛋粉丝/包菜炒鸡蛋粉丝.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D/1.jpg",
+    "originalFile": "data-sources/photo-originals/htc-1a65efb5c3b641.source",
+    "localPath": "/assets/photos/htc-1a65efb5c3b641.jpg",
+    "coverHint": "包菜炒鸡蛋粉丝-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "菠菜炒鸡蛋"
+    ],
+    "title": "菠菜炒鸡蛋",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/菠菜炒鸡蛋/菠菜炒鸡蛋.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.jpg",
+    "originalFile": "data-sources/photo-originals/htc-20f6144a04ec88.source",
+    "localPath": "/assets/photos/htc-20f6144a04ec88.jpg",
+    "coverHint": "菠菜炒鸡蛋-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "干锅花菜"
+    ],
+    "title": "干锅花菜",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/干锅花菜/干锅花菜.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C.jpg",
+    "originalFile": "data-sources/photo-originals/htc-9a9db7b859276b.source",
+    "localPath": "/assets/photos/htc-9a9db7b859276b.jpg",
+    "coverHint": "干锅花菜成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "蚝油三鲜菇"
+    ],
+    "title": "蚝油三鲜菇",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/蚝油三鲜菇/蚝油三鲜菇.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E8%9A%9D%E6%B2%B9%E4%B8%89%E9%B2%9C%E8%8F%87/2.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-a4b59bbb98523c.source",
+    "localPath": "/assets/photos/htc-a4b59bbb98523c.jpg",
+    "coverHint": "蚝油三鲜菇-预览图-2",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "红烧冬瓜"
+    ],
+    "title": "红烧冬瓜",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/红烧冬瓜/红烧冬瓜.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E7%BA%A2%E7%83%A7%E5%86%AC%E7%93%9C/2.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-afde2c6a34186f.source",
+    "localPath": "/assets/photos/htc-afde2c6a34186f.jpg",
+    "coverHint": "红烧冬瓜-预览图-2",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "话梅煮毛豆"
+    ],
+    "title": "话梅煮毛豆",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/话梅煮毛豆/话梅煮毛豆.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E8%AF%9D%E6%A2%85%E7%85%AE%E6%AF%9B%E8%B1%86/1.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-d50d59c1ca77bc.source",
+    "localPath": "/assets/photos/htc-d50d59c1ca77bc.jpg",
+    "coverHint": "话梅煮毛豆-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "鸡蛋羹"
+    ],
+    "title": "鸡蛋羹",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/鸡蛋羹/鸡蛋羹.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%BE%B9/%E9%B8%A1%E8%9B%8B%E7%BE%B9.jpg",
+    "originalFile": "data-sources/photo-originals/htc-afbed089557895.source",
+    "localPath": "/assets/photos/htc-afbed089557895.jpg",
+    "coverHint": "鸡蛋羹成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "微波炉鸡蛋羹"
+    ],
+    "title": "微波炉鸡蛋羹",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/鸡蛋羹/微波炉鸡蛋羹.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%BE%B9/%E5%BE%AE%E6%B3%A2%E7%82%89%E9%B8%A1%E8%9B%8B%E7%BE%B9.jpg",
+    "originalFile": "data-sources/photo-originals/htc-ecae5220671c39.source",
+    "localPath": "/assets/photos/htc-ecae5220671c39.jpg",
+    "coverHint": "微波炉鸡蛋羹",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "椒盐玉米"
+    ],
+    "title": "椒盐玉米",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/椒盐玉米/椒盐玉米.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E6%A4%92%E7%9B%90%E7%8E%89%E7%B1%B3/%E6%A4%92%E7%9B%90%E7%8E%89%E7%B1%B3.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-dea3a1be2e77f3.source",
+    "localPath": "/assets/photos/htc-dea3a1be2e77f3.jpg",
+    "coverHint": "椒盐玉米",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "烤茄子"
+    ],
+    "title": "烤茄子",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/烤茄子/烤茄子.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E7%83%A4%E8%8C%84%E5%AD%90/%E7%83%A4%E8%8C%84%E5%AD%90.jpg",
+    "originalFile": "data-sources/photo-originals/htc-6573f2eb3d7f33.source",
+    "localPath": "/assets/photos/htc-6573f2eb3d7f33.jpg",
+    "coverHint": "烤茄子-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "榄菜肉末四季豆"
+    ],
+    "title": "榄菜肉末四季豆",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/榄菜肉末四季豆/榄菜肉末四季豆.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E6%A6%84%E8%8F%9C%E8%82%89%E6%9C%AB%E5%9B%9B%E5%AD%A3%E8%B1%86/%E6%A6%84%E8%8F%9C%E8%82%89%E6%9C%AB%E5%9B%9B%E5%AD%A3%E8%B1%86.JPG",
+    "originalFile": "data-sources/photo-originals/htc-902ce562e2268d.source",
+    "localPath": "/assets/photos/htc-902ce562e2268d.jpg",
+    "coverHint": "榄菜肉末四季豆成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "凉拌木耳"
+    ],
+    "title": "凉拌木耳",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/凉拌木耳/凉拌木耳.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E6%9C%A8%E8%80%B3/10.jpg",
+    "originalFile": "data-sources/photo-originals/htc-9d5b2964d96ab5.source",
+    "localPath": "/assets/photos/htc-9d5b2964d96ab5.jpg",
+    "coverHint": "凉拌木耳-预览图-10",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "凉拌莴笋"
+    ],
+    "title": "凉拌莴笋",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/凉拌莴笋/凉拌莴笋.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E8%8E%B4%E7%AC%8B/1.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-fc120554b9fc57.source",
+    "localPath": "/assets/photos/htc-fc120554b9fc57.jpg",
+    "coverHint": "凉拌莴笋-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "乾隆白菜"
+    ],
+    "title": "乾隆白菜",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/乾隆白菜/乾隆白菜.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E4%B9%BE%E9%9A%86%E7%99%BD%E8%8F%9C/%E4%B9%BE%E9%9A%86%E7%99%BD%E8%8F%9C.jpg",
+    "originalFile": "data-sources/photo-originals/htc-e9b1f03369e37a.source",
+    "localPath": "/assets/photos/htc-e9b1f03369e37a.jpg",
+    "coverHint": "乾隆白菜成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "芹菜拌茶树菇"
+    ],
+    "title": "芹菜拌茶树菇",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/芹菜拌茶树菇/芹菜拌茶树菇.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E8%8A%B9%E8%8F%9C%E6%8B%8C%E8%8C%B6%E6%A0%91%E8%8F%87/%E8%8A%B9%E8%8F%9C%E6%8B%8C%E8%8C%B6%E6%A0%91%E8%8F%87.jpg",
+    "originalFile": "data-sources/photo-originals/htc-47b0d27fb06bcb.source",
+    "localPath": "/assets/photos/htc-47b0d27fb06bcb.jpg",
+    "coverHint": "芹菜拌茶树菇成品",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "上汤娃娃菜"
+    ],
+    "title": "上汤娃娃菜",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/上汤娃娃菜/上汤娃娃菜.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C.png",
+    "originalFile": "data-sources/photo-originals/htc-a05b627440bbbb.source",
+    "localPath": "/assets/photos/htc-a05b627440bbbb.jpg",
+    "coverHint": "上汤娃娃菜",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "蒜蓉炒芹菜"
+    ],
+    "title": "蒜蓉炒芹菜",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/蒜蓉炒芹菜/蒜蓉炒芹菜.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C.jpg",
+    "originalFile": "data-sources/photo-originals/htc-35b2e221aa1e47.source",
+    "localPath": "/assets/photos/htc-35b2e221aa1e47.jpg",
+    "coverHint": "蒜蓉炒芹菜",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "蒜蓉空心菜"
+    ],
+    "title": "蒜蓉空心菜",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/蒜蓉空心菜/蒜蓉空心菜.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%A9%BA%E5%BF%83%E8%8F%9C/1.JPG",
+    "originalFile": "data-sources/photo-originals/htc-a1b0c1fdfc0656.source",
+    "localPath": "/assets/photos/htc-a1b0c1fdfc0656.jpg",
+    "coverHint": "蒜蓉空心菜-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "糖拌西红柿"
+    ],
+    "title": "糖拌西红柿",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/糖拌西红柿/糖拌西红柿.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E7%B3%96%E6%8B%8C%E8%A5%BF%E7%BA%A2%E6%9F%BF/%E7%81%AB%E5%B1%B1%E9%A3%98%E9%9B%AA.jpg",
+    "originalFile": "data-sources/photo-originals/htc-d051be3bc11e46.source",
+    "localPath": "/assets/photos/htc-d051be3bc11e46.jpg",
+    "coverHint": "糖拌西红柿-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "莴笋叶煎饼"
+    ],
+    "title": "莴笋叶煎饼",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/莴笋叶煎饼/莴笋叶煎饼.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E8%8E%B4%E7%AC%8B%E5%8F%B6%E7%85%8E%E9%A5%BC/3.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-a294a849e9a5f7.source",
+    "localPath": "/assets/photos/htc-a294a849e9a5f7.jpg",
+    "coverHint": "莴笋叶煎饼-预览图-3",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "西红柿豆腐汤羹"
+    ],
+    "title": "西红柿豆腐汤羹",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/西红柿豆腐汤羹/西红柿豆腐汤羹.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E8%B1%86%E8%85%90%E6%B1%A4%E7%BE%B9/1.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-2a19546cdca86a.source",
+    "localPath": "/assets/photos/htc-2a19546cdca86a.jpg",
+    "coverHint": "西红柿豆腐汤羹-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "西葫芦炒鸡蛋"
+    ],
+    "title": "西葫芦炒鸡蛋",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/西葫芦炒鸡蛋/西葫芦炒鸡蛋.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-4d2ca8f35f3b92.source",
+    "localPath": "/assets/photos/htc-4d2ca8f35f3b92.jpg",
+    "coverHint": "西葫芦炒鸡蛋",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "洋葱炒鸡蛋"
+    ],
+    "title": "洋葱炒鸡蛋",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/洋葱炒鸡蛋/洋葱炒鸡蛋.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E6%B4%8B%E8%91%B1%E7%82%92%E9%B8%A1%E8%9B%8B/1.jpeg",
+    "originalFile": "data-sources/photo-originals/htc-11b4b5d7abe0ba.source",
+    "localPath": "/assets/photos/htc-11b4b5d7abe0ba.jpg",
+    "coverHint": "洋葱炒鸡蛋-预览图-1",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked",
+    "changes": "Cropped to square and compressed"
+  },
+  {
+    "names": [
+      "扬州炒饭"
+    ],
+    "title": "揚州炒飯 - 基隆茶餐廳",
+    "repository": "https://commons.wikimedia.org",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "creator": "Andy Li",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E6%8F%9A%E5%B7%9E%E7%82%92%E9%A3%AF_-_%E5%9F%BA%E9%9A%86%E8%8C%B6%E9%A4%90%E5%BB%B3.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E6%8F%9A%E5%B7%9E%E7%82%92%E9%A3%AF_-_%E5%9F%BA%E9%9A%86%E8%8C%B6%E9%A4%90%E5%BB%B3.jpg/330px-%E6%8F%9A%E5%B7%9E%E7%82%92%E9%A3%AF_-_%E5%9F%BA%E9%9A%86%E8%8C%B6%E9%A4%90%E5%BB%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "originalFile": "data-sources/photo-originals/commons-7f0157e24b1f4f.source",
+    "localPath": "/assets/photos/commons-7f0157e24b1f4f.jpg",
+    "changes": "Cropped to square and compressed",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "牛肉炒饭"
+    ],
+    "title": "Fried rice with beef and some vegetable",
+    "repository": "https://commons.wikimedia.org",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Peachyeung316",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Fried_rice_with_beef_and_some_vegetable.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Fried_rice_with_beef_and_some_vegetable.jpg/330px-Fried_rice_with_beef_and_some_vegetable.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "originalFile": "data-sources/photo-originals/commons-dc7303e4d0fa85.source",
+    "localPath": "/assets/photos/commons-dc7303e4d0fa85.jpg",
+    "changes": "Cropped to square and compressed",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "葱油拌面"
+    ],
+    "title": "Shanghai oil noodle",
+    "repository": "https://commons.wikimedia.org",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "creator": "HanWei's EXP from (optional)",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shanghai_oil_noodle.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Shanghai_oil_noodle.jpg/330px-Shanghai_oil_noodle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "originalFile": "data-sources/photo-originals/commons-4d8af550d1edc5.source",
+    "localPath": "/assets/photos/commons-4d8af550d1edc5.jpg",
+    "changes": "Cropped to square and compressed",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "炸酱面"
+    ],
+    "title": "Zhajiangmian in Handan",
+    "repository": "https://commons.wikimedia.org",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "我乃野云鹤",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Zhajiangmian_in_Handan.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Zhajiangmian_in_Handan.jpg/330px-Zhajiangmian_in_Handan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "originalFile": "data-sources/photo-originals/commons-11035a90a24683.source",
+    "localPath": "/assets/photos/commons-11035a90a24683.jpg",
+    "changes": "Cropped to square and compressed",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "兰州牛肉面"
+    ],
+    "title": "Lanzhou Ramen",
+    "repository": "https://commons.wikimedia.org",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "Berthe",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Lanzhou_Ramen.JPG",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lanzhou_Ramen.JPG/330px-Lanzhou_Ramen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "originalFile": "data-sources/photo-originals/commons-e3b6fb31e4b9c7.source",
+    "localPath": "/assets/photos/commons-e3b6fb31e4b9c7.jpg",
+    "changes": "Cropped to square and compressed",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "热干面"
+    ],
+    "title": "Hot Dry Noodles",
+    "repository": "https://commons.wikimedia.org",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "ZhengZhou",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hot_Dry_Noodles.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Hot_Dry_Noodles.jpg/330px-Hot_Dry_Noodles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "originalFile": "data-sources/photo-originals/commons-7b660a16947178.source",
+    "localPath": "/assets/photos/commons-7b660a16947178.jpg",
+    "changes": "Cropped to square and compressed",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "担担面"
+    ],
+    "title": "Dandannoodles",
+    "repository": "https://commons.wikimedia.org",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "creator": "Alpha from Melbourne, Australia",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dandannoodles.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dandannoodles.jpg/330px-Dandannoodles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "originalFile": "data-sources/photo-originals/commons-fcc666bb659a74.source",
+    "localPath": "/assets/photos/commons-fcc666bb659a74.jpg",
+    "changes": "Cropped to square and compressed",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "韩式拌饭"
+    ],
+    "title": "Korean.food-Bibimbap-02",
+    "repository": "https://commons.wikimedia.org",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "creator": "abex (a flickr user)",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Korean.food-Bibimbap-02.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Korean.food-Bibimbap-02.jpg/330px-Korean.food-Bibimbap-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "originalFile": "data-sources/photo-originals/commons-1272a1f5063873.source",
+    "localPath": "/assets/photos/commons-1272a1f5063873.jpg",
+    "changes": "Cropped to square and compressed",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "鸡蛋三明治"
+    ],
+    "title": "Egg Sandwich",
+    "repository": "https://commons.wikimedia.org",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "David Gossow",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Egg_Sandwich.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Egg_Sandwich.jpg/330px-Egg_Sandwich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "originalFile": "data-sources/photo-originals/commons-ac46663abb3201.source",
+    "localPath": "/assets/photos/commons-ac46663abb3201.jpg",
+    "changes": "Cropped to square and compressed",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "虾仁炒饭"
+    ],
+    "title": "HK 北區 North District 上水中心 Sheung Shui Centre 商場 shopping mall shop 上海姥姥 Shanghai Lao Lao Restaurant food 虾仁炒飯 Peeled prawn fried rice with egg September 2022 Px3 05",
+    "repository": "https://commons.wikimedia.org",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "GKWOCK CTAING HILLTAIN",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:HK_%E5%8C%97%E5%8D%80_North_District_%E4%B8%8A%E6%B0%B4%E4%B8%AD%E5%BF%83_Sheung_Shui_Centre_%E5%95%86%E5%A0%B4_shopping_mall_shop_%E4%B8%8A%E6%B5%B7%E5%A7%A5%E5%A7%A5_Shanghai_Lao_Lao_Restaurant_food_%E8%99%BE%E4%BB%81%E7%82%92%E9%A3%AF_Peeled_prawn_fried_rice_with_egg_September_2022_Px3_05.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/HK_%E5%8C%97%E5%8D%80_North_District_%E4%B8%8A%E6%B0%B4%E4%B8%AD%E5%BF%83_Sheung_Shui_Centre_%E5%95%86%E5%A0%B4_shopping_mall_shop_%E4%B8%8A%E6%B5%B7%E5%A7%A5%E5%A7%A5_Shanghai_Lao_Lao_Restaurant_food_%E8%99%BE%E4%BB%81%E7%82%92%E9%A3%AF_Peeled_prawn_fried_rice_with_egg_September_2022_Px3_05.jpg/330px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "originalFile": "data-sources/photo-originals/commons-bf1f18352b588d.source",
+    "localPath": "/assets/photos/commons-bf1f18352b588d.jpg",
+    "changes": "Cropped to square and compressed",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "蛋炒饭"
+    ],
+    "title": "Fried rice in home",
+    "repository": "https://commons.wikimedia.org",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Peachyeung316",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Fried_rice_in_home.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Fried_rice_in_home.jpg/330px-Fried_rice_in_home.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "originalFile": "data-sources/photo-originals/commons-06b07b61f01177.source",
+    "localPath": "/assets/photos/commons-06b07b61f01177.jpg",
+    "changes": "Cropped to square and compressed",
+    "reviewStatus": "approved",
+    "reviewNote": "Dish name and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "照烧鸡腿饭"
+    ],
+    "title": "照燒雞腿飯",
+    "sourcePage": "https://icook.tw/recipes/447830",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/447830/19393ab7d7fb9244.jpg",
+    "creator": "周庭伃",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-734073089d5bd6.source",
+    "localPath": "/assets/photos/web-734073089d5bd6.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "滑蛋牛肉饭"
+    ],
+    "title": "滑蛋牛肉飯",
+    "sourcePage": "https://icook.tw/recipes/286786",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/286786/02fe5eea5ae43824.jpg",
+    "creator": "Ruby Ru",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-61cef2aa7acb28.source",
+    "localPath": "/assets/photos/web-61cef2aa7acb28.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "番茄鸡蛋面"
+    ],
+    "title": "番茄雞蛋麵",
+    "sourcePage": "https://icook.tw/recipes/462681",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/462681/76ee96d930a2980d.jpg",
+    "creator": "又銘",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-a340986731b848.source",
+    "localPath": "/assets/photos/web-a340986731b848.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "蔬菜鸡肉卷"
+    ],
+    "title": "低卡～蔬菜雞肉卷",
+    "sourcePage": "https://icook.tw/recipes/463141",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/463141/fea4585aa7d9875a.jpg",
+    "creator": "企鵝好愛煮",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-1cd0efbc5bff56.source",
+    "localPath": "/assets/photos/web-1cd0efbc5bff56.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "香菇鸡肉粥"
+    ],
+    "title": "香菇雞肉粥",
+    "sourcePage": "https://icook.tw/recipes/479972",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/479972/be0ab74e4b1de57c.jpg",
+    "creator": "酥炸星星☆彡",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-7afce9971ed66d.source",
+    "localPath": "/assets/photos/web-7afce9971ed66d.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "西芹炒虾仁"
+    ],
+    "title": "西芹炒蝦仁",
+    "sourcePage": "https://icook.tw/recipes/160505",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/160505/0879b907a59b48b0.jpg",
+    "creator": "林志勳",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-0bb5541eb0df64.source",
+    "localPath": "/assets/photos/web-0bb5541eb0df64.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "鸡肉藜麦饭"
+    ],
+    "title": "南瓜雞肉藜麥飯",
+    "sourcePage": "https://icook.tw/recipes/247734",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/247734/5035c59f9a84f5df.jpg",
+    "creator": "小喬君Joyc",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-6edc88a4c80cc8.source",
+    "localPath": "/assets/photos/web-6edc88a4c80cc8.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "鸡蛋豆腐煲"
+    ],
+    "title": "雞蛋豆腐煲",
+    "sourcePage": "https://icook.tw/recipes/386427",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/386427/9c05b5baa8847121.jpg",
+    "creator": "Yvonne的響食天堂",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-156ed90ed2adb5.source",
+    "localPath": "/assets/photos/web-156ed90ed2adb5.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "韭菜猪肉水饺"
+    ],
+    "title": "韭菜豬肉水餃/蒸餃",
+    "sourcePage": "https://icook.tw/recipes/447933",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/447933/c0f400dbd0d6366c.jpg",
+    "creator": "料理男子紀錄🍳",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-4f87f72e8716e7.source",
+    "localPath": "/assets/photos/web-4f87f72e8716e7.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "红烧牛肉面"
+    ],
+    "title": "紅燒牛肉麵",
+    "sourcePage": "https://icook.tw/recipes/495645",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/495645/5eed6886732d9681.jpg",
+    "creator": "懶人下廚Milkie",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-8f3c04f767fffe.source",
+    "localPath": "/assets/photos/web-8f3c04f767fffe.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "家常豆腐"
+    ],
+    "title": "家常豆腐",
+    "sourcePage": "https://icook.tw/recipes/486389",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/486389/c0b9d0c1c51d3008.jpg",
+    "creator": "瑜瑜",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-00ceeae9f5fd82.source",
+    "localPath": "/assets/photos/web-00ceeae9f5fd82.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "豆角焖面"
+    ],
+    "title": "豆角燜麵",
+    "sourcePage": "https://icook.tw/recipes/210119",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/210119/ae2183bc9822eda3.jpg",
+    "creator": "嚴媽媽小食記",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-975e4777df64a0.source",
+    "localPath": "/assets/photos/web-975e4777df64a0.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "海带豆腐味噌汤"
+    ],
+    "title": "海帶豆腐味噌湯",
+    "sourcePage": "https://icook.tw/recipes/424858",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/424858/c969a832f67eb0b2.jpg",
+    "creator": "Yami's Handmade",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-84302f39ed7dff.source",
+    "localPath": "/assets/photos/web-84302f39ed7dff.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "莓果燕麦杯"
+    ],
+    "title": "黑木耳凍佐莓果燕麥杯．柯媽媽の植物燕窩",
+    "sourcePage": "https://icook.tw/recipes/367149",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/367149/8d80780c9bbff246.jpg",
+    "creator": "Komama",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-8807b7e88605b0.source",
+    "localPath": "/assets/photos/web-8807b7e88605b0.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "清蒸鱼"
+    ],
+    "title": "清蒸魚",
+    "sourcePage": "https://icook.tw/recipes/491805",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/491805/b48d15dec2e3e9b0.jpg",
+    "creator": "Jn",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-fee3c2bab59151.source",
+    "localPath": "/assets/photos/web-fee3c2bab59151.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "冬瓜汤"
+    ],
+    "title": "冬瓜湯",
+    "sourcePage": "https://icook.tw/recipes/495114",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/495114/95c94f191fb0c44a.jpg",
+    "creator": "Charlotte",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-dc52c1ca2ba3e5.source",
+    "localPath": "/assets/photos/web-dc52c1ca2ba3e5.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "蒸南瓜"
+    ],
+    "title": "蒸南瓜（整顆）",
+    "sourcePage": "https://icook.tw/recipes/470568",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/470568/51383bfda62dd542.jpg",
+    "creator": "Charlotte",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-36bb2955a56394.source",
+    "localPath": "/assets/photos/web-36bb2955a56394.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "蒜蓉蒸娃娃菜"
+    ],
+    "title": "蒜蓉蒸娃娃菜",
+    "sourcePage": "https://icook.tw/recipes/183119",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/183119/096bb2c10239b105.jpg",
+    "creator": "Pattie",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-600eda57a3b1ea.source",
+    "localPath": "/assets/photos/web-600eda57a3b1ea.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "盐水虾"
+    ],
+    "title": "鹽水蝦",
+    "sourcePage": "https://icook.tw/recipes/456729",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/456729/2e22b283fe48d1df.jpg",
+    "creator": "松子",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-e3b52be093eca8.source",
+    "localPath": "/assets/photos/web-e3b52be093eca8.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "卤牛肉"
+    ],
+    "title": "滷牛肉",
+    "sourcePage": "https://icook.tw/recipes/483993",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/483993/b5d6177c1cb86214.jpg",
+    "creator": "葳葳",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-1e37743a19f855.source",
+    "localPath": "/assets/photos/web-1e37743a19f855.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "鸡胸肉饼"
+    ],
+    "title": "毛豆雞胸肉餅",
+    "sourcePage": "https://icook.tw/recipes/436968",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/436968/3b77a83850082ca8.jpg",
+    "creator": "Katie",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-7f1314c385e2d7.source",
+    "localPath": "/assets/photos/web-7f1314c385e2d7.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "牛肉豆腐煲"
+    ],
+    "title": "鮮蝦牛肉豆腐煲",
+    "sourcePage": "https://icook.tw/recipes/495794",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/495794/1379ad3db54c661b.jpg",
+    "creator": "KEN",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-062be1e9a4c111.source",
+    "localPath": "/assets/photos/web-062be1e9a4c111.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "葱爆羊肉"
+    ],
+    "title": "蔥爆羊肉",
+    "sourcePage": "https://icook.tw/recipes/486918",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/486918/d3d9fcdb08ffe489.jpg",
+    "creator": "藍翎",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-8ace65c07fc2c8.source",
+    "localPath": "/assets/photos/web-8ace65c07fc2c8.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "香煎三文鱼"
+    ],
+    "title": "香煎鮭魚(三文魚)",
+    "sourcePage": "https://icook.tw/recipes/424131",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/424131/f8bf2c2b28c09ca9.jpg",
+    "creator": "家和&曉媛 ChiaYuan",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-d24e98dd6f76d8.source",
+    "localPath": "/assets/photos/web-d24e98dd6f76d8.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "家常炒饼"
+    ],
+    "title": "家常炒餅",
+    "sourcePage": "https://icook.tw/recipes/293000",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/293000/4db834a8550cc68d.jpg",
+    "creator": "小葵",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-2f7e64ae9beeec.source",
+    "localPath": "/assets/photos/web-2f7e64ae9beeec.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "牛肉炒河粉"
+    ],
+    "title": "牛肉炒河粉",
+    "sourcePage": "https://icook.tw/recipes/475026",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/475026/139bfc2868cb7d2c.jpg",
+    "creator": "廚房女漢子Rita's",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-7e99c716aff0ac.source",
+    "localPath": "/assets/photos/web-7e99c716aff0ac.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "红烧鸡块"
+    ],
+    "title": "葷菜-西洋紅燒雞塊",
+    "sourcePage": "https://icook.tw/recipes/178994",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/178994/bf160efd98cb9f91.jpg",
+    "creator": "Wichitacc",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-a21eadb8481551.source",
+    "localPath": "/assets/photos/web-a21eadb8481551.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "鱼香豆腐"
+    ],
+    "title": "魚香豆腐",
+    "sourcePage": "https://icook.tw/recipes/449559",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/449559/b8e6acffbd9ab222.jpg",
+    "creator": "Vivivya",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-45409d35767c7c.source",
+    "localPath": "/assets/photos/web-45409d35767c7c.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "香辣虾"
+    ],
+    "title": "香辣蝦",
+    "sourcePage": "https://icook.tw/recipes/456275",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/456275/0f55be29e2bdee37.jpg",
+    "creator": "Wendy",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-38e67727a06671.source",
+    "localPath": "/assets/photos/web-38e67727a06671.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "杂粮饭"
+    ],
+    "title": "雜糧飯",
+    "sourcePage": "https://icook.tw/recipes/167787",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/167787/1f2c12b672ca4603.jpg",
+    "creator": "FUNli original",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-14b014de85449a.source",
+    "localPath": "/assets/photos/web-14b014de85449a.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "冰糖银耳莲子羹"
+    ],
+    "title": "🍙諾麻小灶咖🍙冰糖銀耳蓮子羹",
+    "sourcePage": "https://icook.tw/recipes/281417",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/281417/d154bb16670d7e79.jpg",
+    "creator": "諾哥麻迷",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-1ef224680f15ab.source",
+    "localPath": "/assets/photos/web-1ef224680f15ab.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "红豆薏米粥"
+    ],
+    "title": "紅豆薏米粥",
+    "sourcePage": "https://icook.tw/recipes/404466",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/404466/4e8d935987ac585c.jpg",
+    "creator": "灶頭鑊尾",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-258e4b15e66833.source",
+    "localPath": "/assets/photos/web-258e4b15e66833.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "核桃芝麻糊"
+    ],
+    "title": "核桃芝麻糊",
+    "sourcePage": "https://icook.tw/recipes/340352",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/340352/bdf9b65f32d8a34a.jpg",
+    "creator": "阿卿-輕鬆學料理鄧正中老師指導",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-7c329e9d128a4a.source",
+    "localPath": "/assets/photos/web-7c329e9d128a4a.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "蔬果沙拉"
+    ],
+    "title": "蔬果沙拉",
+    "sourcePage": "https://icook.tw/recipes/411606",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/411606/75b9890e9bb03e5f.jpg",
+    "creator": "YYC",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-551885a31454f0.source",
+    "localPath": "/assets/photos/web-551885a31454f0.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "蒸三文鱼"
+    ],
+    "title": "清蒸鮭魚",
+    "sourcePage": "https://icook.tw/recipes/485056",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/485056/fac341d3edb31c5d.jpg",
+    "creator": "YuanRu Wang",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-5d70a081dd310c.source",
+    "localPath": "/assets/photos/web-5d70a081dd310c.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "杂粮粥"
+    ],
+    "title": "豆香雜糧粥",
+    "sourcePage": "https://icook.tw/recipes/217547",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/217547/72e49a259d8fc160.jpg",
+    "creator": "主婦食堂",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-b3a5f6f732b2d7.source",
+    "localPath": "/assets/photos/web-b3a5f6f732b2d7.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "凉拌鸡胸"
+    ],
+    "title": "涼拌雞胸肉",
+    "sourcePage": "https://icook.tw/recipes/493015",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/493015/25b866ed36355a04.jpg",
+    "creator": "海遙",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-2e3393d7562fc0.source",
+    "localPath": "/assets/photos/web-2e3393d7562fc0.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "上汤菠菜"
+    ],
+    "title": "是菜不是湯之《上湯菠菜》",
+    "sourcePage": "https://icook.tw/recipes/364646",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/364646/ba1b23ab1b137393.jpg",
+    "creator": "食光手作",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-6827109fa9325c.source",
+    "localPath": "/assets/photos/web-6827109fa9325c.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "蒸蛋羹"
+    ],
+    "title": "「簡單訣竅」光滑細嫩的蒸雞蛋羹",
+    "sourcePage": "https://icook.tw/recipes/408099",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/408099/ebb2fa9d674a6953.jpg",
+    "creator": "蜜斯Ann的美食日記",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-71973842f7bb09.source",
+    "localPath": "/assets/photos/web-71973842f7bb09.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "孜然牛肉"
+    ],
+    "title": "辣炒孜然牛肉",
+    "sourcePage": "https://icook.tw/recipes/390040",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/390040/c4ea9fca31eff43a.jpg",
+    "creator": "小餐桌的家餚",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-cc88b8fd25e9d1.source",
+    "localPath": "/assets/photos/web-cc88b8fd25e9d1.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "牛肉丸汤"
+    ],
+    "title": "番茄洋蔥蛋花牛肉丸湯",
+    "sourcePage": "https://icook.tw/recipes/488187",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/488187/44cca26a6fefad25.jpg",
+    "creator": "角落媽媽的家常餐桌",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-4281c286ac7a26.source",
+    "localPath": "/assets/photos/web-4281c286ac7a26.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "红烧排骨"
+    ],
+    "title": "紅燒排骨",
+    "sourcePage": "https://icook.tw/recipes/490727",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/490727/cd3b305c038871bf.jpg",
+    "creator": "大吃四方",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-d06073250b969c.source",
+    "localPath": "/assets/photos/web-d06073250b969c.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "青椒炒蛋"
+    ],
+    "title": "青椒炒蛋",
+    "sourcePage": "https://icook.tw/recipes/485338",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/485338/29b8ed40836eebc4.jpg",
+    "creator": "粿哥的好味道👅",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-f603c2faaaccbd.source",
+    "localPath": "/assets/photos/web-f603c2faaaccbd.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "蒜香排骨"
+    ],
+    "title": "蒜香排骨",
+    "sourcePage": "https://icook.tw/recipes/461969",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/461969/e6d3c53a3ec06afa.jpg",
+    "creator": "MC TOM",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-79e5fd4ae73d1e.source",
+    "localPath": "/assets/photos/web-79e5fd4ae73d1e.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "酱爆鸡丁"
+    ],
+    "title": "醬爆雞丁",
+    "sourcePage": "https://icook.tw/recipes/423091",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/423091/8086806a8fd9b80c.jpg",
+    "creator": "張書齊",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-7d49fde595b8b1.source",
+    "localPath": "/assets/photos/web-7d49fde595b8b1.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "土豆烧肉"
+    ],
+    "title": "馬鈴薯燒肉",
+    "sourcePage": "https://icook.tw/recipes/424636",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/424636/2e3b6f746b57524a.jpg",
+    "creator": "Charlotte",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-f5757c5310d1cc.source",
+    "localPath": "/assets/photos/web-f5757c5310d1cc.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "冬瓜烧肉"
+    ],
+    "title": "冬瓜燒肉",
+    "sourcePage": "https://icook.tw/recipes/491645",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/491645/66bf2bf8c0b56305.jpg",
+    "creator": "Charlotte",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-44b8c4703a4010.source",
+    "localPath": "/assets/photos/web-44b8c4703a4010.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "秋葵蒸蛋"
+    ],
+    "title": "秋葵蒸蛋",
+    "sourcePage": "https://icook.tw/recipes/476663",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/476663/4d4981b0d216fc95.jpg",
+    "creator": "熱血煮婦Amy的實驗廚房",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-9ccfde332db122.source",
+    "localPath": "/assets/photos/web-9ccfde332db122.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "菌菇豆腐汤"
+    ],
+    "title": "蕃茄菌菇豆腐湯",
+    "sourcePage": "https://icook.tw/recipes/460270",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/460270/5c5f14d933a6b835.jpg",
+    "creator": "Isa 媽媽的小廚房",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-1bdf05dabb523e.source",
+    "localPath": "/assets/photos/web-1bdf05dabb523e.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "红枣枸杞鸡汤"
+    ],
+    "title": "紅棗枸杞雞湯",
+    "sourcePage": "https://icook.tw/recipes/431878",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/431878/87e7a580a7720452.jpg",
+    "creator": "岑岑廚藝",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-0f673917af9f8d.source",
+    "localPath": "/assets/photos/web-0f673917af9f8d.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "清蒸鸡胸肉"
+    ],
+    "title": "清蒸雞胸丁",
+    "sourcePage": "https://icook.tw/recipes/433998",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/433998/df3aedc29f5040c0.jpg",
+    "creator": "Jendi's小廚房✌️",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-045032fadf6f1f.source",
+    "localPath": "/assets/photos/web-045032fadf6f1f.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "清蒸鳕鱼"
+    ],
+    "title": "清蒸鱈魚",
+    "sourcePage": "https://icook.tw/recipes/483625",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/483625/a9f9d6e8460dbc6e.jpg",
+    "creator": "Elsa",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-06b54be126b174.source",
+    "localPath": "/assets/photos/web-06b54be126b174.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "虾仁蒸豆腐"
+    ],
+    "title": "醬燒蝦仁蒸豆腐",
+    "sourcePage": "https://icook.tw/recipes/485125",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/485125/c271b09adb7989fd.jpg",
+    "creator": "Qni",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-8e78ffa8654496.source",
+    "localPath": "/assets/photos/web-8e78ffa8654496.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "白灼芥兰"
+    ],
+    "title": "小璐的低醣生酮🌱白灼芥蘭",
+    "sourcePage": "https://icook.tw/recipes/232743",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/232743/b15d725d371e914e.jpg",
+    "creator": "LuLaLa＊璐",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-4eb500e32c7f86.source",
+    "localPath": "/assets/photos/web-4eb500e32c7f86.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "白灼鱿鱼"
+    ],
+    "title": "白灼魷魚",
+    "sourcePage": "https://icook.tw/recipes/415621",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/415621/385dec40fdf31f26.jpg",
+    "creator": "Sophie Hsieh🍳",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-49c582e194f67a.source",
+    "localPath": "/assets/photos/web-49c582e194f67a.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "凉拌海带丝"
+    ],
+    "title": "涼拌海帶絲",
+    "sourcePage": "https://icook.tw/recipes/481185",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/481185/7f994c8313c23a2e.jpg",
+    "creator": "Athena Tsai",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-45cc6953e48907.source",
+    "localPath": "/assets/photos/web-45cc6953e48907.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "凉拌藕片"
+    ],
+    "title": "酸甜涼拌藕片",
+    "sourcePage": "https://icook.tw/recipes/167468",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/167468/dbd486e59b538632.jpg",
+    "creator": "米太廚房手記",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-62718834e71c55.source",
+    "localPath": "/assets/photos/web-62718834e71c55.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "冬瓜薏米汤"
+    ],
+    "title": "冬瓜薏米湯",
+    "sourcePage": "https://icook.tw/recipes/296799",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/296799/b39fd60a7eaded18.jpg",
+    "creator": "煮  ·  家菜",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-67abbb1fc02f93.source",
+    "localPath": "/assets/photos/web-67abbb1fc02f93.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "香菇豆腐汤"
+    ],
+    "title": "香菇豆腐湯",
+    "sourcePage": "https://icook.tw/recipes/394505",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/394505/34e586913935d526.jpg",
+    "creator": "R.的小廚房。",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-518233922c6652.source",
+    "localPath": "/assets/photos/web-518233922c6652.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "芦笋炒虾仁"
+    ],
+    "title": "蘆筍炒蝦仁",
+    "sourcePage": "https://icook.tw/recipes/495411",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/495411/4cf537047802eb12.jpg",
+    "creator": "貓兒食堂",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-15d4713a2fc133.source",
+    "localPath": "/assets/photos/web-15d4713a2fc133.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "西芹百合"
+    ],
+    "title": "西芹百合",
+    "sourcePage": "https://icook.tw/recipes/408978",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/408978/e0fcfa44ca5e1d3d.jpg",
+    "creator": "GREENIS 格麗思",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-0f297794f703e0.source",
+    "localPath": "/assets/photos/web-0f297794f703e0.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "香菇炒青菜"
+    ],
+    "title": "香菇炒青菜",
+    "sourcePage": "https://icook.tw/recipes/433236",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/433236/8faf60722883d069.jpg",
+    "creator": "m66660000",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-6cc1496d8bae64.source",
+    "localPath": "/assets/photos/web-6cc1496d8bae64.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "鸡肉丸子汤"
+    ],
+    "title": "柚子胡椒雞肉丸子湯",
+    "sourcePage": "https://icook.tw/recipes/335545",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/335545/da062f56c74eadfb.jpg",
+    "creator": "溫刀灶咖",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-ce18da5c470811.source",
+    "localPath": "/assets/photos/web-ce18da5c470811.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "牛肉粉丝煲"
+    ],
+    "title": "沙茶牛肉粉絲煲",
+    "sourcePage": "https://icook.tw/recipes/371476",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/371476/34acabd902117578.jpg",
+    "creator": "昊寶媽的健康廚房",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-0e337f37934e12.source",
+    "localPath": "/assets/photos/web-0e337f37934e12.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "照烧鸡胸"
+    ],
+    "title": "照燒雞胸肉炒節瓜",
+    "sourcePage": "https://icook.tw/recipes/496416",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/496416/55b7cd39b33996c5.jpg",
+    "creator": "阿姍記憶中的好味道",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-98fe13a91fda59.source",
+    "localPath": "/assets/photos/web-98fe13a91fda59.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "清蒸石斑"
+    ],
+    "title": "清蒸石斑",
+    "sourcePage": "https://icook.tw/recipes/400051",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/400051/fb63ce963962fcf8.jpg",
+    "creator": "廚房女漢子Rita's",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-c579884af314a2.source",
+    "localPath": "/assets/photos/web-c579884af314a2.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "牛肉糙米饭"
+    ],
+    "title": "馬鈴薯燉牛肉+糙米飯+燙青菜",
+    "sourcePage": "https://icook.tw/recipes/403236",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/403236/1c9f90c2910d0d93.jpg",
+    "creator": "Lori 午後。食記",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-e85dd781f23f47.source",
+    "localPath": "/assets/photos/web-e85dd781f23f47.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "丝瓜炒蛋"
+    ],
+    "title": "絲瓜炒蛋",
+    "sourcePage": "https://icook.tw/recipes/479469",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/479469/e5e4e7821b4fea39.jpg",
+    "creator": "Momo",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-282ef6bdf5dbf1.source",
+    "localPath": "/assets/photos/web-282ef6bdf5dbf1.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "白菜炖粉条"
+    ],
+    "title": "白菜燉粉條煲（不加水）",
+    "sourcePage": "https://icook.tw/recipes/357443",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/357443/2518c275c07547d3.jpg",
+    "creator": "嚴媽媽小食記",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-8dbb06c13004c2.source",
+    "localPath": "/assets/photos/web-8dbb06c13004c2.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "凉拌三丝"
+    ],
+    "title": "涼拌三絲",
+    "sourcePage": "https://icook.tw/recipes/476737",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/476737/642056d1cf4aacc8.jpg",
+    "creator": "Vivivya",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-c9d215ae4bc92b.source",
+    "localPath": "/assets/photos/web-c9d215ae4bc92b.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "凉拌菠菜"
+    ],
+    "title": "~涼拌菠菜~",
+    "sourcePage": "https://icook.tw/recipes/488539",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/488539/5929bf668f9f6640.jpg",
+    "creator": "海遙",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-216e56c6553899.source",
+    "localPath": "/assets/photos/web-216e56c6553899.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "丝瓜虾仁汤"
+    ],
+    "title": "絲瓜蝦仁湯",
+    "sourcePage": "https://icook.tw/recipes/415184",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/415184/fd85e1e7cc5f2f98.jpg",
+    "creator": "瑪姬",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-df6f06aa09b044.source",
+    "localPath": "/assets/photos/web-df6f06aa09b044.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "蛤蜊豆腐汤"
+    ],
+    "title": "鱸魚蛤蜊豆腐湯",
+    "sourcePage": "https://icook.tw/recipes/486396",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/486396/0b5b9fc064f9d4cd.jpg",
+    "creator": "做便當給迪爾桑吃",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-2f10824e73e69f.source",
+    "localPath": "/assets/photos/web-2f10824e73e69f.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "土豆豆角焖饭"
+    ],
+    "title": "土豆豆角燜飯",
+    "sourcePage": "https://icook.tw/recipes/459543",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/459543/275992b1150c0904.jpg",
+    "creator": "灶頭鑊尾",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-1a2997a43ad6be.source",
+    "localPath": "/assets/photos/web-1a2997a43ad6be.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "韭菜鸡蛋水饺"
+    ],
+    "title": "韭菜雞蛋水餃(五辛素)",
+    "sourcePage": "https://icook.tw/recipes/441280",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/441280/9f5acbacfd82a2f8.jpg",
+    "creator": "灶頭鑊尾",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-09bcf6414baf85.source",
+    "localPath": "/assets/photos/web-09bcf6414baf85.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "香蕉牛奶燕麦粥"
+    ],
+    "title": "香蕉牛奶燕麥粥",
+    "sourcePage": "https://icook.tw/recipes/376638",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/376638/e559e5fdcdbbd073.jpg",
+    "creator": "棋棋",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-2b0340e9d28445.source",
+    "localPath": "/assets/photos/web-2b0340e9d28445.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "燕麦糙米饭"
+    ],
+    "title": "三色燕麥糙米飯",
+    "sourcePage": "https://icook.tw/recipes/153403",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/153403/87866f991049bf41.jpg",
+    "creator": "coopa",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-d2425a30bb80b4.source",
+    "localPath": "/assets/photos/web-d2425a30bb80b4.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "银耳百合羹"
+    ],
+    "title": "紅棗枸杞銀耳百合羹",
+    "sourcePage": "https://icook.tw/recipes/271376",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/271376/6e4fbab0b77c6c22.jpg",
+    "creator": "Beth",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-9b24fee82b0631.source",
+    "localPath": "/assets/photos/web-9b24fee82b0631.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "隔夜燕麦杯"
+    ],
+    "title": "健康隔夜燕麥杯",
+    "sourcePage": "https://icook.tw/recipes/298911",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/298911/1939639cacf6564d.jpg",
+    "creator": "小姿廚房",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-aa235d677c700e.source",
+    "localPath": "/assets/photos/web-aa235d677c700e.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "虾仁蒸蛋"
+    ],
+    "title": "蝦仁蒸蛋",
+    "sourcePage": "https://icook.tw/recipes/483392",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/483392/21260f048d10aae9.jpg",
+    "creator": "芝芝廚房",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-99113dde565fc5.source",
+    "localPath": "/assets/photos/web-99113dde565fc5.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "蛤蜊蒸蛋"
+    ],
+    "title": "蛤蜊蒸蛋",
+    "sourcePage": "https://icook.tw/recipes/474418",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/474418/53d17424db218490.jpg",
+    "creator": "wei",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-413da5b82ae182.source",
+    "localPath": "/assets/photos/web-413da5b82ae182.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "肉末蒸蛋"
+    ],
+    "title": "肉末蒸蛋",
+    "sourcePage": "https://icook.tw/recipes/474112",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/474112/86f98a066b5b2fbb.jpg",
+    "creator": "草莓海豚的鮮滋味",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-9d8d97ee79ba0e.source",
+    "localPath": "/assets/photos/web-9d8d97ee79ba0e.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "银耳莲子羹"
+    ],
+    "title": "黑棗銀耳蓮子羹🎶",
+    "sourcePage": "https://icook.tw/recipes/469388",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/469388/db941bfd5decd465.jpg",
+    "creator": "凱茜媽咪の廚房",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-d931d336561add.source",
+    "localPath": "/assets/photos/web-d931d336561add.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "酸菜炖粉条"
+    ],
+    "title": "東北酸菜燉粉條",
+    "sourcePage": "https://icook.tw/recipes/468630",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/468630/d0e4b457f924cbf3.jpg",
+    "creator": "灶頭鑊尾",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-dd86658d468616.source",
+    "localPath": "/assets/photos/web-dd86658d468616.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "酱油炒饭"
+    ],
+    "title": "醬油炒飯",
+    "sourcePage": "https://icook.tw/recipes/452981",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/452981/5ef02b11583d57b1.jpg",
+    "creator": "阿怡",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-e0c9378baee096.source",
+    "localPath": "/assets/photos/web-e0c9378baee096.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "油泼面"
+    ],
+    "title": "油潑麵",
+    "sourcePage": "https://icook.tw/recipes/437432",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/437432/035a4577227cd9c8.jpg",
+    "creator": "王麻花 Juili",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-f90c7d600e737f.source",
+    "localPath": "/assets/photos/web-f90c7d600e737f.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "西红柿打卤面"
+    ],
+    "title": "茄子番茄打滷麵",
+    "sourcePage": "https://icook.tw/recipes/262832",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/262832/89e88d20362f2a90.jpg",
+    "creator": "小梅的土耳其厨房",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-dacede8f0e72ac.source",
+    "localPath": "/assets/photos/web-dacede8f0e72ac.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "阳春面"
+    ],
+    "title": "陽春麵",
+    "sourcePage": "https://icook.tw/recipes/470928",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/470928/0db2fd6703286e62.jpg",
+    "creator": "粿哥的好味道👅",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-56abaaef48f292.source",
+    "localPath": "/assets/photos/web-56abaaef48f292.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "雪菜肉丝面"
+    ],
+    "title": "雪菜肉絲麵",
+    "sourcePage": "https://icook.tw/recipes/422240",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/422240/526c8cf24a515003.jpg",
+    "creator": "新手女也廚房",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-07e4ae19817dda.source",
+    "localPath": "/assets/photos/web-07e4ae19817dda.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "猪肉白菜饺子"
+    ],
+    "title": "白菜豬肉餃",
+    "sourcePage": "https://icook.tw/recipes/460659",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/460659/5077822fedc19883.jpg",
+    "creator": "揀菜太太",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-5ff8adfa1fc36a.source",
+    "localPath": "/assets/photos/web-5ff8adfa1fc36a.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "炒河粉"
+    ],
+    "title": "泰式炒河粉",
+    "sourcePage": "https://icook.tw/recipes/480905",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/480905/780b7b4de26781f1.jpg",
+    "creator": "珍妮花",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-f131ff0111c710.source",
+    "localPath": "/assets/photos/web-f131ff0111c710.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "馒头"
+    ],
+    "title": "黑糖饅頭",
+    "sourcePage": "https://icook.tw/recipes/495889",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/495889/bdcd1e084ac70fc5.jpg",
+    "creator": "Sammi Peng",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-04e9839104379d.source",
+    "localPath": "/assets/photos/web-04e9839104379d.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "糯米饭团"
+    ],
+    "title": "打擊剩菜（4）來自改造「糯米飯糰」？",
+    "sourcePage": "https://icook.tw/recipes/490850",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/490850/483ac3ce40e07bce.jpg",
+    "creator": "helen hsieh",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-cf8d3efeca4c9d.source",
+    "localPath": "/assets/photos/web-cf8d3efeca4c9d.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "排骨焖饭"
+    ],
+    "title": "排骨燜飯",
+    "sourcePage": "https://icook.tw/recipes/375959",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/375959/bc8abd7b407314a7.jpg",
+    "creator": "嚴媽媽小食記",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-83b42de9ff4c49.source",
+    "localPath": "/assets/photos/web-83b42de9ff4c49.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "香菇鸡肉焖饭"
+    ],
+    "title": "竹筍香菇雞肉燜飯 電子鍋輕鬆煮",
+    "sourcePage": "https://icook.tw/recipes/257935",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/257935/2cca7df63cc9c358.jpg",
+    "creator": "🎈波波小姐的廚房",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-1ae87bd043975b.source",
+    "localPath": "/assets/photos/web-1ae87bd043975b.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "煎饼果子"
+    ],
+    "title": "煎餅果子",
+    "sourcePage": "https://icook.tw/recipes/203274",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/203274/40816b8dc834bb51.jpg",
+    "creator": "憶霖|醬子廚房",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-61091b1c72f11b.source",
+    "localPath": "/assets/photos/web-61091b1c72f11b.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "烧麦"
+    ],
+    "title": "和着阳光一起咽下的荞麦虾仁烧麦",
+    "sourcePage": "https://icook.tw/recipes/274257",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/274257/ea4a0e825bf5bd7d.jpg",
+    "creator": "清高轻食记",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-4b17b9129d2b52.source",
+    "localPath": "/assets/photos/web-4b17b9129d2b52.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "生煎包"
+    ],
+    "title": "生煎包",
+    "sourcePage": "https://icook.tw/recipes/405725",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/405725/6298c2ede358edd1.jpg",
+    "creator": "三寶媽の阮叨灶咖",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-0fd5c3f50831ed.source",
+    "localPath": "/assets/photos/web-0fd5c3f50831ed.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "戚风蛋糕"
+    ],
+    "title": "戚風蛋糕",
+    "sourcePage": "https://icook.tw/recipes/496112",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/496112/47a17dcdebdbf677.jpg",
+    "creator": "天然手作烘焙",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-e8eac51b1343ea.source",
+    "localPath": "/assets/photos/web-e8eac51b1343ea.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "海绵蛋糕"
+    ],
+    "title": "海綿蛋糕",
+    "sourcePage": "https://icook.tw/recipes/420253",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/420253/df8afdeb618b0fa1.jpg",
+    "creator": "Emily Lee",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-5885ad77bb79bd.source",
+    "localPath": "/assets/photos/web-5885ad77bb79bd.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "磅蛋糕"
+    ],
+    "title": "檸檬磅蛋糕",
+    "sourcePage": "https://icook.tw/recipes/485011",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/485011/002b00f6eeef8114.jpg",
+    "creator": "Celia",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-e1282f9fabd002.source",
+    "localPath": "/assets/photos/web-e1282f9fabd002.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "纸杯蛋糕"
+    ],
+    "title": "纸杯蛋糕",
+    "sourcePage": "https://icook.tw/recipes/194256",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/194256/f4a8af2146a5afc3.jpg",
+    "creator": "高女",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-d33eef3fb6a429.source",
+    "localPath": "/assets/photos/web-d33eef3fb6a429.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "巴斯克芝士蛋糕"
+    ],
+    "title": "巴斯克芝士蛋糕",
+    "sourcePage": "https://icook.tw/recipes/409818",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/409818/486fb7b8e4e5da30.jpg",
+    "creator": "Charlotte Huang",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-f25d4df6816556.source",
+    "localPath": "/assets/photos/web-f25d4df6816556.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "古早味蛋糕"
+    ],
+    "title": "古早味蛋糕",
+    "sourcePage": "https://icook.tw/recipes/474808",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/474808/3dc33e829d5457ae.jpg",
+    "creator": "余美惠",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-7916b57a408908.source",
+    "localPath": "/assets/photos/web-7916b57a408908.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "红丝绒蛋糕"
+    ],
+    "title": "紅絲絨蛋糕",
+    "sourcePage": "https://icook.tw/recipes/425753",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/425753/29e28bb80f3f4393.jpg",
+    "creator": "Tommy's 烘焙",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-72963c30d17427.source",
+    "localPath": "/assets/photos/web-72963c30d17427.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "熔岩巧克力蛋糕"
+    ],
+    "title": "熔岩巧克力蛋糕🌋",
+    "sourcePage": "https://icook.tw/recipes/479024",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/479024/9a2cdcbe5b9f56a9.jpg",
+    "creator": "妮妮☘️甜點小白",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-8790bfb97344d4.source",
+    "localPath": "/assets/photos/web-8790bfb97344d4.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "枣糕"
+    ],
+    "title": "紅棗糕",
+    "sourcePage": "https://icook.tw/recipes/472477",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/472477/5893c3292f90a039.jpg",
+    "creator": "Mrs P's Kitchen",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-2dbaf82068fb43.source",
+    "localPath": "/assets/photos/web-2dbaf82068fb43.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "全麦吐司"
+    ],
+    "title": "全麥吐司",
+    "sourcePage": "https://icook.tw/recipes/494579",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/494579/765561ebe348cbe8.jpg",
+    "creator": "漫漫時光",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-8f49a96df6c5fa.source",
+    "localPath": "/assets/photos/web-8f49a96df6c5fa.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "北海道牛奶吐司"
+    ],
+    "title": "北海道牛奶吐司 直接法",
+    "sourcePage": "https://icook.tw/recipes/194462",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/194462/b461180c258ab2ba.jpg",
+    "creator": "Roy",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-1054ed6b4b45a1.source",
+    "localPath": "/assets/photos/web-1054ed6b4b45a1.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "贝果"
+    ],
+    "title": "烤貝果",
+    "sourcePage": "https://icook.tw/recipes/479801",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/479801/4f4a63b07804faa5.jpg",
+    "creator": "Viola",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-b435b86bd4e696.source",
+    "localPath": "/assets/photos/web-b435b86bd4e696.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "乡村欧包"
+    ],
+    "title": "免揉鄉村歐包（波蘭種）",
+    "sourcePage": "https://icook.tw/recipes/480721",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/480721/313c92417799e2ba.jpg",
+    "creator": "烘培狠療癒",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-076afb92f85e81.source",
+    "localPath": "/assets/photos/web-076afb92f85e81.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "可颂"
+    ],
+    "title": "鹽可頌",
+    "sourcePage": "https://icook.tw/recipes/491519",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/491519/a4f929bafff791a4.jpg",
+    "creator": "Tzu Tzu Peng",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-955ff309fc4428.source",
+    "localPath": "/assets/photos/web-955ff309fc4428.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "肉夹馍"
+    ],
+    "title": "肉夾饃",
+    "sourcePage": "https://icook.tw/recipes/454674",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/454674/f06f1e9e47b0ce68.jpg",
+    "creator": "草莓海豚的鮮滋味",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-d27156330f6559.source",
+    "localPath": "/assets/photos/web-d27156330f6559.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "驴打滚"
+    ],
+    "title": "驢打滾",
+    "sourcePage": "https://icook.tw/recipes/450629",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/450629/b75377a0b640f59c.jpg",
+    "creator": "廚房煉金術",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-9174e442074cc9.source",
+    "localPath": "/assets/photos/web-9174e442074cc9.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "糖葫芦"
+    ],
+    "title": "糖葫蘆",
+    "sourcePage": "https://icook.tw/recipes/474473",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/474473/83e064b7ba75fe18.jpg",
+    "creator": "蔡亞萱",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-f96b783946d36b.source",
+    "localPath": "/assets/photos/web-f96b783946d36b.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "糖炒栗子"
+    ],
+    "title": "夜市糖炒栗子（烤箱版）",
+    "sourcePage": "https://icook.tw/recipes/312302",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/312302/c2a0ebb9e2d0674e.jpg",
+    "creator": "米兒旅外札記",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-23e7e9752d7c08.source",
+    "localPath": "/assets/photos/web-23e7e9752d7c08.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "狼牙土豆"
+    ],
+    "title": "狼牙土豆(五辛素)",
+    "sourcePage": "https://icook.tw/recipes/468628",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/468628/bf4f3b24a85f5524.jpg",
+    "creator": "灶頭鑊尾",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-fec0fcef962197.source",
+    "localPath": "/assets/photos/web-fec0fcef962197.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "蛋烘糕"
+    ],
+    "title": "米漿肉鬆蛋烘糕",
+    "sourcePage": "https://icook.tw/recipes/351162",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/351162/8ce08e5bdb965139.jpg",
+    "creator": "Trasha安安",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-0bc0e29a0a5b15.source",
+    "localPath": "/assets/photos/web-0bc0e29a0a5b15.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "凉糕"
+    ],
+    "title": "涼糕",
+    "sourcePage": "https://icook.tw/recipes/493379",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/493379/0db2ab99a5f6d6ca.jpg",
+    "creator": "VivienCheng",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-3216510a573f50.source",
+    "localPath": "/assets/photos/web-3216510a573f50.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "小笼包"
+    ],
+    "title": "小籠包",
+    "sourcePage": "https://icook.tw/recipes/468146",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/468146/597c003a1a55a6bb.jpg",
+    "creator": "詩詩愛料理",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-cba7c9df1efc2f.source",
+    "localPath": "/assets/photos/web-cba7c9df1efc2f.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "虾饺"
+    ],
+    "title": "蝦餃",
+    "sourcePage": "https://icook.tw/recipes/353721",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/353721/0ba3c25bba70173a.jpg",
+    "creator": "為食上班族🤩",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-5a27fae9b82b41.source",
+    "localPath": "/assets/photos/web-5a27fae9b82b41.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "烧卖"
+    ],
+    "title": "燒賣",
+    "sourcePage": "https://icook.tw/recipes/460845",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/460845/73b477065f3ffcf4.jpg",
+    "creator": "Charlotte",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-b4f50bdb2cc224.source",
+    "localPath": "/assets/photos/web-b4f50bdb2cc224.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "马蹄糕"
+    ],
+    "title": "馬蹄糕",
+    "sourcePage": "https://icook.tw/recipes/294426",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/294426/3ff3118c1d049663.jpg",
+    "creator": "白日夢鈴",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-ce13a365ac560a.source",
+    "localPath": "/assets/photos/web-ce13a365ac560a.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "钵仔糕"
+    ],
+    "title": "懷舊紅豆缽仔糕",
+    "sourcePage": "https://icook.tw/recipes/107080",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/107080/467fba9255c0c08c.jpg",
+    "creator": "Mrs P's Kitchen",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-555e6e58c090be.source",
+    "localPath": "/assets/photos/web-555e6e58c090be.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "臭豆腐"
+    ],
+    "title": "臭豆腐",
+    "sourcePage": "https://icook.tw/recipes/449824",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/449824/8e5ada5a1c9430da.jpg",
+    "creator": "Sherry雪莉的隨意廚房",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-7e625d35c81efb.source",
+    "localPath": "/assets/photos/web-7e625d35c81efb.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "糖油粑粑"
+    ],
+    "title": "糖油粑粑",
+    "sourcePage": "https://icook.tw/recipes/174022",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/174022/1a2ce3ddca7ef422.jpg",
+    "creator": "妤寶",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-68860c2e844c71.source",
+    "localPath": "/assets/photos/web-68860c2e844c71.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "蚵仔煎"
+    ],
+    "title": "蚵仔煎",
+    "sourcePage": "https://icook.tw/recipes/478836",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/478836/1d9eba9382e5c22a.jpg",
+    "creator": "Amber 小廚房",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-6a40e06e87549a.source",
+    "localPath": "/assets/photos/web-6a40e06e87549a.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "芋圆"
+    ],
+    "title": "自製芋圓",
+    "sourcePage": "https://icook.tw/recipes/490514",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/490514/453e1697c05f0690.jpg",
+    "creator": "JUSTIN",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-0811c786c3fc7f.source",
+    "localPath": "/assets/photos/web-0811c786c3fc7f.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "印度奶茶"
+    ],
+    "title": "印度奶茶",
+    "sourcePage": "https://icook.tw/recipes/450304",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/450304/729b6e9a93ef4705.jpg",
+    "creator": "廚房煉金術",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-5c580f2a6774ea.source",
+    "localPath": "/assets/photos/web-5c580f2a6774ea.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "印度烤饼"
+    ],
+    "title": "印度烤餅",
+    "sourcePage": "https://icook.tw/recipes/422917",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/422917/e49e88d402f0b756.jpg",
+    "creator": "viola料理師",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-640618db866153.source",
+    "localPath": "/assets/photos/web-640618db866153.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "披萨饼皮"
+    ],
+    "title": "自製冷凍薄片披薩餅皮",
+    "sourcePage": "https://icook.tw/recipes/364339",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/364339/776003d8659ec37c.jpg",
+    "creator": "Jcc料理筆記",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-1026260b2326f3.source",
+    "localPath": "/assets/photos/web-1026260b2326f3.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
+  },
+  {
+    "names": [
+      "火腿饭团"
+    ],
+    "title": "健康早午餐~青花菜火腿飯糰+雞翅+玉子燒",
+    "sourcePage": "https://icook.tw/recipes/268228",
+    "sourceUrl": "https://imgproxy.icook.network/save/rt:fit/w:200/el:0/q:80/plain/http://tokyo-kitchen.icook.tw.s3.amazonaws.com/uploads/recipe/cover/268228/0020d74724a4bcad.jpg",
+    "creator": "ivy",
+    "repository": "https://icook.tw",
+    "license": null,
+    "originalFile": "data-sources/photo-originals/web-2bf17965dac5a9.source",
+    "localPath": "/assets/photos/web-2bf17965dac5a9.jpg",
+    "reviewStatus": "approved",
+    "matchType": "normalized-recipe-title",
+    "changes": "Cropped to square and compressed",
+    "reviewNote": "Recipe title and finished-food contact sheet manually checked"
   }
 ]

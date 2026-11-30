@@ -1,0 +1,2815 @@
+{
+  "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+  "recipes": [
+    {
+      "name": "拔丝土豆",
+      "file": "dishes/vegetable_dish/拔丝土豆/拔丝土豆.md"
+    },
+    {
+      "name": "白灼菜心",
+      "file": "dishes/vegetable_dish/白灼菜心/白灼菜心.md"
+    },
+    {
+      "name": "包菜炒鸡蛋粉丝",
+      "file": "dishes/vegetable_dish/包菜炒鸡蛋粉丝/包菜炒鸡蛋粉丝.md"
+    },
+    {
+      "name": "菠菜炒鸡蛋",
+      "file": "dishes/vegetable_dish/菠菜炒鸡蛋/菠菜炒鸡蛋.md"
+    },
+    {
+      "name": "炒滑蛋",
+      "file": "dishes/vegetable_dish/炒滑蛋/炒滑蛋.md"
+    },
+    {
+      "name": "炒茄子",
+      "file": "dishes/vegetable_dish/炒茄子.md"
+    },
+    {
+      "name": "炒青菜",
+      "file": "dishes/vegetable_dish/炒青菜.md"
+    },
+    {
+      "name": "炒土豆和胡萝卜蒸菜",
+      "file": "dishes/vegetable_dish/炒土豆和胡萝卜蒸菜.md"
+    },
+    {
+      "name": "葱煎豆腐",
+      "file": "dishes/vegetable_dish/葱煎豆腐.md"
+    },
+    {
+      "name": "脆皮豆腐",
+      "file": "dishes/vegetable_dish/脆皮豆腐.md"
+    },
+    {
+      "name": "地三鲜",
+      "file": "dishes/vegetable_dish/地三鲜/地三鲜.md"
+    },
+    {
+      "name": "干锅花菜",
+      "file": "dishes/vegetable_dish/干锅花菜/干锅花菜.md"
+    },
+    {
+      "name": "蚝油三鲜菇",
+      "file": "dishes/vegetable_dish/蚝油三鲜菇/蚝油三鲜菇.md"
+    },
+    {
+      "name": "蚝油生菜",
+      "file": "dishes/vegetable_dish/蚝油生菜.md"
+    },
+    {
+      "name": "红烧冬瓜",
+      "file": "dishes/vegetable_dish/红烧冬瓜/红烧冬瓜.md"
+    },
+    {
+      "name": "红烧茄子",
+      "file": "dishes/vegetable_dish/红烧茄子.md"
+    },
+    {
+      "name": "虎皮青椒",
+      "file": "dishes/vegetable_dish/虎皮青椒/虎皮青椒.md"
+    },
+    {
+      "name": "话梅煮毛豆",
+      "file": "dishes/vegetable_dish/话梅煮毛豆/话梅煮毛豆.md"
+    },
+    {
+      "name": "鸡蛋羹",
+      "file": "dishes/vegetable_dish/鸡蛋羹/鸡蛋羹.md"
+    },
+    {
+      "name": "微波炉鸡蛋羹",
+      "file": "dishes/vegetable_dish/鸡蛋羹/微波炉鸡蛋羹.md"
+    },
+    {
+      "name": "蒸箱鸡蛋羹",
+      "file": "dishes/vegetable_dish/鸡蛋羹/蒸箱鸡蛋羹.md"
+    },
+    {
+      "name": "鸡蛋花",
+      "file": "dishes/vegetable_dish/鸡蛋花/鸡蛋花.md"
+    },
+    {
+      "name": "鸡蛋火腿炒黄瓜",
+      "file": "dishes/vegetable_dish/鸡蛋火腿炒黄瓜.md"
+    },
+    {
+      "name": "茄子炖土豆",
+      "file": "dishes/vegetable_dish/茄子炖土豆.md"
+    },
+    {
+      "name": "家常日本豆腐",
+      "file": "dishes/vegetable_dish/家常日本豆腐.md"
+    },
+    {
+      "name": "椒盐玉米",
+      "file": "dishes/vegetable_dish/椒盐玉米/椒盐玉米.md"
+    },
+    {
+      "name": "金钱蛋",
+      "file": "dishes/vegetable_dish/金钱蛋.md"
+    },
+    {
+      "name": "金针菇日本豆腐煲",
+      "file": "dishes/vegetable_dish/金针菇日本豆腐煲.md"
+    },
+    {
+      "name": "韭菜炒蛋",
+      "file": "dishes/vegetable_dish/韭菜炒蛋/韭菜炒蛋.md"
+    },
+    {
+      "name": "烤茄子",
+      "file": "dishes/vegetable_dish/烤茄子/烤茄子.md"
+    },
+    {
+      "name": "榄菜肉末四季豆",
+      "file": "dishes/vegetable_dish/榄菜肉末四季豆/榄菜肉末四季豆.md"
+    },
+    {
+      "name": "雷椒皮蛋",
+      "file": "dishes/vegetable_dish/雷椒皮蛋.md"
+    },
+    {
+      "name": "凉拌豆腐",
+      "file": "dishes/vegetable_dish/凉拌豆腐.md"
+    },
+    {
+      "name": "凉拌黄瓜",
+      "file": "dishes/vegetable_dish/凉拌黄瓜.md"
+    },
+    {
+      "name": "凉拌金针菇",
+      "file": "dishes/vegetable_dish/凉拌金针菇.md"
+    },
+    {
+      "name": "凉拌木耳",
+      "file": "dishes/vegetable_dish/凉拌木耳/凉拌木耳.md"
+    },
+    {
+      "name": "凉拌莴笋",
+      "file": "dishes/vegetable_dish/凉拌莴笋/凉拌莴笋.md"
+    },
+    {
+      "name": "凉拌油麦菜",
+      "file": "dishes/vegetable_dish/凉拌油麦菜.md"
+    },
+    {
+      "name": "皮蛋豆腐",
+      "file": "dishes/vegetable_dish/皮蛋豆腐.md"
+    },
+    {
+      "name": "蒲烧茄子",
+      "file": "dishes/vegetable_dish/蒲烧茄子.md"
+    },
+    {
+      "name": "乾隆白菜",
+      "file": "dishes/vegetable_dish/乾隆白菜/乾隆白菜.md"
+    },
+    {
+      "name": "芹菜拌茶树菇",
+      "file": "dishes/vegetable_dish/芹菜拌茶树菇/芹菜拌茶树菇.md"
+    },
+    {
+      "name": "清炒花菜",
+      "file": "dishes/vegetable_dish/清炒花菜.md"
+    },
+    {
+      "name": "清蒸南瓜",
+      "file": "dishes/vegetable_dish/清蒸南瓜.md"
+    },
+    {
+      "name": "陕北熬豆角",
+      "file": "dishes/vegetable_dish/陕北熬豆角.md"
+    },
+    {
+      "name": "上汤娃娃菜",
+      "file": "dishes/vegetable_dish/上汤娃娃菜/上汤娃娃菜.md"
+    },
+    {
+      "name": "手撕包菜",
+      "file": "dishes/vegetable_dish/手撕包菜/手撕包菜.md"
+    },
+    {
+      "name": "水油焖蔬菜",
+      "file": "dishes/vegetable_dish/水油焖蔬菜.md"
+    },
+    {
+      "name": "松仁玉米",
+      "file": "dishes/vegetable_dish/松仁玉米.md"
+    },
+    {
+      "name": "素炒豆角",
+      "file": "dishes/vegetable_dish/素炒豆角.md"
+    },
+    {
+      "name": "酸辣土豆丝",
+      "file": "dishes/vegetable_dish/酸辣土豆丝.md"
+    },
+    {
+      "name": "蒜蓉炒芹菜",
+      "file": "dishes/vegetable_dish/蒜蓉炒芹菜/蒜蓉炒芹菜.md"
+    },
+    {
+      "name": "蒜蓉空心菜",
+      "file": "dishes/vegetable_dish/蒜蓉空心菜/蒜蓉空心菜.md"
+    },
+    {
+      "name": "蒜蓉西兰花",
+      "file": "dishes/vegetable_dish/蒜蓉西兰花.md"
+    },
+    {
+      "name": "糖拌西红柿",
+      "file": "dishes/vegetable_dish/糖拌西红柿/糖拌西红柿.md"
+    },
+    {
+      "name": "莴笋叶煎饼",
+      "file": "dishes/vegetable_dish/莴笋叶煎饼/莴笋叶煎饼.md"
+    },
+    {
+      "name": "西红柿炒鸡蛋",
+      "file": "dishes/vegetable_dish/西红柿炒鸡蛋.md"
+    },
+    {
+      "name": "西红柿豆腐汤羹",
+      "file": "dishes/vegetable_dish/西红柿豆腐汤羹/西红柿豆腐汤羹.md"
+    },
+    {
+      "name": "西葫芦炒鸡蛋",
+      "file": "dishes/vegetable_dish/西葫芦炒鸡蛋/西葫芦炒鸡蛋.md"
+    },
+    {
+      "name": "小炒藕丁",
+      "file": "dishes/vegetable_dish/小炒藕丁/小炒藕丁.md"
+    },
+    {
+      "name": "洋葱炒鸡蛋",
+      "file": "dishes/vegetable_dish/洋葱炒鸡蛋/洋葱炒鸡蛋.md"
+    },
+    {
+      "name": "印度葫芦丸子",
+      "file": "dishes/vegetable_dish/印度葫芦丸子.md"
+    },
+    {
+      "name": "印度土豆花菜",
+      "file": "dishes/vegetable_dish/印度土豆花菜.md"
+    },
+    {
+      "name": "油醋爆蛋",
+      "file": "dishes/vegetable_dish/油醋爆蛋.md"
+    },
+    {
+      "name": "炸洋葱花",
+      "file": "dishes/vegetable_dish/炸洋葱花/炸洋葱花.md"
+    },
+    {
+      "name": "奥尔良风味烤鸡腿",
+      "file": "dishes/meat_dish/奥尔良风味烤鸡腿/奥尔良风味烤鸡腿.md"
+    },
+    {
+      "name": "澳门湿版免治牛肉饭",
+      "file": "dishes/meat_dish/澳门湿版免治牛肉饭/澳门湿版免治牛肉饭.md"
+    },
+    {
+      "name": "巴基斯坦牛肉咖喱",
+      "file": "dishes/meat_dish/巴基斯坦牛肉咖喱/巴基斯坦牛肉咖喱.md"
+    },
+    {
+      "name": "白菜猪肉炖粉条",
+      "file": "dishes/meat_dish/白菜猪肉炖粉条.md"
+    },
+    {
+      "name": "豉汁排骨",
+      "file": "dishes/meat_dish/豉汁排骨.md"
+    },
+    {
+      "name": "豉汁蒸白鱔",
+      "file": "dishes/meat_dish/豉汁蒸白鱔/豉汁蒸白鱔.md"
+    },
+    {
+      "name": "葱烧鸡腿",
+      "file": "dishes/meat_dish/葱烧鸡腿.md"
+    },
+    {
+      "name": "带把肘子",
+      "file": "dishes/meat_dish/带把肘子.md"
+    },
+    {
+      "name": "冬瓜酿肉",
+      "file": "dishes/meat_dish/冬瓜酿肉/冬瓜酿肉.md"
+    },
+    {
+      "name": "冬瓜桑拿鸡",
+      "file": "dishes/meat_dish/冬瓜桑拿鸡.md"
+    },
+    {
+      "name": "豆豉鲮鱼油麦菜",
+      "file": "dishes/meat_dish/豆豉鲮鱼油麦菜/豆豉鲮鱼油麦菜.md"
+    },
+    {
+      "name": "番茄红酱",
+      "file": "dishes/meat_dish/番茄红酱.md"
+    },
+    {
+      "name": "粉蒸肉",
+      "file": "dishes/meat_dish/粉蒸肉.md"
+    },
+    {
+      "name": "腐乳肉",
+      "file": "dishes/meat_dish/腐乳肉.md"
+    },
+    {
+      "name": "干煸仔鸡",
+      "file": "dishes/meat_dish/干煸仔鸡/干煸仔鸡.md"
+    },
+    {
+      "name": "宫保鸡丁",
+      "file": "dishes/meat_dish/宫保鸡丁/宫保鸡丁.md"
+    },
+    {
+      "name": "咕噜肉",
+      "file": "dishes/meat_dish/咕噜肉.md"
+    },
+    {
+      "name": "广式萝卜牛腩",
+      "file": "dishes/meat_dish/广式萝卜牛腩/广式萝卜牛腩.md"
+    },
+    {
+      "name": "贵州辣子鸡",
+      "file": "dishes/meat_dish/贵州辣子鸡/贵州辣子鸡.md"
+    },
+    {
+      "name": "桂林十八酿",
+      "file": "dishes/meat_dish/桂林十八酿/桂林十八酿.md"
+    },
+    {
+      "name": "荷兰豆炒腊肠",
+      "file": "dishes/meat_dish/荷兰豆炒腊肠/荷兰豆炒腊肠.md"
+    },
+    {
+      "name": "黑椒牛柳",
+      "file": "dishes/meat_dish/黑椒牛柳/黑椒牛柳.md"
+    },
+    {
+      "name": "红烧鸡翅",
+      "file": "dishes/meat_dish/红烧鸡翅.md"
+    },
+    {
+      "name": "简易红烧肉",
+      "file": "dishes/meat_dish/红烧肉/简易红烧肉.md"
+    },
+    {
+      "name": "南派红烧肉",
+      "file": "dishes/meat_dish/红烧肉/南派红烧肉.md"
+    },
+    {
+      "name": "红烧猪蹄",
+      "file": "dishes/meat_dish/红烧猪蹄/红烧猪蹄.md"
+    },
+    {
+      "name": "湖南家常红烧肉",
+      "file": "dishes/meat_dish/湖南家常红烧肉/湖南家常红烧肉.md"
+    },
+    {
+      "name": "虎皮肘子",
+      "file": "dishes/meat_dish/虎皮肘子.md"
+    },
+    {
+      "name": "黄瓜炒肉",
+      "file": "dishes/meat_dish/黄瓜炒肉.md"
+    },
+    {
+      "name": "黄焖鸡",
+      "file": "dishes/meat_dish/黄焖鸡.md"
+    },
+    {
+      "name": "黄油鸡",
+      "file": "dishes/meat_dish/黄油鸡.md"
+    },
+    {
+      "name": "徽派红烧肉",
+      "file": "dishes/meat_dish/徽派红烧肉/徽派红烧肉.md"
+    },
+    {
+      "name": "回锅肉",
+      "file": "dishes/meat_dish/回锅肉/回锅肉.md"
+    },
+    {
+      "name": "尖椒炒牛肉",
+      "file": "dishes/meat_dish/尖椒炒牛肉.md"
+    },
+    {
+      "name": "尖叫牛蛙",
+      "file": "dishes/meat_dish/尖叫牛蛙/尖叫牛蛙.md"
+    },
+    {
+      "name": "煎烤羊排",
+      "file": "dishes/meat_dish/煎烤羊排/煎烤羊排.md"
+    },
+    {
+      "name": "姜炒鸡",
+      "file": "dishes/meat_dish/姜炒鸡/姜炒鸡.md"
+    },
+    {
+      "name": "姜葱捞鸡",
+      "file": "dishes/meat_dish/姜葱捞鸡/姜葱捞鸡.md"
+    },
+    {
+      "name": "酱牛肉",
+      "file": "dishes/meat_dish/酱牛肉/酱牛肉.md"
+    },
+    {
+      "name": "酱排骨",
+      "file": "dishes/meat_dish/酱排骨/酱排骨.md"
+    },
+    {
+      "name": "茭白炒肉",
+      "file": "dishes/meat_dish/茭白炒肉/茭白炒肉.md"
+    },
+    {
+      "name": "椒盐排条",
+      "file": "dishes/meat_dish/椒盐排条.md"
+    },
+    {
+      "name": "芥末罗氏虾",
+      "file": "dishes/meat_dish/芥末罗氏虾/芥末罗氏虾.md"
+    },
+    {
+      "name": "咖喱肥牛",
+      "file": "dishes/meat_dish/咖喱肥牛/咖喱肥牛.md"
+    },
+    {
+      "name": "烤鸡翅",
+      "file": "dishes/meat_dish/烤鸡翅.md"
+    },
+    {
+      "name": "可乐鸡翅",
+      "file": "dishes/meat_dish/可乐鸡翅.md"
+    },
+    {
+      "name": "空气炸锅脆皮现腌炸鸡",
+      "file": "dishes/meat_dish/空气炸锅脆皮现腌炸鸡/空气炸锅脆皮现腌炸鸡.md"
+    },
+    {
+      "name": "口水鸡",
+      "file": "dishes/meat_dish/口水鸡/口水鸡.md"
+    },
+    {
+      "name": "辣椒炒肉",
+      "file": "dishes/meat_dish/辣椒炒肉.md"
+    },
+    {
+      "name": "老妈蹄花",
+      "file": "dishes/meat_dish/老妈蹄花/老妈蹄花.md"
+    },
+    {
+      "name": "老式锅包肉",
+      "file": "dishes/meat_dish/老式锅包肉/老式锅包肉.md"
+    },
+    {
+      "name": "冷吃兔",
+      "file": "dishes/meat_dish/冷吃兔.md"
+    },
+    {
+      "name": "荔枝肉",
+      "file": "dishes/meat_dish/荔枝肉/荔枝肉.md"
+    },
+    {
+      "name": "凉拌鸡丝",
+      "file": "dishes/meat_dish/凉拌鸡丝/凉拌鸡丝.md"
+    },
+    {
+      "name": "卤菜",
+      "file": "dishes/meat_dish/卤菜/卤菜.md"
+    },
+    {
+      "name": "萝卜炖羊排",
+      "file": "dishes/meat_dish/萝卜炖羊排.md"
+    },
+    {
+      "name": "麻辣香锅",
+      "file": "dishes/meat_dish/麻辣香锅.md"
+    },
+    {
+      "name": "麻婆豆腐",
+      "file": "dishes/meat_dish/麻婆豆腐/麻婆豆腐.md"
+    },
+    {
+      "name": "蚂蚁上树",
+      "file": "dishes/meat_dish/蚂蚁上树.md"
+    },
+    {
+      "name": "梅菜扣肉",
+      "file": "dishes/meat_dish/梅菜扣肉/梅菜扣肉.md"
+    },
+    {
+      "name": "奶酪培根通心粉",
+      "file": "dishes/meat_dish/奶酪培根通心粉/奶酪培根通心粉.md"
+    },
+    {
+      "name": "牛排",
+      "file": "dishes/meat_dish/牛排/牛排.md"
+    },
+    {
+      "name": "农家一碗香",
+      "file": "dishes/meat_dish/农家一碗香/农家一碗香.md"
+    },
+    {
+      "name": "啤酒鸭",
+      "file": "dishes/meat_dish/啤酒鸭/啤酒鸭.md"
+    },
+    {
+      "name": "黔式腊肠娃娃菜",
+      "file": "dishes/meat_dish/黔式腊肠娃娃菜/黔式腊肠娃娃菜.md"
+    },
+    {
+      "name": "青椒酿",
+      "file": "dishes/meat_dish/青椒酿/青椒酿.md"
+    },
+    {
+      "name": "青椒土豆炒肉",
+      "file": "dishes/meat_dish/青椒土豆炒肉/青椒土豆炒肉.md"
+    },
+    {
+      "name": "清蒸鳜鱼",
+      "file": "dishes/meat_dish/清蒸鳜鱼/清蒸鳜鱼.md"
+    },
+    {
+      "name": "肉饼炖蛋",
+      "file": "dishes/meat_dish/肉饼炖蛋.md"
+    },
+    {
+      "name": "杀猪菜",
+      "file": "dishes/meat_dish/杀猪菜.md"
+    },
+    {
+      "name": "山西过油肉",
+      "file": "dishes/meat_dish/山西过油肉.md"
+    },
+    {
+      "name": "商芝肉",
+      "file": "dishes/meat_dish/商芝肉.md"
+    },
+    {
+      "name": "瘦肉土豆片",
+      "file": "dishes/meat_dish/瘦肉土豆片/瘦肉土豆片.md"
+    },
+    {
+      "name": "水煮牛肉",
+      "file": "dishes/meat_dish/水煮牛肉/水煮牛肉.md"
+    },
+    {
+      "name": "水煮肉片",
+      "file": "dishes/meat_dish/水煮肉片.md"
+    },
+    {
+      "name": "蒜苔炒肉末",
+      "file": "dishes/meat_dish/蒜苔炒肉末.md"
+    },
+    {
+      "name": "台式卤肉饭",
+      "file": "dishes/meat_dish/台式卤肉饭/台式卤肉饭.md"
+    },
+    {
+      "name": "糖醋里脊",
+      "file": "dishes/meat_dish/糖醋里脊.md"
+    },
+    {
+      "name": "糖醋排骨",
+      "file": "dishes/meat_dish/糖醋排骨/糖醋排骨.md"
+    },
+    {
+      "name": "田螺酿",
+      "file": "dishes/meat_dish/田螺酿/田螺酿.md"
+    },
+    {
+      "name": "甜辣烤全翅",
+      "file": "dishes/meat_dish/甜辣烤全翅.md"
+    },
+    {
+      "name": "土豆炖排骨",
+      "file": "dishes/meat_dish/土豆炖排骨/土豆炖排骨.md"
+    },
+    {
+      "name": "无骨鸡爪",
+      "file": "dishes/meat_dish/无骨鸡爪/无骨鸡爪.md"
+    },
+    {
+      "name": "西红柿牛腩",
+      "file": "dishes/meat_dish/西红柿牛腩/西红柿牛腩.md"
+    },
+    {
+      "name": "西红柿土豆炖牛肉",
+      "file": "dishes/meat_dish/西红柿土豆炖牛肉/西红柿土豆炖牛肉.md"
+    },
+    {
+      "name": "乡村啤酒鸭",
+      "file": "dishes/meat_dish/乡村啤酒鸭.md"
+    },
+    {
+      "name": "香干芹菜炒肉",
+      "file": "dishes/meat_dish/香干芹菜炒肉/香干芹菜炒肉.md"
+    },
+    {
+      "name": "香干肉丝",
+      "file": "dishes/meat_dish/香干肉丝.md"
+    },
+    {
+      "name": "香菇滑鸡",
+      "file": "dishes/meat_dish/香菇滑鸡/香菇滑鸡.md"
+    },
+    {
+      "name": "香煎五花肉",
+      "file": "dishes/meat_dish/香煎五花肉/香煎五花肉.md"
+    },
+    {
+      "name": "香辣鸡爪煲",
+      "file": "dishes/meat_dish/香辣鸡爪煲/香辣鸡爪煲.md"
+    },
+    {
+      "name": "湘祁米夫鸭",
+      "file": "dishes/meat_dish/湘祁米夫鸭/湘祁米夫鸭.md"
+    },
+    {
+      "name": "小炒黄牛肉",
+      "file": "dishes/meat_dish/小炒黄牛肉/小炒黄牛肉.md"
+    },
+    {
+      "name": "小炒鸡肝",
+      "file": "dishes/meat_dish/小炒鸡肝/小炒鸡肝.md"
+    },
+    {
+      "name": "小炒肉",
+      "file": "dishes/meat_dish/小炒肉.md"
+    },
+    {
+      "name": "小米辣炒肉",
+      "file": "dishes/meat_dish/小米辣炒肉.md"
+    },
+    {
+      "name": "小酥肉",
+      "file": "dishes/meat_dish/小酥肉.md"
+    },
+    {
+      "name": "新疆大盘鸡",
+      "file": "dishes/meat_dish/新疆大盘鸡/新疆大盘鸡.md"
+    },
+    {
+      "name": "血浆鸭",
+      "file": "dishes/meat_dish/血浆鸭/血浆鸭.md"
+    },
+    {
+      "name": "羊排焖面",
+      "file": "dishes/meat_dish/羊排焖面/羊排焖面.md"
+    },
+    {
+      "name": "洋葱炒猪肉",
+      "file": "dishes/meat_dish/洋葱炒猪肉.md"
+    },
+    {
+      "name": "意式烤鸡",
+      "file": "dishes/meat_dish/意式烤鸡.md"
+    },
+    {
+      "name": "鱼香茄子",
+      "file": "dishes/meat_dish/鱼香茄子/鱼香茄子.md"
+    },
+    {
+      "name": "鱼香肉丝",
+      "file": "dishes/meat_dish/鱼香肉丝.md"
+    },
+    {
+      "name": "枝竹羊腩煲",
+      "file": "dishes/meat_dish/枝竹羊腩煲/枝竹羊腩煲.md"
+    },
+    {
+      "name": "猪皮冻",
+      "file": "dishes/meat_dish/猪皮冻/猪皮冻.md"
+    },
+    {
+      "name": "猪肉烩酸菜",
+      "file": "dishes/meat_dish/猪肉烩酸菜.md"
+    },
+    {
+      "name": "柱候牛腩",
+      "file": "dishes/meat_dish/柱候牛腩/柱候牛腩.md"
+    },
+    {
+      "name": "孜然牛肉",
+      "file": "dishes/meat_dish/孜然牛肉.md"
+    },
+    {
+      "name": "淄博烧烤",
+      "file": "dishes/meat_dish/淄博烧烤/淄博烧烤.md"
+    },
+    {
+      "name": "醉排骨",
+      "file": "dishes/meat_dish/醉排骨/醉排骨.md"
+    },
+    {
+      "name": "白灼虾",
+      "file": "dishes/aquatic/白灼虾/白灼虾.md"
+    },
+    {
+      "name": "鳊鱼炖豆腐",
+      "file": "dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐.md"
+    },
+    {
+      "name": "蛏抱蛋",
+      "file": "dishes/aquatic/蛏抱蛋/蛏抱蛋.md"
+    },
+    {
+      "name": "葱烧海参",
+      "file": "dishes/aquatic/葱烧海参/葱烧海参.md"
+    },
+    {
+      "name": "葱油桂鱼",
+      "file": "dishes/aquatic/葱油桂鱼/葱油桂鱼.md"
+    },
+    {
+      "name": "干煎阿根廷红虾",
+      "file": "dishes/aquatic/干煎阿根廷红虾/干煎阿根廷红虾.md"
+    },
+    {
+      "name": "红烧鲤鱼",
+      "file": "dishes/aquatic/红烧鲤鱼.md"
+    },
+    {
+      "name": "红烧鱼",
+      "file": "dishes/aquatic/红烧鱼.md"
+    },
+    {
+      "name": "红烧鱼头",
+      "file": "dishes/aquatic/红烧鱼头.md"
+    },
+    {
+      "name": "黄油煎虾",
+      "file": "dishes/aquatic/黄油煎虾/黄油煎虾.md"
+    },
+    {
+      "name": "烤鱼",
+      "file": "dishes/aquatic/混合烤鱼/烤鱼.md"
+    },
+    {
+      "name": "酱炖蟹",
+      "file": "dishes/aquatic/酱炖蟹.md"
+    },
+    {
+      "name": "芥末黄油罗氏虾",
+      "file": "dishes/aquatic/芥末黄油罗氏虾/芥末黄油罗氏虾.md"
+    },
+    {
+      "name": "咖喱炒蟹",
+      "file": "dishes/aquatic/咖喱炒蟹.md"
+    },
+    {
+      "name": "鲤鱼炖白菜",
+      "file": "dishes/aquatic/鲤鱼炖白菜/鲤鱼炖白菜.md"
+    },
+    {
+      "name": "清蒸鲈鱼",
+      "file": "dishes/aquatic/清蒸鲈鱼/清蒸鲈鱼.md"
+    },
+    {
+      "name": "清蒸生蚝",
+      "file": "dishes/aquatic/清蒸生蚝.md"
+    },
+    {
+      "name": "肉蟹煲",
+      "file": "dishes/aquatic/肉蟹煲.md"
+    },
+    {
+      "name": "水煮鱼",
+      "file": "dishes/aquatic/水煮鱼.md"
+    },
+    {
+      "name": "蒜蓉虾",
+      "file": "dishes/aquatic/蒜蓉虾/蒜蓉虾.md"
+    },
+    {
+      "name": "蒜香黄油虾",
+      "file": "dishes/aquatic/蒜香黄油虾/蒜香黄油虾.md"
+    },
+    {
+      "name": "糖醋鲤鱼",
+      "file": "dishes/aquatic/糖醋鲤鱼/糖醋鲤鱼.md"
+    },
+    {
+      "name": "微波葱姜黑鳕鱼",
+      "file": "dishes/aquatic/微波葱姜黑鳕鱼.md"
+    },
+    {
+      "name": "香煎翘嘴鱼",
+      "file": "dishes/aquatic/香煎翘嘴鱼/香煎翘嘴鱼.md"
+    },
+    {
+      "name": "响油鳝丝",
+      "file": "dishes/aquatic/响油鳝丝.md"
+    },
+    {
+      "name": "小龙虾",
+      "file": "dishes/aquatic/小龙虾/小龙虾.md"
+    },
+    {
+      "name": "阳朔啤酒鱼",
+      "file": "dishes/aquatic/阳朔啤酒鱼/阳朔啤酒鱼.md"
+    },
+    {
+      "name": "油焖大虾",
+      "file": "dishes/aquatic/油焖大虾/油焖大虾.md"
+    },
+    {
+      "name": "茶叶蛋",
+      "file": "dishes/breakfast/茶叶蛋.md"
+    },
+    {
+      "name": "蛋煎糍粑",
+      "file": "dishes/breakfast/蛋煎糍粑.md"
+    },
+    {
+      "name": "桂圆红枣粥",
+      "file": "dishes/breakfast/桂圆红枣粥.md"
+    },
+    {
+      "name": "韩国麻药鸡蛋",
+      "file": "dishes/breakfast/韩国麻药鸡蛋.md"
+    },
+    {
+      "name": "鸡蛋三明治",
+      "file": "dishes/breakfast/鸡蛋三明治.md"
+    },
+    {
+      "name": "煎饺",
+      "file": "dishes/breakfast/煎饺.md"
+    },
+    {
+      "name": "金枪鱼酱三明治",
+      "file": "dishes/breakfast/金枪鱼酱三明治.md"
+    },
+    {
+      "name": "空气炸锅面包片",
+      "file": "dishes/breakfast/空气炸锅面包片.md"
+    },
+    {
+      "name": "美式炒蛋",
+      "file": "dishes/breakfast/美式炒蛋.md"
+    },
+    {
+      "name": "牛奶燕麦",
+      "file": "dishes/breakfast/牛奶燕麦.md"
+    },
+    {
+      "name": "手抓饼",
+      "file": "dishes/breakfast/手抓饼.md"
+    },
+    {
+      "name": "水煮玉米",
+      "file": "dishes/breakfast/水煮玉米.md"
+    },
+    {
+      "name": "苏格兰蛋",
+      "file": "dishes/breakfast/苏格兰蛋/苏格兰蛋.md"
+    },
+    {
+      "name": "太阳蛋",
+      "file": "dishes/breakfast/太阳蛋.md"
+    },
+    {
+      "name": "溏心蛋",
+      "file": "dishes/breakfast/溏心蛋.md"
+    },
+    {
+      "name": "吐司果酱",
+      "file": "dishes/breakfast/吐司果酱.md"
+    },
+    {
+      "name": "完美水煮蛋",
+      "file": "dishes/breakfast/完美水煮蛋.md"
+    },
+    {
+      "name": "微波炉蛋糕",
+      "file": "dishes/breakfast/微波炉蛋糕.md"
+    },
+    {
+      "name": "微波炉荷包蛋",
+      "file": "dishes/breakfast/微波炉荷包蛋.md"
+    },
+    {
+      "name": "微波炉蒸蛋",
+      "file": "dishes/breakfast/微波炉蒸蛋.md"
+    },
+    {
+      "name": "温泉蛋",
+      "file": "dishes/breakfast/温泉蛋/温泉蛋.md"
+    },
+    {
+      "name": "燕麦鸡蛋饼",
+      "file": "dishes/breakfast/燕麦鸡蛋饼.md"
+    },
+    {
+      "name": "意式香肠北非蛋",
+      "file": "dishes/breakfast/意式香肠北非蛋.md"
+    },
+    {
+      "name": "蒸花卷",
+      "file": "dishes/breakfast/蒸花卷.md"
+    },
+    {
+      "name": "蒸水蛋",
+      "file": "dishes/breakfast/蒸水蛋.md"
+    },
+    {
+      "name": "炒方便面",
+      "file": "dishes/staple/炒方便面/炒方便面.md"
+    },
+    {
+      "name": "炒河粉",
+      "file": "dishes/staple/炒河粉.md"
+    },
+    {
+      "name": "炒凉粉",
+      "file": "dishes/staple/炒凉粉/炒凉粉.md"
+    },
+    {
+      "name": "炒馍",
+      "file": "dishes/staple/炒馍.md"
+    },
+    {
+      "name": "炒年糕",
+      "file": "dishes/staple/炒年糕.md"
+    },
+    {
+      "name": "炒意大利面",
+      "file": "dishes/staple/炒意大利面/炒意大利面.md"
+    },
+    {
+      "name": "葱油拌面",
+      "file": "dishes/staple/葱油拌面.md"
+    },
+    {
+      "name": "蛋包饭",
+      "file": "dishes/staple/蛋包饭.md"
+    },
+    {
+      "name": "蛋炒饭",
+      "file": "dishes/staple/蛋炒饭.md"
+    },
+    {
+      "name": "电饭煲三文鱼炊饭",
+      "file": "dishes/staple/电饭煲三文鱼炊饭/电饭煲三文鱼炊饭.md"
+    },
+    {
+      "name": "豆角焖面",
+      "file": "dishes/staple/豆角焖面/豆角焖面.md"
+    },
+    {
+      "name": "韩式拌饭",
+      "file": "dishes/staple/韩式拌饭/韩式拌饭.md"
+    },
+    {
+      "name": "河南蒸面条",
+      "file": "dishes/staple/河南蒸面条/河南蒸面条.md"
+    },
+    {
+      "name": "红芸豆拌饭",
+      "file": "dishes/staple/红芸豆拌饭.md"
+    },
+    {
+      "name": "火腿饭团",
+      "file": "dishes/staple/火腿饭团/火腿饭团.md"
+    },
+    {
+      "name": "基础牛奶面包",
+      "file": "dishes/staple/基础牛奶面包/基础牛奶面包.md"
+    },
+    {
+      "name": "茄子肉煎饼",
+      "file": "dishes/staple/茄子肉煎饼/茄子肉煎饼.md"
+    },
+    {
+      "name": "鲣鱼海苔玉米饭",
+      "file": "dishes/staple/鲣鱼海苔玉米饭/鲣鱼海苔玉米饭.md"
+    },
+    {
+      "name": "酱拌荞麦面",
+      "file": "dishes/staple/酱拌荞麦面/酱拌荞麦面.md"
+    },
+    {
+      "name": "韭菜盒子",
+      "file": "dishes/staple/韭菜盒子.md"
+    },
+    {
+      "name": "可乐炒饭",
+      "file": "dishes/staple/可乐炒饭.md"
+    },
+    {
+      "name": "空气炸锅照烧鸡饭",
+      "file": "dishes/staple/空气炸锅照烧鸡饭/空气炸锅照烧鸡饭.md"
+    },
+    {
+      "name": "醪糟小汤圆",
+      "file": "dishes/staple/醪糟小汤圆.md"
+    },
+    {
+      "name": "老干妈拌面",
+      "file": "dishes/staple/老干妈拌面.md"
+    },
+    {
+      "name": "老友猪肉粉",
+      "file": "dishes/staple/老友猪肉粉/老友猪肉粉.md"
+    },
+    {
+      "name": "烙饼",
+      "file": "dishes/staple/烙饼/烙饼.md"
+    },
+    {
+      "name": "利提巧卡",
+      "file": "dishes/staple/利提巧卡.md"
+    },
+    {
+      "name": "凉粉",
+      "file": "dishes/staple/凉粉/凉粉.md"
+    },
+    {
+      "name": "螺蛳粉",
+      "file": "dishes/staple/螺蛳粉.md"
+    },
+    {
+      "name": "麻辣减脂荞麦面",
+      "file": "dishes/staple/麻辣减脂荞麦面.md"
+    },
+    {
+      "name": "麻油拌面",
+      "file": "dishes/staple/麻油拌面.md"
+    },
+    {
+      "name": "电饭煲蒸米饭",
+      "file": "dishes/staple/米饭/电饭煲蒸米饭.md"
+    },
+    {
+      "name": "煮锅蒸米饭",
+      "file": "dishes/staple/米饭/煮锅蒸米饭.md"
+    },
+    {
+      "name": "披萨饼皮",
+      "file": "dishes/staple/披萨饼皮/披萨饼皮.md"
+    },
+    {
+      "name": "热干面",
+      "file": "dishes/staple/热干面.md"
+    },
+    {
+      "name": "日式肥牛丼饭",
+      "file": "dishes/staple/日式肥牛丼饭/日式肥牛丼饭.md"
+    },
+    {
+      "name": "日式咖喱饭",
+      "file": "dishes/staple/日式咖喱饭/日式咖喱饭.md"
+    },
+    {
+      "name": "肉蛋盖饭",
+      "file": "dishes/staple/肉蛋盖饭.md"
+    },
+    {
+      "name": "陕西油泼面",
+      "file": "dishes/staple/陕西油泼面/陕西油泼面.md"
+    },
+    {
+      "name": "芝麻烧饼",
+      "file": "dishes/staple/烧饼/芝麻烧饼.md"
+    },
+    {
+      "name": "手工水饺",
+      "file": "dishes/staple/手工水饺.md"
+    },
+    {
+      "name": "酸辣蕨根粉",
+      "file": "dishes/staple/酸辣蕨根粉.md"
+    },
+    {
+      "name": "汤面",
+      "file": "dishes/staple/汤面.md"
+    },
+    {
+      "name": "滕州菜煎饼",
+      "file": "dishes/staple/滕州菜煎饼.md"
+    },
+    {
+      "name": "微波炉腊肠煲仔饭",
+      "file": "dishes/staple/微波炉腊肠煲仔饭/微波炉腊肠煲仔饭.md"
+    },
+    {
+      "name": "西红柿鸡蛋挂面",
+      "file": "dishes/staple/西红柿鸡蛋挂面/西红柿鸡蛋挂面.md"
+    },
+    {
+      "name": "鲜肉烧卖",
+      "file": "dishes/staple/鲜肉烧卖.md"
+    },
+    {
+      "name": "咸肉菜饭",
+      "file": "dishes/staple/咸肉菜饭.md"
+    },
+    {
+      "name": "扬州炒饭",
+      "file": "dishes/staple/扬州炒饭/扬州炒饭.md"
+    },
+    {
+      "name": "意式肉酱面",
+      "file": "dishes/staple/意式肉酱面/意式肉酱面.md"
+    },
+    {
+      "name": "印度烤饼",
+      "file": "dishes/staple/印度烤饼.md"
+    },
+    {
+      "name": "印度焖饭",
+      "file": "dishes/staple/印度焖饭.md"
+    },
+    {
+      "name": "鹰嘴豆炸饼",
+      "file": "dishes/staple/鹰嘴豆炸饼.md"
+    },
+    {
+      "name": "炸酱面",
+      "file": "dishes/staple/炸酱面.md"
+    },
+    {
+      "name": "照烧鸡腿饭",
+      "file": "dishes/staple/照烧鸡腿饭.md"
+    },
+    {
+      "name": "蒸卤面",
+      "file": "dishes/staple/蒸卤面.md"
+    },
+    {
+      "name": "中式馅饼",
+      "file": "dishes/staple/中式馅饼/中式馅饼.md"
+    },
+    {
+      "name": "猪油拌饭",
+      "file": "dishes/staple/猪油拌饭.md"
+    },
+    {
+      "name": "煮泡面加蛋",
+      "file": "dishes/staple/煮泡面加蛋.md"
+    },
+    {
+      "name": "半成品意面",
+      "file": "dishes/semi-finished/半成品意面.md"
+    },
+    {
+      "name": "空气炸锅鸡翅中",
+      "file": "dishes/semi-finished/空气炸锅鸡翅中/空气炸锅鸡翅中.md"
+    },
+    {
+      "name": "空气炸锅羊排",
+      "file": "dishes/semi-finished/空气炸锅羊排/空气炸锅羊排.md"
+    },
+    {
+      "name": "懒人蛋挞",
+      "file": "dishes/semi-finished/懒人蛋挞/懒人蛋挞.md"
+    },
+    {
+      "name": "凉皮",
+      "file": "dishes/semi-finished/凉皮.md"
+    },
+    {
+      "name": "牛油火锅底料",
+      "file": "dishes/semi-finished/牛油火锅底料.md"
+    },
+    {
+      "name": "速冻馄饨",
+      "file": "dishes/semi-finished/速冻馄饨.md"
+    },
+    {
+      "name": "速冻水饺",
+      "file": "dishes/semi-finished/速冻水饺.md"
+    },
+    {
+      "name": "速冻汤圆",
+      "file": "dishes/semi-finished/速冻汤圆/速冻汤圆.md"
+    },
+    {
+      "name": "炸薯条",
+      "file": "dishes/semi-finished/炸薯条/炸薯条.md"
+    },
+    {
+      "name": "昂刺鱼豆腐汤",
+      "file": "dishes/soup/昂刺鱼豆腐汤/昂刺鱼豆腐汤.md"
+    },
+    {
+      "name": "白萝卜丝清汤",
+      "file": "dishes/soup/白萝卜丝清汤.md"
+    },
+    {
+      "name": "陈皮排骨汤",
+      "file": "dishes/soup/陈皮排骨汤/陈皮排骨汤.md"
+    },
+    {
+      "name": "番茄牛肉蛋花汤",
+      "file": "dishes/soup/番茄牛肉蛋花汤.md"
+    },
+    {
+      "name": "勾芡香菇汤",
+      "file": "dishes/soup/勾芡香菇汤/勾芡香菇汤.md"
+    },
+    {
+      "name": "黄瓜皮蛋汤",
+      "file": "dishes/soup/黄瓜皮蛋汤.md"
+    },
+    {
+      "name": "金针菇汤",
+      "file": "dishes/soup/金针菇汤.md"
+    },
+    {
+      "name": "菌菇炖乳鸽",
+      "file": "dishes/soup/菌菇炖乳鸽/菌菇炖乳鸽.md"
+    },
+    {
+      "name": "腊八粥",
+      "file": "dishes/soup/腊八粥.md"
+    },
+    {
+      "name": "罗宋汤",
+      "file": "dishes/soup/罗宋汤.md"
+    },
+    {
+      "name": "米粥",
+      "file": "dishes/soup/米粥.md"
+    },
+    {
+      "name": "奶油蘑菇汤",
+      "file": "dishes/soup/奶油蘑菇汤.md"
+    },
+    {
+      "name": "排骨苦瓜汤",
+      "file": "dishes/soup/排骨苦瓜汤/排骨苦瓜汤.md"
+    },
+    {
+      "name": "排骨山药玉米汤",
+      "file": "dishes/soup/排骨山药玉米汤/排骨山药玉米汤.md"
+    },
+    {
+      "name": "皮蛋瘦肉粥",
+      "file": "dishes/soup/皮蛋瘦肉粥.md"
+    },
+    {
+      "name": "山药南瓜炖鸡汤",
+      "file": "dishes/soup/山药南瓜炖鸡汤.md"
+    },
+    {
+      "name": "生汆丸子汤",
+      "file": "dishes/soup/生汆丸子汤.md"
+    },
+    {
+      "name": "西红柿鸡蛋汤",
+      "file": "dishes/soup/西红柿鸡蛋汤.md"
+    },
+    {
+      "name": "小米粥",
+      "file": "dishes/soup/小米粥.md"
+    },
+    {
+      "name": "羊肉汤",
+      "file": "dishes/soup/羊肉汤/羊肉汤.md"
+    },
+    {
+      "name": "银耳莲子粥",
+      "file": "dishes/soup/银耳莲子粥/银耳莲子粥.md"
+    },
+    {
+      "name": "玉米排骨汤",
+      "file": "dishes/soup/玉米排骨汤/玉米排骨汤.md"
+    },
+    {
+      "name": "朱雀汤",
+      "file": "dishes/soup/朱雀汤/朱雀汤.md"
+    },
+    {
+      "name": "紫菜蛋花汤",
+      "file": "dishes/soup/紫菜蛋花汤.md"
+    },
+    {
+      "name": "耙耙柑茶",
+      "file": "dishes/drink/耙耙柑茶/耙耙柑茶.md"
+    },
+    {
+      "name": "百香果橙子特调",
+      "file": "dishes/drink/百香果橙子特调/百香果橙子特调.md"
+    },
+    {
+      "name": "冰粉",
+      "file": "dishes/drink/冰粉/冰粉.md"
+    },
+    {
+      "name": "菠萝咖啡特调",
+      "file": "dishes/drink/菠萝咖啡特调/菠萝咖啡特调.md"
+    },
+    {
+      "name": "冬瓜茶",
+      "file": "dishes/drink/冬瓜茶.md"
+    },
+    {
+      "name": "海边落日",
+      "file": "dishes/drink/海边落日/海边落日.md"
+    },
+    {
+      "name": "金菲士",
+      "file": "dishes/drink/金菲士/金菲士.md"
+    },
+    {
+      "name": "金汤力",
+      "file": "dishes/drink/金汤力/金汤力.md"
+    },
+    {
+      "name": "酒酿醪糟",
+      "file": "dishes/drink/酒酿醪糟/酒酿醪糟.md"
+    },
+    {
+      "name": "可乐桶",
+      "file": "dishes/drink/可乐桶.md"
+    },
+    {
+      "name": "奶茶",
+      "file": "dishes/drink/奶茶.md"
+    },
+    {
+      "name": "柠檬水",
+      "file": "dishes/drink/柠檬水/柠檬水.md"
+    },
+    {
+      "name": "牛油果拉西",
+      "file": "dishes/drink/牛油果拉西.md"
+    },
+    {
+      "name": "奇异果菠菜特调",
+      "file": "dishes/drink/奇异果菠菜特调/奇异果菠菜特调.md"
+    },
+    {
+      "name": "砂糖椰子冰沙",
+      "file": "dishes/drink/砂糖椰子冰沙/砂糖椰子冰沙.md"
+    },
+    {
+      "name": "酸梅汤",
+      "file": "dishes/drink/酸梅汤/酸梅汤.md"
+    },
+    {
+      "name": "酸梅汤（半成品加工）",
+      "file": "dishes/drink/酸梅汤（半成品加工）.md"
+    },
+    {
+      "name": "泰国手标红茶",
+      "file": "dishes/drink/泰国手标红茶/泰国手标红茶.md"
+    },
+    {
+      "name": "杨枝甘露",
+      "file": "dishes/drink/杨枝甘露.md"
+    },
+    {
+      "name": "印度奶茶",
+      "file": "dishes/drink/印度奶茶.md"
+    },
+    {
+      "name": "长岛冰茶",
+      "file": "dishes/drink/长岛冰茶.md"
+    },
+    {
+      "name": "B52轰炸机",
+      "file": "dishes/drink/B52轰炸机.md"
+    },
+    {
+      "name": "Mojito莫吉托",
+      "file": "dishes/drink/Mojito莫吉托.md"
+    },
+    {
+      "name": "草莓酱",
+      "file": "dishes/condiment/草莓酱/草莓酱.md"
+    },
+    {
+      "name": "葱油",
+      "file": "dishes/condiment/葱油.md"
+    },
+    {
+      "name": "简易版炒糖色",
+      "file": "dishes/condiment/简易版炒糖色.md"
+    },
+    {
+      "name": "山西炒西红柿酱",
+      "file": "dishes/condiment/山西炒西红柿酱.md"
+    },
+    {
+      "name": "蒜香酱油",
+      "file": "dishes/condiment/蒜香酱油.md"
+    },
+    {
+      "name": "糖醋汁",
+      "file": "dishes/condiment/糖醋汁.md"
+    },
+    {
+      "name": "油泼辣子",
+      "file": "dishes/condiment/油泼辣子/油泼辣子.md"
+    },
+    {
+      "name": "油酥",
+      "file": "dishes/condiment/油酥.md"
+    },
+    {
+      "name": "炸串酱料",
+      "file": "dishes/condiment/炸串酱料.md"
+    },
+    {
+      "name": "蔗糖糖浆",
+      "file": "dishes/condiment/蔗糖糖浆/蔗糖糖浆.md"
+    },
+    {
+      "name": "奥利奥冰淇淋",
+      "file": "dishes/dessert/奥利奥冰淇淋/奥利奥冰淇淋.md"
+    },
+    {
+      "name": "草莓冰淇淋",
+      "file": "dishes/dessert/草莓冰淇淋/草莓冰淇淋.md"
+    },
+    {
+      "name": "反沙芋头",
+      "file": "dishes/dessert/反沙芋头/反沙芋头.md"
+    },
+    {
+      "name": "龟苓膏",
+      "file": "dishes/dessert/龟苓膏/龟苓膏.md"
+    },
+    {
+      "name": "红柚蛋糕",
+      "file": "dishes/dessert/红柚蛋糕/红柚蛋糕.md"
+    },
+    {
+      "name": "胡萝卜甜糕",
+      "file": "dishes/dessert/胡萝卜甜糕.md"
+    },
+    {
+      "name": "咖啡椰奶冻",
+      "file": "dishes/dessert/咖啡椰奶冻/咖啡椰奶冻.md"
+    },
+    {
+      "name": "烤蛋挞",
+      "file": "dishes/dessert/烤蛋挞/烤蛋挞.md"
+    },
+    {
+      "name": "烤箱版巴斯克芝士蛋糕",
+      "file": "dishes/dessert/烤箱版巴斯克芝士蛋糕/烤箱版巴斯克芝士蛋糕.md"
+    },
+    {
+      "name": "玛格丽特饼干",
+      "file": "dishes/dessert/玛格丽特饼干/玛格丽特饼干.md"
+    },
+    {
+      "name": "魔芋蛋糕",
+      "file": "dishes/dessert/魔芋蛋糕/魔芋蛋糕.md"
+    },
+    {
+      "name": "戚风蛋糕",
+      "file": "dishes/dessert/戚风蛋糕/戚风蛋糕.md"
+    },
+    {
+      "name": "酸奶意式奶冻",
+      "file": "dishes/dessert/酸奶意式奶冻/酸奶意式奶冻.md"
+    },
+    {
+      "name": "提拉米苏",
+      "file": "dishes/dessert/提拉米苏/提拉米苏.md"
+    },
+    {
+      "name": "无厨师机蜂蜜面包",
+      "file": "dishes/dessert/无厨师机蜂蜜面包/无厨师机蜂蜜面包.md"
+    },
+    {
+      "name": "雪花酥",
+      "file": "dishes/dessert/雪花酥/雪花酥.md"
+    },
+    {
+      "name": "英式司康",
+      "file": "dishes/dessert/英式司康/英式司康.md"
+    },
+    {
+      "name": "芋泥雪媚娘",
+      "file": "dishes/dessert/芋泥雪媚娘/芋泥雪媚娘.md"
+    },
+    {
+      "name": "炸鲜奶",
+      "file": "dishes/dessert/炸鲜奶/炸鲜奶.md"
+    }
+  ],
+  "matching": [
+    {
+      "name": "白灼菜心",
+      "file": "dishes/vegetable_dish/白灼菜心/白灼菜心.md"
+    },
+    {
+      "name": "包菜炒鸡蛋粉丝",
+      "file": "dishes/vegetable_dish/包菜炒鸡蛋粉丝/包菜炒鸡蛋粉丝.md"
+    },
+    {
+      "name": "菠菜炒鸡蛋",
+      "file": "dishes/vegetable_dish/菠菜炒鸡蛋/菠菜炒鸡蛋.md"
+    },
+    {
+      "name": "炒滑蛋",
+      "file": "dishes/vegetable_dish/炒滑蛋/炒滑蛋.md"
+    },
+    {
+      "name": "炒茄子",
+      "file": "dishes/vegetable_dish/炒茄子.md"
+    },
+    {
+      "name": "炒青菜",
+      "file": "dishes/vegetable_dish/炒青菜.md"
+    },
+    {
+      "name": "炒土豆和胡萝卜蒸菜",
+      "file": "dishes/vegetable_dish/炒土豆和胡萝卜蒸菜.md"
+    },
+    {
+      "name": "葱煎豆腐",
+      "file": "dishes/vegetable_dish/葱煎豆腐.md"
+    },
+    {
+      "name": "脆皮豆腐",
+      "file": "dishes/vegetable_dish/脆皮豆腐.md"
+    },
+    {
+      "name": "地三鲜",
+      "file": "dishes/vegetable_dish/地三鲜/地三鲜.md"
+    },
+    {
+      "name": "干锅花菜",
+      "file": "dishes/vegetable_dish/干锅花菜/干锅花菜.md"
+    },
+    {
+      "name": "蚝油三鲜菇",
+      "file": "dishes/vegetable_dish/蚝油三鲜菇/蚝油三鲜菇.md"
+    },
+    {
+      "name": "蚝油生菜",
+      "file": "dishes/vegetable_dish/蚝油生菜.md"
+    },
+    {
+      "name": "红烧冬瓜",
+      "file": "dishes/vegetable_dish/红烧冬瓜/红烧冬瓜.md"
+    },
+    {
+      "name": "红烧茄子",
+      "file": "dishes/vegetable_dish/红烧茄子.md"
+    },
+    {
+      "name": "虎皮青椒",
+      "file": "dishes/vegetable_dish/虎皮青椒/虎皮青椒.md"
+    },
+    {
+      "name": "话梅煮毛豆",
+      "file": "dishes/vegetable_dish/话梅煮毛豆/话梅煮毛豆.md"
+    },
+    {
+      "name": "鸡蛋羹",
+      "file": "dishes/vegetable_dish/鸡蛋羹/鸡蛋羹.md"
+    },
+    {
+      "name": "微波炉鸡蛋羹",
+      "file": "dishes/vegetable_dish/鸡蛋羹/微波炉鸡蛋羹.md"
+    },
+    {
+      "name": "鸡蛋花",
+      "file": "dishes/vegetable_dish/鸡蛋花/鸡蛋花.md"
+    },
+    {
+      "name": "鸡蛋火腿炒黄瓜",
+      "file": "dishes/vegetable_dish/鸡蛋火腿炒黄瓜.md"
+    },
+    {
+      "name": "茄子炖土豆",
+      "file": "dishes/vegetable_dish/茄子炖土豆.md"
+    },
+    {
+      "name": "家常日本豆腐",
+      "file": "dishes/vegetable_dish/家常日本豆腐.md"
+    },
+    {
+      "name": "椒盐玉米",
+      "file": "dishes/vegetable_dish/椒盐玉米/椒盐玉米.md"
+    },
+    {
+      "name": "金钱蛋",
+      "file": "dishes/vegetable_dish/金钱蛋.md"
+    },
+    {
+      "name": "金针菇日本豆腐煲",
+      "file": "dishes/vegetable_dish/金针菇日本豆腐煲.md"
+    },
+    {
+      "name": "韭菜炒蛋",
+      "file": "dishes/vegetable_dish/韭菜炒蛋/韭菜炒蛋.md"
+    },
+    {
+      "name": "烤茄子",
+      "file": "dishes/vegetable_dish/烤茄子/烤茄子.md"
+    },
+    {
+      "name": "榄菜肉末四季豆",
+      "file": "dishes/vegetable_dish/榄菜肉末四季豆/榄菜肉末四季豆.md"
+    },
+    {
+      "name": "雷椒皮蛋",
+      "file": "dishes/vegetable_dish/雷椒皮蛋.md"
+    },
+    {
+      "name": "凉拌豆腐",
+      "file": "dishes/vegetable_dish/凉拌豆腐.md"
+    },
+    {
+      "name": "凉拌黄瓜",
+      "file": "dishes/vegetable_dish/凉拌黄瓜.md"
+    },
+    {
+      "name": "凉拌金针菇",
+      "file": "dishes/vegetable_dish/凉拌金针菇.md"
+    },
+    {
+      "name": "凉拌木耳",
+      "file": "dishes/vegetable_dish/凉拌木耳/凉拌木耳.md"
+    },
+    {
+      "name": "凉拌莴笋",
+      "file": "dishes/vegetable_dish/凉拌莴笋/凉拌莴笋.md"
+    },
+    {
+      "name": "皮蛋豆腐",
+      "file": "dishes/vegetable_dish/皮蛋豆腐.md"
+    },
+    {
+      "name": "乾隆白菜",
+      "file": "dishes/vegetable_dish/乾隆白菜/乾隆白菜.md"
+    },
+    {
+      "name": "芹菜拌茶树菇",
+      "file": "dishes/vegetable_dish/芹菜拌茶树菇/芹菜拌茶树菇.md"
+    },
+    {
+      "name": "清炒花菜",
+      "file": "dishes/vegetable_dish/清炒花菜.md"
+    },
+    {
+      "name": "清蒸南瓜",
+      "file": "dishes/vegetable_dish/清蒸南瓜.md"
+    },
+    {
+      "name": "陕北熬豆角",
+      "file": "dishes/vegetable_dish/陕北熬豆角.md"
+    },
+    {
+      "name": "上汤娃娃菜",
+      "file": "dishes/vegetable_dish/上汤娃娃菜/上汤娃娃菜.md"
+    },
+    {
+      "name": "手撕包菜",
+      "file": "dishes/vegetable_dish/手撕包菜/手撕包菜.md"
+    },
+    {
+      "name": "水油焖蔬菜",
+      "file": "dishes/vegetable_dish/水油焖蔬菜.md"
+    },
+    {
+      "name": "松仁玉米",
+      "file": "dishes/vegetable_dish/松仁玉米.md"
+    },
+    {
+      "name": "素炒豆角",
+      "file": "dishes/vegetable_dish/素炒豆角.md"
+    },
+    {
+      "name": "酸辣土豆丝",
+      "file": "dishes/vegetable_dish/酸辣土豆丝.md"
+    },
+    {
+      "name": "蒜蓉炒芹菜",
+      "file": "dishes/vegetable_dish/蒜蓉炒芹菜/蒜蓉炒芹菜.md"
+    },
+    {
+      "name": "蒜蓉空心菜",
+      "file": "dishes/vegetable_dish/蒜蓉空心菜/蒜蓉空心菜.md"
+    },
+    {
+      "name": "蒜蓉西兰花",
+      "file": "dishes/vegetable_dish/蒜蓉西兰花.md"
+    },
+    {
+      "name": "糖拌西红柿",
+      "file": "dishes/vegetable_dish/糖拌西红柿/糖拌西红柿.md"
+    },
+    {
+      "name": "莴笋叶煎饼",
+      "file": "dishes/vegetable_dish/莴笋叶煎饼/莴笋叶煎饼.md"
+    },
+    {
+      "name": "西红柿炒鸡蛋",
+      "file": "dishes/vegetable_dish/西红柿炒鸡蛋.md"
+    },
+    {
+      "name": "西红柿豆腐汤羹",
+      "file": "dishes/vegetable_dish/西红柿豆腐汤羹/西红柿豆腐汤羹.md"
+    },
+    {
+      "name": "西葫芦炒鸡蛋",
+      "file": "dishes/vegetable_dish/西葫芦炒鸡蛋/西葫芦炒鸡蛋.md"
+    },
+    {
+      "name": "洋葱炒鸡蛋",
+      "file": "dishes/vegetable_dish/洋葱炒鸡蛋/洋葱炒鸡蛋.md"
+    },
+    {
+      "name": "印度葫芦丸子",
+      "file": "dishes/vegetable_dish/印度葫芦丸子.md"
+    },
+    {
+      "name": "印度土豆花菜",
+      "file": "dishes/vegetable_dish/印度土豆花菜.md"
+    },
+    {
+      "name": "油醋爆蛋",
+      "file": "dishes/vegetable_dish/油醋爆蛋.md"
+    },
+    {
+      "name": "炸洋葱花",
+      "file": "dishes/vegetable_dish/炸洋葱花/炸洋葱花.md"
+    },
+    {
+      "name": "巴基斯坦牛肉咖喱",
+      "file": "dishes/meat_dish/巴基斯坦牛肉咖喱/巴基斯坦牛肉咖喱.md"
+    },
+    {
+      "name": "白菜猪肉炖粉条",
+      "file": "dishes/meat_dish/白菜猪肉炖粉条.md"
+    },
+    {
+      "name": "豉汁排骨",
+      "file": "dishes/meat_dish/豉汁排骨.md"
+    },
+    {
+      "name": "豉汁蒸白鱔",
+      "file": "dishes/meat_dish/豉汁蒸白鱔/豉汁蒸白鱔.md"
+    },
+    {
+      "name": "带把肘子",
+      "file": "dishes/meat_dish/带把肘子.md"
+    },
+    {
+      "name": "冬瓜酿肉",
+      "file": "dishes/meat_dish/冬瓜酿肉/冬瓜酿肉.md"
+    },
+    {
+      "name": "冬瓜桑拿鸡",
+      "file": "dishes/meat_dish/冬瓜桑拿鸡.md"
+    },
+    {
+      "name": "豆豉鲮鱼油麦菜",
+      "file": "dishes/meat_dish/豆豉鲮鱼油麦菜/豆豉鲮鱼油麦菜.md"
+    },
+    {
+      "name": "番茄红酱",
+      "file": "dishes/meat_dish/番茄红酱.md"
+    },
+    {
+      "name": "粉蒸肉",
+      "file": "dishes/meat_dish/粉蒸肉.md"
+    },
+    {
+      "name": "腐乳肉",
+      "file": "dishes/meat_dish/腐乳肉.md"
+    },
+    {
+      "name": "干煸仔鸡",
+      "file": "dishes/meat_dish/干煸仔鸡/干煸仔鸡.md"
+    },
+    {
+      "name": "宫保鸡丁",
+      "file": "dishes/meat_dish/宫保鸡丁/宫保鸡丁.md"
+    },
+    {
+      "name": "咕噜肉",
+      "file": "dishes/meat_dish/咕噜肉.md"
+    },
+    {
+      "name": "广式萝卜牛腩",
+      "file": "dishes/meat_dish/广式萝卜牛腩/广式萝卜牛腩.md"
+    },
+    {
+      "name": "贵州辣子鸡",
+      "file": "dishes/meat_dish/贵州辣子鸡/贵州辣子鸡.md"
+    },
+    {
+      "name": "桂林十八酿",
+      "file": "dishes/meat_dish/桂林十八酿/桂林十八酿.md"
+    },
+    {
+      "name": "荷兰豆炒腊肠",
+      "file": "dishes/meat_dish/荷兰豆炒腊肠/荷兰豆炒腊肠.md"
+    },
+    {
+      "name": "黑椒牛柳",
+      "file": "dishes/meat_dish/黑椒牛柳/黑椒牛柳.md"
+    },
+    {
+      "name": "红烧鸡翅",
+      "file": "dishes/meat_dish/红烧鸡翅.md"
+    },
+    {
+      "name": "简易红烧肉",
+      "file": "dishes/meat_dish/红烧肉/简易红烧肉.md"
+    },
+    {
+      "name": "南派红烧肉",
+      "file": "dishes/meat_dish/红烧肉/南派红烧肉.md"
+    },
+    {
+      "name": "红烧猪蹄",
+      "file": "dishes/meat_dish/红烧猪蹄/红烧猪蹄.md"
+    },
+    {
+      "name": "湖南家常红烧肉",
+      "file": "dishes/meat_dish/湖南家常红烧肉/湖南家常红烧肉.md"
+    },
+    {
+      "name": "虎皮肘子",
+      "file": "dishes/meat_dish/虎皮肘子.md"
+    },
+    {
+      "name": "黄瓜炒肉",
+      "file": "dishes/meat_dish/黄瓜炒肉.md"
+    },
+    {
+      "name": "黄焖鸡",
+      "file": "dishes/meat_dish/黄焖鸡.md"
+    },
+    {
+      "name": "黄油鸡",
+      "file": "dishes/meat_dish/黄油鸡.md"
+    },
+    {
+      "name": "徽派红烧肉",
+      "file": "dishes/meat_dish/徽派红烧肉/徽派红烧肉.md"
+    },
+    {
+      "name": "回锅肉",
+      "file": "dishes/meat_dish/回锅肉/回锅肉.md"
+    },
+    {
+      "name": "尖椒炒牛肉",
+      "file": "dishes/meat_dish/尖椒炒牛肉.md"
+    },
+    {
+      "name": "尖叫牛蛙",
+      "file": "dishes/meat_dish/尖叫牛蛙/尖叫牛蛙.md"
+    },
+    {
+      "name": "煎烤羊排",
+      "file": "dishes/meat_dish/煎烤羊排/煎烤羊排.md"
+    },
+    {
+      "name": "姜炒鸡",
+      "file": "dishes/meat_dish/姜炒鸡/姜炒鸡.md"
+    },
+    {
+      "name": "姜葱捞鸡",
+      "file": "dishes/meat_dish/姜葱捞鸡/姜葱捞鸡.md"
+    },
+    {
+      "name": "酱牛肉",
+      "file": "dishes/meat_dish/酱牛肉/酱牛肉.md"
+    },
+    {
+      "name": "酱排骨",
+      "file": "dishes/meat_dish/酱排骨/酱排骨.md"
+    },
+    {
+      "name": "茭白炒肉",
+      "file": "dishes/meat_dish/茭白炒肉/茭白炒肉.md"
+    },
+    {
+      "name": "椒盐排条",
+      "file": "dishes/meat_dish/椒盐排条.md"
+    },
+    {
+      "name": "芥末罗氏虾",
+      "file": "dishes/meat_dish/芥末罗氏虾/芥末罗氏虾.md"
+    },
+    {
+      "name": "咖喱肥牛",
+      "file": "dishes/meat_dish/咖喱肥牛/咖喱肥牛.md"
+    },
+    {
+      "name": "烤鸡翅",
+      "file": "dishes/meat_dish/烤鸡翅.md"
+    },
+    {
+      "name": "可乐鸡翅",
+      "file": "dishes/meat_dish/可乐鸡翅.md"
+    },
+    {
+      "name": "空气炸锅脆皮现腌炸鸡",
+      "file": "dishes/meat_dish/空气炸锅脆皮现腌炸鸡/空气炸锅脆皮现腌炸鸡.md"
+    },
+    {
+      "name": "口水鸡",
+      "file": "dishes/meat_dish/口水鸡/口水鸡.md"
+    },
+    {
+      "name": "辣椒炒肉",
+      "file": "dishes/meat_dish/辣椒炒肉.md"
+    },
+    {
+      "name": "老妈蹄花",
+      "file": "dishes/meat_dish/老妈蹄花/老妈蹄花.md"
+    },
+    {
+      "name": "老式锅包肉",
+      "file": "dishes/meat_dish/老式锅包肉/老式锅包肉.md"
+    },
+    {
+      "name": "冷吃兔",
+      "file": "dishes/meat_dish/冷吃兔.md"
+    },
+    {
+      "name": "荔枝肉",
+      "file": "dishes/meat_dish/荔枝肉/荔枝肉.md"
+    },
+    {
+      "name": "凉拌鸡丝",
+      "file": "dishes/meat_dish/凉拌鸡丝/凉拌鸡丝.md"
+    },
+    {
+      "name": "卤菜",
+      "file": "dishes/meat_dish/卤菜/卤菜.md"
+    },
+    {
+      "name": "萝卜炖羊排",
+      "file": "dishes/meat_dish/萝卜炖羊排.md"
+    },
+    {
+      "name": "麻辣香锅",
+      "file": "dishes/meat_dish/麻辣香锅.md"
+    },
+    {
+      "name": "麻婆豆腐",
+      "file": "dishes/meat_dish/麻婆豆腐/麻婆豆腐.md"
+    },
+    {
+      "name": "蚂蚁上树",
+      "file": "dishes/meat_dish/蚂蚁上树.md"
+    },
+    {
+      "name": "梅菜扣肉",
+      "file": "dishes/meat_dish/梅菜扣肉/梅菜扣肉.md"
+    },
+    {
+      "name": "奶酪培根通心粉",
+      "file": "dishes/meat_dish/奶酪培根通心粉/奶酪培根通心粉.md"
+    },
+    {
+      "name": "农家一碗香",
+      "file": "dishes/meat_dish/农家一碗香/农家一碗香.md"
+    },
+    {
+      "name": "啤酒鸭",
+      "file": "dishes/meat_dish/啤酒鸭/啤酒鸭.md"
+    },
+    {
+      "name": "黔式腊肠娃娃菜",
+      "file": "dishes/meat_dish/黔式腊肠娃娃菜/黔式腊肠娃娃菜.md"
+    },
+    {
+      "name": "青椒酿",
+      "file": "dishes/meat_dish/青椒酿/青椒酿.md"
+    },
+    {
+      "name": "青椒土豆炒肉",
+      "file": "dishes/meat_dish/青椒土豆炒肉/青椒土豆炒肉.md"
+    },
+    {
+      "name": "清蒸鳜鱼",
+      "file": "dishes/meat_dish/清蒸鳜鱼/清蒸鳜鱼.md"
+    },
+    {
+      "name": "杀猪菜",
+      "file": "dishes/meat_dish/杀猪菜.md"
+    },
+    {
+      "name": "山西过油肉",
+      "file": "dishes/meat_dish/山西过油肉.md"
+    },
+    {
+      "name": "商芝肉",
+      "file": "dishes/meat_dish/商芝肉.md"
+    },
+    {
+      "name": "瘦肉土豆片",
+      "file": "dishes/meat_dish/瘦肉土豆片/瘦肉土豆片.md"
+    },
+    {
+      "name": "水煮牛肉",
+      "file": "dishes/meat_dish/水煮牛肉/水煮牛肉.md"
+    },
+    {
+      "name": "水煮肉片",
+      "file": "dishes/meat_dish/水煮肉片.md"
+    },
+    {
+      "name": "蒜苔炒肉末",
+      "file": "dishes/meat_dish/蒜苔炒肉末.md"
+    },
+    {
+      "name": "台式卤肉饭",
+      "file": "dishes/meat_dish/台式卤肉饭/台式卤肉饭.md"
+    },
+    {
+      "name": "糖醋里脊",
+      "file": "dishes/meat_dish/糖醋里脊.md"
+    },
+    {
+      "name": "糖醋排骨",
+      "file": "dishes/meat_dish/糖醋排骨/糖醋排骨.md"
+    },
+    {
+      "name": "田螺酿",
+      "file": "dishes/meat_dish/田螺酿/田螺酿.md"
+    },
+    {
+      "name": "甜辣烤全翅",
+      "file": "dishes/meat_dish/甜辣烤全翅.md"
+    },
+    {
+      "name": "土豆炖排骨",
+      "file": "dishes/meat_dish/土豆炖排骨/土豆炖排骨.md"
+    },
+    {
+      "name": "无骨鸡爪",
+      "file": "dishes/meat_dish/无骨鸡爪/无骨鸡爪.md"
+    },
+    {
+      "name": "西红柿牛腩",
+      "file": "dishes/meat_dish/西红柿牛腩/西红柿牛腩.md"
+    },
+    {
+      "name": "西红柿土豆炖牛肉",
+      "file": "dishes/meat_dish/西红柿土豆炖牛肉/西红柿土豆炖牛肉.md"
+    },
+    {
+      "name": "乡村啤酒鸭",
+      "file": "dishes/meat_dish/乡村啤酒鸭.md"
+    },
+    {
+      "name": "香干芹菜炒肉",
+      "file": "dishes/meat_dish/香干芹菜炒肉/香干芹菜炒肉.md"
+    },
+    {
+      "name": "香干肉丝",
+      "file": "dishes/meat_dish/香干肉丝.md"
+    },
+    {
+      "name": "香菇滑鸡",
+      "file": "dishes/meat_dish/香菇滑鸡/香菇滑鸡.md"
+    },
+    {
+      "name": "香辣鸡爪煲",
+      "file": "dishes/meat_dish/香辣鸡爪煲/香辣鸡爪煲.md"
+    },
+    {
+      "name": "湘祁米夫鸭",
+      "file": "dishes/meat_dish/湘祁米夫鸭/湘祁米夫鸭.md"
+    },
+    {
+      "name": "小炒黄牛肉",
+      "file": "dishes/meat_dish/小炒黄牛肉/小炒黄牛肉.md"
+    },
+    {
+      "name": "小炒鸡肝",
+      "file": "dishes/meat_dish/小炒鸡肝/小炒鸡肝.md"
+    },
+    {
+      "name": "小炒肉",
+      "file": "dishes/meat_dish/小炒肉.md"
+    },
+    {
+      "name": "小米辣炒肉",
+      "file": "dishes/meat_dish/小米辣炒肉.md"
+    },
+    {
+      "name": "小酥肉",
+      "file": "dishes/meat_dish/小酥肉.md"
+    },
+    {
+      "name": "新疆大盘鸡",
+      "file": "dishes/meat_dish/新疆大盘鸡/新疆大盘鸡.md"
+    },
+    {
+      "name": "血浆鸭",
+      "file": "dishes/meat_dish/血浆鸭/血浆鸭.md"
+    },
+    {
+      "name": "羊排焖面",
+      "file": "dishes/meat_dish/羊排焖面/羊排焖面.md"
+    },
+    {
+      "name": "洋葱炒猪肉",
+      "file": "dishes/meat_dish/洋葱炒猪肉.md"
+    },
+    {
+      "name": "意式烤鸡",
+      "file": "dishes/meat_dish/意式烤鸡.md"
+    },
+    {
+      "name": "鱼香茄子",
+      "file": "dishes/meat_dish/鱼香茄子/鱼香茄子.md"
+    },
+    {
+      "name": "鱼香肉丝",
+      "file": "dishes/meat_dish/鱼香肉丝.md"
+    },
+    {
+      "name": "枝竹羊腩煲",
+      "file": "dishes/meat_dish/枝竹羊腩煲/枝竹羊腩煲.md"
+    },
+    {
+      "name": "猪肉烩酸菜",
+      "file": "dishes/meat_dish/猪肉烩酸菜.md"
+    },
+    {
+      "name": "柱候牛腩",
+      "file": "dishes/meat_dish/柱候牛腩/柱候牛腩.md"
+    },
+    {
+      "name": "孜然牛肉",
+      "file": "dishes/meat_dish/孜然牛肉.md"
+    },
+    {
+      "name": "淄博烧烤",
+      "file": "dishes/meat_dish/淄博烧烤/淄博烧烤.md"
+    },
+    {
+      "name": "醉排骨",
+      "file": "dishes/meat_dish/醉排骨/醉排骨.md"
+    },
+    {
+      "name": "白灼虾",
+      "file": "dishes/aquatic/白灼虾/白灼虾.md"
+    },
+    {
+      "name": "鳊鱼炖豆腐",
+      "file": "dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐.md"
+    },
+    {
+      "name": "蛏抱蛋",
+      "file": "dishes/aquatic/蛏抱蛋/蛏抱蛋.md"
+    },
+    {
+      "name": "葱烧海参",
+      "file": "dishes/aquatic/葱烧海参/葱烧海参.md"
+    },
+    {
+      "name": "葱油桂鱼",
+      "file": "dishes/aquatic/葱油桂鱼/葱油桂鱼.md"
+    },
+    {
+      "name": "干煎阿根廷红虾",
+      "file": "dishes/aquatic/干煎阿根廷红虾/干煎阿根廷红虾.md"
+    },
+    {
+      "name": "红烧鲤鱼",
+      "file": "dishes/aquatic/红烧鲤鱼.md"
+    },
+    {
+      "name": "红烧鱼",
+      "file": "dishes/aquatic/红烧鱼.md"
+    },
+    {
+      "name": "红烧鱼头",
+      "file": "dishes/aquatic/红烧鱼头.md"
+    },
+    {
+      "name": "黄油煎虾",
+      "file": "dishes/aquatic/黄油煎虾/黄油煎虾.md"
+    },
+    {
+      "name": "烤鱼",
+      "file": "dishes/aquatic/混合烤鱼/烤鱼.md"
+    },
+    {
+      "name": "酱炖蟹",
+      "file": "dishes/aquatic/酱炖蟹.md"
+    },
+    {
+      "name": "芥末黄油罗氏虾",
+      "file": "dishes/aquatic/芥末黄油罗氏虾/芥末黄油罗氏虾.md"
+    },
+    {
+      "name": "鲤鱼炖白菜",
+      "file": "dishes/aquatic/鲤鱼炖白菜/鲤鱼炖白菜.md"
+    },
+    {
+      "name": "清蒸鲈鱼",
+      "file": "dishes/aquatic/清蒸鲈鱼/清蒸鲈鱼.md"
+    },
+    {
+      "name": "清蒸生蚝",
+      "file": "dishes/aquatic/清蒸生蚝.md"
+    },
+    {
+      "name": "肉蟹煲",
+      "file": "dishes/aquatic/肉蟹煲.md"
+    },
+    {
+      "name": "水煮鱼",
+      "file": "dishes/aquatic/水煮鱼.md"
+    },
+    {
+      "name": "蒜蓉虾",
+      "file": "dishes/aquatic/蒜蓉虾/蒜蓉虾.md"
+    },
+    {
+      "name": "糖醋鲤鱼",
+      "file": "dishes/aquatic/糖醋鲤鱼/糖醋鲤鱼.md"
+    },
+    {
+      "name": "微波葱姜黑鳕鱼",
+      "file": "dishes/aquatic/微波葱姜黑鳕鱼.md"
+    },
+    {
+      "name": "香煎翘嘴鱼",
+      "file": "dishes/aquatic/香煎翘嘴鱼/香煎翘嘴鱼.md"
+    },
+    {
+      "name": "响油鳝丝",
+      "file": "dishes/aquatic/响油鳝丝.md"
+    },
+    {
+      "name": "小龙虾",
+      "file": "dishes/aquatic/小龙虾/小龙虾.md"
+    },
+    {
+      "name": "阳朔啤酒鱼",
+      "file": "dishes/aquatic/阳朔啤酒鱼/阳朔啤酒鱼.md"
+    },
+    {
+      "name": "油焖大虾",
+      "file": "dishes/aquatic/油焖大虾/油焖大虾.md"
+    },
+    {
+      "name": "茶叶蛋",
+      "file": "dishes/breakfast/茶叶蛋.md"
+    },
+    {
+      "name": "蛋煎糍粑",
+      "file": "dishes/breakfast/蛋煎糍粑.md"
+    },
+    {
+      "name": "桂圆红枣粥",
+      "file": "dishes/breakfast/桂圆红枣粥.md"
+    },
+    {
+      "name": "韩国麻药鸡蛋",
+      "file": "dishes/breakfast/韩国麻药鸡蛋.md"
+    },
+    {
+      "name": "鸡蛋三明治",
+      "file": "dishes/breakfast/鸡蛋三明治.md"
+    },
+    {
+      "name": "美式炒蛋",
+      "file": "dishes/breakfast/美式炒蛋.md"
+    },
+    {
+      "name": "牛奶燕麦",
+      "file": "dishes/breakfast/牛奶燕麦.md"
+    },
+    {
+      "name": "手抓饼",
+      "file": "dishes/breakfast/手抓饼.md"
+    },
+    {
+      "name": "水煮玉米",
+      "file": "dishes/breakfast/水煮玉米.md"
+    },
+    {
+      "name": "苏格兰蛋",
+      "file": "dishes/breakfast/苏格兰蛋/苏格兰蛋.md"
+    },
+    {
+      "name": "太阳蛋",
+      "file": "dishes/breakfast/太阳蛋.md"
+    },
+    {
+      "name": "吐司果酱",
+      "file": "dishes/breakfast/吐司果酱.md"
+    },
+    {
+      "name": "完美水煮蛋",
+      "file": "dishes/breakfast/完美水煮蛋.md"
+    },
+    {
+      "name": "微波炉蛋糕",
+      "file": "dishes/breakfast/微波炉蛋糕.md"
+    },
+    {
+      "name": "微波炉荷包蛋",
+      "file": "dishes/breakfast/微波炉荷包蛋.md"
+    },
+    {
+      "name": "微波炉蒸蛋",
+      "file": "dishes/breakfast/微波炉蒸蛋.md"
+    },
+    {
+      "name": "燕麦鸡蛋饼",
+      "file": "dishes/breakfast/燕麦鸡蛋饼.md"
+    },
+    {
+      "name": "意式香肠北非蛋",
+      "file": "dishes/breakfast/意式香肠北非蛋.md"
+    },
+    {
+      "name": "蒸花卷",
+      "file": "dishes/breakfast/蒸花卷.md"
+    },
+    {
+      "name": "蒸水蛋",
+      "file": "dishes/breakfast/蒸水蛋.md"
+    },
+    {
+      "name": "炒方便面",
+      "file": "dishes/staple/炒方便面/炒方便面.md"
+    },
+    {
+      "name": "炒河粉",
+      "file": "dishes/staple/炒河粉.md"
+    },
+    {
+      "name": "炒凉粉",
+      "file": "dishes/staple/炒凉粉/炒凉粉.md"
+    },
+    {
+      "name": "炒馍",
+      "file": "dishes/staple/炒馍.md"
+    },
+    {
+      "name": "炒年糕",
+      "file": "dishes/staple/炒年糕.md"
+    },
+    {
+      "name": "炒意大利面",
+      "file": "dishes/staple/炒意大利面/炒意大利面.md"
+    },
+    {
+      "name": "葱油拌面",
+      "file": "dishes/staple/葱油拌面.md"
+    },
+    {
+      "name": "蛋包饭",
+      "file": "dishes/staple/蛋包饭.md"
+    },
+    {
+      "name": "蛋炒饭",
+      "file": "dishes/staple/蛋炒饭.md"
+    },
+    {
+      "name": "豆角焖面",
+      "file": "dishes/staple/豆角焖面/豆角焖面.md"
+    },
+    {
+      "name": "韩式拌饭",
+      "file": "dishes/staple/韩式拌饭/韩式拌饭.md"
+    },
+    {
+      "name": "河南蒸面条",
+      "file": "dishes/staple/河南蒸面条/河南蒸面条.md"
+    },
+    {
+      "name": "火腿饭团",
+      "file": "dishes/staple/火腿饭团/火腿饭团.md"
+    },
+    {
+      "name": "基础牛奶面包",
+      "file": "dishes/staple/基础牛奶面包/基础牛奶面包.md"
+    },
+    {
+      "name": "鲣鱼海苔玉米饭",
+      "file": "dishes/staple/鲣鱼海苔玉米饭/鲣鱼海苔玉米饭.md"
+    },
+    {
+      "name": "酱拌荞麦面",
+      "file": "dishes/staple/酱拌荞麦面/酱拌荞麦面.md"
+    },
+    {
+      "name": "韭菜盒子",
+      "file": "dishes/staple/韭菜盒子.md"
+    },
+    {
+      "name": "可乐炒饭",
+      "file": "dishes/staple/可乐炒饭.md"
+    },
+    {
+      "name": "醪糟小汤圆",
+      "file": "dishes/staple/醪糟小汤圆.md"
+    },
+    {
+      "name": "老干妈拌面",
+      "file": "dishes/staple/老干妈拌面.md"
+    },
+    {
+      "name": "烙饼",
+      "file": "dishes/staple/烙饼/烙饼.md"
+    },
+    {
+      "name": "利提巧卡",
+      "file": "dishes/staple/利提巧卡.md"
+    },
+    {
+      "name": "凉粉",
+      "file": "dishes/staple/凉粉/凉粉.md"
+    },
+    {
+      "name": "螺蛳粉",
+      "file": "dishes/staple/螺蛳粉.md"
+    },
+    {
+      "name": "麻辣减脂荞麦面",
+      "file": "dishes/staple/麻辣减脂荞麦面.md"
+    },
+    {
+      "name": "麻油拌面",
+      "file": "dishes/staple/麻油拌面.md"
+    },
+    {
+      "name": "电饭煲蒸米饭",
+      "file": "dishes/staple/米饭/电饭煲蒸米饭.md"
+    },
+    {
+      "name": "披萨饼皮",
+      "file": "dishes/staple/披萨饼皮/披萨饼皮.md"
+    },
+    {
+      "name": "热干面",
+      "file": "dishes/staple/热干面.md"
+    },
+    {
+      "name": "日式肥牛丼饭",
+      "file": "dishes/staple/日式肥牛丼饭/日式肥牛丼饭.md"
+    },
+    {
+      "name": "日式咖喱饭",
+      "file": "dishes/staple/日式咖喱饭/日式咖喱饭.md"
+    },
+    {
+      "name": "肉蛋盖饭",
+      "file": "dishes/staple/肉蛋盖饭.md"
+    },
+    {
+      "name": "陕西油泼面",
+      "file": "dishes/staple/陕西油泼面/陕西油泼面.md"
+    },
+    {
+      "name": "芝麻烧饼",
+      "file": "dishes/staple/烧饼/芝麻烧饼.md"
+    },
+    {
+      "name": "手工水饺",
+      "file": "dishes/staple/手工水饺.md"
+    },
+    {
+      "name": "酸辣蕨根粉",
+      "file": "dishes/staple/酸辣蕨根粉.md"
+    },
+    {
+      "name": "汤面",
+      "file": "dishes/staple/汤面.md"
+    },
+    {
+      "name": "滕州菜煎饼",
+      "file": "dishes/staple/滕州菜煎饼.md"
+    },
+    {
+      "name": "西红柿鸡蛋挂面",
+      "file": "dishes/staple/西红柿鸡蛋挂面/西红柿鸡蛋挂面.md"
+    },
+    {
+      "name": "鲜肉烧卖",
+      "file": "dishes/staple/鲜肉烧卖.md"
+    },
+    {
+      "name": "咸肉菜饭",
+      "file": "dishes/staple/咸肉菜饭.md"
+    },
+    {
+      "name": "扬州炒饭",
+      "file": "dishes/staple/扬州炒饭/扬州炒饭.md"
+    },
+    {
+      "name": "印度烤饼",
+      "file": "dishes/staple/印度烤饼.md"
+    },
+    {
+      "name": "印度焖饭",
+      "file": "dishes/staple/印度焖饭.md"
+    },
+    {
+      "name": "鹰嘴豆炸饼",
+      "file": "dishes/staple/鹰嘴豆炸饼.md"
+    },
+    {
+      "name": "炸酱面",
+      "file": "dishes/staple/炸酱面.md"
+    },
+    {
+      "name": "照烧鸡腿饭",
+      "file": "dishes/staple/照烧鸡腿饭.md"
+    },
+    {
+      "name": "蒸卤面",
+      "file": "dishes/staple/蒸卤面.md"
+    },
+    {
+      "name": "猪油拌饭",
+      "file": "dishes/staple/猪油拌饭.md"
+    },
+    {
+      "name": "煮泡面加蛋",
+      "file": "dishes/staple/煮泡面加蛋.md"
+    },
+    {
+      "name": "凉皮",
+      "file": "dishes/semi-finished/凉皮.md"
+    },
+    {
+      "name": "速冻水饺",
+      "file": "dishes/semi-finished/速冻水饺.md"
+    },
+    {
+      "name": "炸薯条",
+      "file": "dishes/semi-finished/炸薯条/炸薯条.md"
+    },
+    {
+      "name": "昂刺鱼豆腐汤",
+      "file": "dishes/soup/昂刺鱼豆腐汤/昂刺鱼豆腐汤.md"
+    },
+    {
+      "name": "白萝卜丝清汤",
+      "file": "dishes/soup/白萝卜丝清汤.md"
+    },
+    {
+      "name": "陈皮排骨汤",
+      "file": "dishes/soup/陈皮排骨汤/陈皮排骨汤.md"
+    },
+    {
+      "name": "番茄牛肉蛋花汤",
+      "file": "dishes/soup/番茄牛肉蛋花汤.md"
+    },
+    {
+      "name": "黄瓜皮蛋汤",
+      "file": "dishes/soup/黄瓜皮蛋汤.md"
+    },
+    {
+      "name": "金针菇汤",
+      "file": "dishes/soup/金针菇汤.md"
+    },
+    {
+      "name": "菌菇炖乳鸽",
+      "file": "dishes/soup/菌菇炖乳鸽/菌菇炖乳鸽.md"
+    },
+    {
+      "name": "腊八粥",
+      "file": "dishes/soup/腊八粥.md"
+    },
+    {
+      "name": "罗宋汤",
+      "file": "dishes/soup/罗宋汤.md"
+    },
+    {
+      "name": "米粥",
+      "file": "dishes/soup/米粥.md"
+    },
+    {
+      "name": "奶油蘑菇汤",
+      "file": "dishes/soup/奶油蘑菇汤.md"
+    },
+    {
+      "name": "排骨苦瓜汤",
+      "file": "dishes/soup/排骨苦瓜汤/排骨苦瓜汤.md"
+    },
+    {
+      "name": "排骨山药玉米汤",
+      "file": "dishes/soup/排骨山药玉米汤/排骨山药玉米汤.md"
+    },
+    {
+      "name": "皮蛋瘦肉粥",
+      "file": "dishes/soup/皮蛋瘦肉粥.md"
+    },
+    {
+      "name": "山药南瓜炖鸡汤",
+      "file": "dishes/soup/山药南瓜炖鸡汤.md"
+    },
+    {
+      "name": "西红柿鸡蛋汤",
+      "file": "dishes/soup/西红柿鸡蛋汤.md"
+    },
+    {
+      "name": "小米粥",
+      "file": "dishes/soup/小米粥.md"
+    },
+    {
+      "name": "羊肉汤",
+      "file": "dishes/soup/羊肉汤/羊肉汤.md"
+    },
+    {
+      "name": "银耳莲子粥",
+      "file": "dishes/soup/银耳莲子粥/银耳莲子粥.md"
+    },
+    {
+      "name": "玉米排骨汤",
+      "file": "dishes/soup/玉米排骨汤/玉米排骨汤.md"
+    },
+    {
+      "name": "朱雀汤",
+      "file": "dishes/soup/朱雀汤/朱雀汤.md"
+    },
+    {
+      "name": "紫菜蛋花汤",
+      "file": "dishes/soup/紫菜蛋花汤.md"
+    },
+    {
+      "name": "耙耙柑茶",
+      "file": "dishes/drink/耙耙柑茶/耙耙柑茶.md"
+    },
+    {
+      "name": "百香果橙子特调",
+      "file": "dishes/drink/百香果橙子特调/百香果橙子特调.md"
+    },
+    {
+      "name": "冰粉",
+      "file": "dishes/drink/冰粉/冰粉.md"
+    },
+    {
+      "name": "冬瓜茶",
+      "file": "dishes/drink/冬瓜茶.md"
+    },
+    {
+      "name": "海边落日",
+      "file": "dishes/drink/海边落日/海边落日.md"
+    },
+    {
+      "name": "金菲士",
+      "file": "dishes/drink/金菲士/金菲士.md"
+    },
+    {
+      "name": "金汤力",
+      "file": "dishes/drink/金汤力/金汤力.md"
+    },
+    {
+      "name": "可乐桶",
+      "file": "dishes/drink/可乐桶.md"
+    },
+    {
+      "name": "奶茶",
+      "file": "dishes/drink/奶茶.md"
+    },
+    {
+      "name": "柠檬水",
+      "file": "dishes/drink/柠檬水/柠檬水.md"
+    },
+    {
+      "name": "牛油果拉西",
+      "file": "dishes/drink/牛油果拉西.md"
+    },
+    {
+      "name": "奇异果菠菜特调",
+      "file": "dishes/drink/奇异果菠菜特调/奇异果菠菜特调.md"
+    },
+    {
+      "name": "砂糖椰子冰沙",
+      "file": "dishes/drink/砂糖椰子冰沙/砂糖椰子冰沙.md"
+    },
+    {
+      "name": "酸梅汤",
+      "file": "dishes/drink/酸梅汤/酸梅汤.md"
+    },
+    {
+      "name": "酸梅汤（半成品加工）",
+      "file": "dishes/drink/酸梅汤（半成品加工）.md"
+    },
+    {
+      "name": "泰国手标红茶",
+      "file": "dishes/drink/泰国手标红茶/泰国手标红茶.md"
+    },
+    {
+      "name": "杨枝甘露",
+      "file": "dishes/drink/杨枝甘露.md"
+    },
+    {
+      "name": "印度奶茶",
+      "file": "dishes/drink/印度奶茶.md"
+    },
+    {
+      "name": "长岛冰茶",
+      "file": "dishes/drink/长岛冰茶.md"
+    },
+    {
+      "name": "Mojito莫吉托",
+      "file": "dishes/drink/Mojito莫吉托.md"
+    },
+    {
+      "name": "草莓酱",
+      "file": "dishes/condiment/草莓酱/草莓酱.md"
+    },
+    {
+      "name": "山西炒西红柿酱",
+      "file": "dishes/condiment/山西炒西红柿酱.md"
+    },
+    {
+      "name": "蒜香酱油",
+      "file": "dishes/condiment/蒜香酱油.md"
+    },
+    {
+      "name": "炸串酱料",
+      "file": "dishes/condiment/炸串酱料.md"
+    },
+    {
+      "name": "蔗糖糖浆",
+      "file": "dishes/condiment/蔗糖糖浆/蔗糖糖浆.md"
+    },
+    {
+      "name": "奥利奥冰淇淋",
+      "file": "dishes/dessert/奥利奥冰淇淋/奥利奥冰淇淋.md"
+    },
+    {
+      "name": "草莓冰淇淋",
+      "file": "dishes/dessert/草莓冰淇淋/草莓冰淇淋.md"
+    },
+    {
+      "name": "反沙芋头",
+      "file": "dishes/dessert/反沙芋头/反沙芋头.md"
+    },
+    {
+      "name": "龟苓膏",
+      "file": "dishes/dessert/龟苓膏/龟苓膏.md"
+    },
+    {
+      "name": "红柚蛋糕",
+      "file": "dishes/dessert/红柚蛋糕/红柚蛋糕.md"
+    },
+    {
+      "name": "胡萝卜甜糕",
+      "file": "dishes/dessert/胡萝卜甜糕.md"
+    },
+    {
+      "name": "咖啡椰奶冻",
+      "file": "dishes/dessert/咖啡椰奶冻/咖啡椰奶冻.md"
+    },
+    {
+      "name": "烤蛋挞",
+      "file": "dishes/dessert/烤蛋挞/烤蛋挞.md"
+    },
+    {
+      "name": "玛格丽特饼干",
+      "file": "dishes/dessert/玛格丽特饼干/玛格丽特饼干.md"
+    },
+    {
+      "name": "魔芋蛋糕",
+      "file": "dishes/dessert/魔芋蛋糕/魔芋蛋糕.md"
+    },
+    {
+      "name": "戚风蛋糕",
+      "file": "dishes/dessert/戚风蛋糕/戚风蛋糕.md"
+    },
+    {
+      "name": "酸奶意式奶冻",
+      "file": "dishes/dessert/酸奶意式奶冻/酸奶意式奶冻.md"
+    },
+    {
+      "name": "提拉米苏",
+      "file": "dishes/dessert/提拉米苏/提拉米苏.md"
+    },
+    {
+      "name": "无厨师机蜂蜜面包",
+      "file": "dishes/dessert/无厨师机蜂蜜面包/无厨师机蜂蜜面包.md"
+    },
+    {
+      "name": "雪花酥",
+      "file": "dishes/dessert/雪花酥/雪花酥.md"
+    },
+    {
+      "name": "英式司康",
+      "file": "dishes/dessert/英式司康/英式司康.md"
+    },
+    {
+      "name": "芋泥雪媚娘",
+      "file": "dishes/dessert/芋泥雪媚娘/芋泥雪媚娘.md"
+    },
+    {
+      "name": "炸鲜奶",
+      "file": "dishes/dessert/炸鲜奶/炸鲜奶.md"
+    }
+  ]
+}

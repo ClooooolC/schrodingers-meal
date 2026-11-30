@@ -11,7 +11,7 @@ function customMeal(raw) {
   const category = categoryFor(raw.category);
   const kcal = raw.kcal !== '' && raw.kcal !== null && Number.isFinite(Number(raw.kcal)) && Number(raw.kcal) > 0 && Number(raw.kcal) <= 5000 ? Math.round(Number(raw.kcal)) : null;
   const servingGrams = Number(raw.servingGrams) > 0 && Number(raw.servingGrams) <= 5000 ? Number(raw.servingGrams) : null;
-  return { id: raw.id, name: raw.name.trim().slice(0, 30), category: category.id, cuisine: '我的添加', tags: uniqueStrings(raw.tags).map(x => x === '肉肉' ? '肉类' : x).filter(x => [...allowedExclusions, '素食', '清淡'].includes(x)), kcal, servingGrams, kcalPer100g: kcal && servingGrams ? Math.round(kcal / servingGrams * 100) : null, ingredients: typeof raw.ingredients === 'string' ? [raw.ingredients.slice(0, 200)] : Array.isArray(raw.ingredients) ? raw.ingredients.filter(x => typeof x === 'string').slice(0, 20) : [], note: String(raw.note || '').slice(0, 100), image: `/assets/food/${category.id}.png`, imageKind: 'illustration', emoji: raw.emoji || category.emoji, color: category.color, custom: true, nutritionQuality: 'user' };
+  return { id: raw.id, name: raw.name.trim().slice(0, 30), category: category.id, cuisine: '我的添加', tags: uniqueStrings(raw.tags).map(x => x === '肉肉' ? '肉类' : x).filter(x => [...allowedExclusions, '素食', '清淡'].includes(x)), kcal, servingGrams, kcalPer100g: kcal && servingGrams ? Math.round(kcal / servingGrams * 100) : null, ingredients: typeof raw.ingredients === 'string' ? [raw.ingredients.slice(0, 200)] : Array.isArray(raw.ingredients) ? raw.ingredients.filter(x => typeof x === 'string').slice(0, 20) : [], note: String(raw.note || '').slice(0, 100), image: '/assets/bowl-muted.png', imageKind: 'placeholder', emoji: raw.emoji || category.emoji, color: category.color, custom: true, nutritionQuality: 'user' };
 }
 function cleanState(value) {
   const raw = value && typeof value === 'object' && !Array.isArray(value) ? value : null;
@@ -32,7 +32,7 @@ function cleanState(value) {
   selectedIds = [...new Set(selectedIds)].filter(id => available.has(id));
   const history = (raw && Array.isArray(raw.history) ? raw.history : []).filter(x => x && typeof x.id === 'string' && typeof x.name === 'string' && Number.isFinite(x.time)).slice(0, 100).map(item => {
     const mealId = legacyMap.get(item.mealId) || item.mealId; const matching = available.get(mealId);
-    return { ...item, mealId, image: typeof item.image === 'string' && item.image.startsWith('/assets/') ? item.image : matching ? matching.image : '/assets/food/rice.png', imageKind: item.imageKind || (matching ? matching.imageKind : 'illustration'), kcal: Object.prototype.hasOwnProperty.call(item, 'kcal') ? item.kcal : matching ? matching.kcal : null, servingGrams: Object.prototype.hasOwnProperty.call(item, 'servingGrams') ? item.servingGrams : matching ? matching.servingGrams : null };
+    return { ...item, mealId, image: matching ? matching.image : item.imageKind === 'photo' && typeof item.image === 'string' && item.image.startsWith('/assets/') ? item.image : '/assets/bowl-muted.png', imageKind: matching ? matching.imageKind : item.imageKind === 'photo' ? 'photo' : 'placeholder', kcal: Object.prototype.hasOwnProperty.call(item, 'kcal') ? item.kcal : matching ? matching.kcal : null, servingGrams: Object.prototype.hasOwnProperty.call(item, 'servingGrams') ? item.servingGrams : matching ? matching.servingGrams : null };
   });
   const preferences = raw && raw.preferences || {};
   return { version: 2, selectedIds, customMeals, history, favorites: uniqueStrings(raw && raw.favorites), preferences: { noRepeat: preferences.noRepeat !== false, exclude: uniqueStrings(preferences.exclude).map(x => x === '肉肉' ? '肉类' : x).filter(x => allowedExclusions.includes(x)) } };
@@ -42,7 +42,7 @@ function catalog(state) { return [...meals, ...state.customMeals].map(x => prese
 function myMeals(state) { const all = new Map([...meals, ...state.customMeals].map(x => [x.id, x])); return state.selectedIds.map(id => all.get(id)).filter(Boolean).map(x => present(x, state.selectedIds)); }
 function filterCatalog(state, options = {}) {
   const query = String(options.search || '').trim().toLowerCase(); const list = options.scope === 'custom' ? state.customMeals : meals;
-  return list.filter(x => (!options.category || options.category === 'all' || x.category === options.category) && (!query || [x.name, x.cuisine, categoryFor(x.category).name, ...x.tags, ...x.ingredients].join(' ').toLowerCase().includes(query))).map(x => present(x, state.selectedIds));
+  return list.filter(x => (!options.category || options.category === 'all' || x.category === options.category) && (!query || [x.name, x.cuisine, categoryFor(x.category).name, ...x.tags, ...x.ingredients].join(' ').toLowerCase().includes(query))).sort((a, b) => Number(b.imageKind === 'photo') - Number(a.imageKind === 'photo')).map(x => present(x, state.selectedIds));
 }
 function candidates(state, _options = {}, now = Date.now()) {
   let pool = myMeals(state).filter(x => !x.tags.some(tag => state.preferences.exclude.includes(tag) || (tag === '微辣' && state.preferences.exclude.includes('辣')))); const beforeRepeat = pool.length;

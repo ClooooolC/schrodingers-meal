@@ -18,8 +18,12 @@ test('large imported catalog has unique identities, complete portions, traceable
     assert.ok(fs.existsSync(path.resolve(__dirname, '../miniprogram', '.' + meal.image)), meal.image);
   }
   const photos = require('../data-sources/photos.json');
-  assert.equal(photos.length, 8);
-  assert.ok(photos.every(x => x.license === 'Unlicense' && x.commit && x.sourceUrl));
+  assert.ok(photos.length >= 100);
+  assert.ok(photos.every(x => x.reviewStatus === 'approved' && x.title && x.sourceUrl));
+  for (const meal of meals) {
+    if (meal.imageKind === 'photo') assert.ok(meal.imageCredit.creator && meal.imageCredit.sourcePage);
+    else { assert.equal(meal.imageKind, 'placeholder'); assert.equal(meal.image, '/assets/bowl-muted.png'); }
+  }
 });
 
 test('random draws only from the personal list, rather than the entire foundation catalog', () => {

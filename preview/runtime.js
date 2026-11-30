@@ -33,6 +33,7 @@ const wx = {
     screen.scrollTo({ top, behavior: options.duration ? 'smooth' : 'instant' });
   },
   vibrateShort: () => {},
+  setClipboardData: options => navigator.clipboard.writeText(options.data).then(() => options.success?.({})).catch(error => options.fail?.(error)),
   showToast: options => page.notify(options.title),
   showModal: options => {
     const overlay = document.createElement('div'); overlay.className = 'confirm-overlay';

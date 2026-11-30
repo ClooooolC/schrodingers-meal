@@ -25,11 +25,20 @@
 
 ## 图片
 
-对应菜品照片来自 [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook)，固定提交 `58c1b9af7900a9489c340bca39ef94a9a62314b1`，Unlicense 授权。
+当前为 250 道菜配有成品照片：107 张来自 HowToCook，11 张来自 Wikimedia Commons，132 张来自公开菜谱页面。按简繁转换后的菜名匹配菜谱标题，再人工核对照片；制作过程、原料、包装、空画面、截图及不对应的菜不会加入。
 
-当前配图：宫保鸡丁、糖醋排骨、麻婆豆腐、回锅肉、手撕包菜、地三鲜、清蒸鲈鱼、油焖大虾，共 8 张。对应源路径、原始 URL、授权与本地文件逐项保存在 `data-sources/photos.json`，图片缩放并压缩到 480×320 JPEG 后随小程序打包。
+- `data-sources/photos.json`：当前使用的图片、菜名映射、作者及来源页面。
+- `data-sources/photo-review.json`、`web-photo-review.json`：人工核对结果。
+- `data-sources/photo-size-report.json`：方图尺寸、JPEG 质量及文件体积。
+- `data-sources/photo-candidates*.json`：候选快照；候选不会直接成为正式配图。
 
-其他菜品使用本项目编写 SVG 后导出的 12 类插画，在列表、结果及详情明确标记为分类插画。插画没有冒充对应菜品实拍。全部资源本地引用，没有热链或运行时外部图片请求。
+照片裁成正方形，按小程序资源预算压缩；列表显示约 52px 的方形缩略图。当前 250 张 JPEG 合计约 0.5MB，整套原生资源约 1.9MB。照片全部本地引用，没有运行时热链。
+
+没有匹配照片的菜使用中性占位并显示「暂无照片」。旧版分类插画仅保留作兼容，不再作为菜品图片展示。有实拍的基础菜优先显示。
+
+公开网页图片保留其原始来源，不宣称已取得统一的开放许可。Commons 照片按各文件记录的许可保留作者、原文件页和裁切说明；HowToCook 保留固定提交与来源。菜品详情提供图片来源信息。
+
+已选照片可用 `node scripts/fetch-photos.mjs` 重建原图缓存，再用 `python scripts/prepare-photos.py` 生成方图。新增候选可用 `node scripts/collect-web-recipe-photos.mjs` 采集、`python scripts/review-photo-sheet.py web` 生成核对图，完成核对后更新正式映射；不要把搜索结果第一张自动当作对应菜品。
 
 ## 个人数据版本
 

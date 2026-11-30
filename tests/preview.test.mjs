@@ -50,6 +50,7 @@ try {
   await page.locator('#section-library .primary-button').click();
   await page.locator('.library-scroll .catalog-row').first().waitFor();
   assert.equal(await page.locator('.catalog-row').count(), 30);
+  assert.ok(await page.evaluate(() => window.__mealPreview.page.data.libraryItems.every(x => x.imageKind === 'photo')));
   const listHeight = await page.locator('.library-scroll').evaluate(el => el.clientHeight);
   assert.ok(listHeight > 150, 'Foundation list must have usable scrolling height');
   await capture('mobile-library');

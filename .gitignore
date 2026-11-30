@@ -1,5 +1,7 @@
 node_modules/
 project.private.config.json
 test-results/
+output/imagegen/
 .DS_Store
 data-sources/photo-originals/
+data-sources/recipe-cache/

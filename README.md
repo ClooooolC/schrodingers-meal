@@ -33,7 +33,7 @@ npm run dev
 
 基础菜谱整理自 [EveryDay Food](https://github.com/Jiayu-zheng1/EveryDay_Food)，采用 MIT 授权的固定版本。原始 1500 条，经去重并排除食疗分类后，保留 1428 道。只使用菜名、食材、参考份量和估算热量等字段，没有引入食疗宣传内容。
 
-当前提供 **8 张与菜名对应的照片**，来自 [HowToCook](https://github.com/Anduin2017/HowToCook) 的 Unlicense 版本；其余菜品使用本项目制作的 12 类插画，并标注「分类插画」。图片全部保存在本地，运行时无需联网。
+当前已为 **250 道菜补入真实成品照片**，按菜名从公开菜谱站、HowToCook 和 Wikimedia Commons 查找并人工核对。饭库列表、随机结果和记录使用小方图，照片压缩后平均约 2KB；有实拍的菜优先展示。尚未配图的菜显示「暂无照片」，不再使用菜品插画。图片全部保存在本地，运行时无需联网。
 
 每道基础菜显示 **食谱估算热量 + 参考克数**，详情中还显示每 100g 热量与食材。数字来自上游食谱，不是餐厅实测；每 100g 数值由每份热量除以参考克数换算。单菜热量不包含另外搭配的米饭、饮料。自建菜品未填热量时显示「热量未填写」，不会自动补造数据。
 
@@ -62,15 +62,18 @@ npm run dev
 ```powershell
 npm test                 # 13 项数据、迁移、偏好、饭库和记录检查
 npm run test:ui          # 先 npm run dev；检查双页与完整操作流程
-npm run assets           # 重建原创角色、图标、分类插画
+npm run assets           # 从选定原图导出品牌图片，并重建图标与兼容素材
 npm run catalog:build    # 用已保存的快照重新整理基础库，离线可执行
 npm run catalog:fetch    # 联网获取指定提交的原始菜谱及 MIT 许可
 ```
 
-界面检查使用 Playwright；需要时运行 `npx playwright install chromium`，或用 `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` 指定浏览器。照片已包含在项目中；重新下载和处理时执行 `node scripts/fetch-photos.mjs`、`python scripts/prepare-photos.py`，后者使用 Pillow。
+界面检查使用 Playwright；需要时运行 `npx playwright install chromium`，或用 `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` 指定浏览器。照片已包含在项目中；按已核对的来源重新下载和处理时执行 `node scripts/fetch-photos.mjs`、`python scripts/prepare-photos.py`，后者使用 Pillow。
+
+品牌原图保存在 `design/brand/avatar-source.png`，使用用户最终选定的戴眼镜猫咪与量子饭盒图。`npm run assets` 使用 sharp 从原图导出后台上传头像 `design/brand/wechat-avatar.png`（512 × 512）、小程序和网页品牌图标、首页形象及好友分享卡片。原图不进入小程序包；包内图片经过压缩，重建素材不会恢复旧版矢量猫。
 
 ```text
 miniprogram/               原生入口、双页界面、业务逻辑、本地数据和素材
+design/brand/              选定品牌原图与公众平台上传头像
 preview/                   同源 WXML/WXSS 浏览器预览
 data-sources/              上游快照、固定提交、许可、照片来源、整理报告
 scripts/                   数据导入与素材处理脚本
