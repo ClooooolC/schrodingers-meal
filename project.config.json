@@ -1,0 +1,17 @@
+{
+  "description": "薛定谔的饭 · 把今天吃什么交给一点点随机",
+  "miniprogramRoot": "miniprogram/",
+  "compileType": "miniprogram",
+  "appid": "touristappid",
+  "projectname": "schrodingers-meal",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "minifyWXSS": true,
+    "minifyWXML": true,
+    "urlCheck": true
+  },
+  "packOptions": { "ignore": [], "include": [] }
+}

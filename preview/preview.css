@@ -1,0 +1,90 @@
+:root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif; color: #34402e; background: #f1f0e9; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input { font-family: inherit; }
+button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 2px solid #c99372; outline-offset: 3px; }
+button:disabled { cursor: wait; }
+.preview-layout { min-height: 100vh; max-width: 1440px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; padding: 38px 7%; gap: 60px; align-items: center; }
+.preview-story { align-self: stretch; display: flex; flex-direction: column; min-width: 0; }
+.studio-brand { display: flex; align-items: center; gap: 13px; color: #46533b; text-decoration: none; margin-top: 10px; }
+.studio-brand > img { width: 36px; height: 36px; background: #e1e6d4; padding: 6px; border-radius: 11px; transform: rotate(-8deg); }
+.studio-brand > span { font-size: 21px; font-weight: 700; letter-spacing: 1px; }
+.studio-brand sup { font-size: 9px; color: #9aA189; letter-spacing: 1px; font-weight: 400; display: inline-block; margin-left: 8px; vertical-align: 4px; }
+.story-body { margin: auto 0; padding: 60px 0 75px; position: relative; }
+.story-eyebrow { font-size: 11px; color: #8e9b7c; letter-spacing: 2px; display: flex; align-items: center; gap: 9px; }
+.story-eyebrow > span { width: 6px; height: 6px; background: #a4b18d; border-radius: 50%; }
+h1 { font-size: clamp(37px, 4.1vw, 59px); line-height: 1.5; letter-spacing: 3px; font-weight: 750; margin: 24px 0 20px; }
+.story-accent { position: relative; color: #7b8f66; white-space: nowrap; }
+.story-accent::after { content: ''; position: absolute; bottom: -8px; left: 0; width: 91%; height: 9px; border-radius: 50%; background: #d5ddbf; transform: rotate(-3deg); }
+.story-body > p { color: #929986; font-size: 14px; line-height: 2.1; letter-spacing: .6px; margin: 24px 0 29px; }
+.story-pills { display: flex; flex-wrap: wrap; gap: 12px; }
+.story-pills > span { display: flex; align-items: center; gap: 8px; border: 1px solid #dde1d1; background: #f7f7ef; border-radius: 10px; padding: 10px 13px; font-size: 11px; color: #8b9879; }
+.story-pills img { width: 18px; height: 18px; opacity: .7; }
+.story-note { display: flex; align-items: flex-start; gap: 16px; margin-top: 64px; border-left: 2px solid #c4cdae; padding-left: 19px; }
+.note-star { font-size: 35px; color: #b8c49f; margin-top: -5px; }
+.story-note strong { color: #889477; font-size: 12px; font-weight: 600; }
+.story-note p { margin: 9px 0 0; color: #a4aa96; font-size: 11px; line-height: 1.9; letter-spacing: .4px; }
+.story-footer { display: flex; justify-content: space-between; color: #a8ae9b; font-size: 9px; letter-spacing: 1px; gap: 20px; line-height: 1.7; }
+.device-area { width: 430px; max-width: 100%; justify-self: center; }
+.device-top-label, .device-bottom-label { display: flex; align-items: center; font-size: 10px; color: #a1aa90; gap: 6px; padding: 0 7px; letter-spacing: .7px; }
+.device-top-label { margin-bottom: 14px; }
+.device-label-dot { height: 5px; width: 5px; border-radius: 50%; background: #a7b28e; }
+.device-label-right { margin-left: auto; color: #b0b7a1; }
+.mini-device { position: relative; width: 100%; background: #FAF9F5; border-radius: 33px; box-shadow: 0 22px 70px #4c58301a, 0 0 0 1px #d9decd, 0 0 0 6px #f8f8ef; overflow: hidden; isolation: isolate; transform: translateZ(0); }
+.mini-screen { height: min(860px, calc(100dvh - 120px)); min-height: 620px; overflow: auto; scrollbar-width: none; overscroll-behavior: contain; }
+.mini-screen::-webkit-scrollbar { display: none; }
+.preview-status { position: absolute; z-index: 11; top: 11px; left: 26px; right: 25px; font-size: 11px; font-weight: 700; display: flex; justify-content: space-between; pointer-events: none; color: #36422d; }
+.status-symbols { display: flex; align-items: center; gap: 4px; }
+.status-symbols svg { width: 13px; height: 11px; }
+.battery { width: 20px; height: 9px; border: 1px solid #566249; border-radius: 2px; position: relative; margin-left: 2px; }
+.battery::before { content: ''; position: absolute; inset: 1px; background: #566249; border-radius: 1px; }
+.battery::after { content: ''; position: absolute; top: 2px; right: -3px; width: 2px; height: 3px; background: #566249; border-radius: 1px; }
+.wx-capsule { position: absolute; top: 36px; right: 16px; border: 1px solid #d8ddcc; height: 29px; border-radius: 20px; display: flex; align-items: center; gap: 11px; padding: 0 12px; background: #ffffff42; pointer-events: none; color: #46513e; }
+.capsule-dots { font-size: 16px; letter-spacing: 1px; font-weight: 900; margin-top: -4px; }
+.wx-capsule i { height: 14px; width: 1px; background: #d4dac9; }
+.capsule-circle { width: 14px; height: 14px; border: 1.7px solid #46513e; border-radius: 50%; position: relative; }
+.capsule-circle::after { content: ''; width: 5px; height: 5px; border-radius: 50%; background: #46513e; position: absolute; top: 3px; left: 3px; }
+.home-indicator { position: absolute; bottom: 6px; left: calc(50% - 52px); width: 104px; height: 4px; border-radius: 3px; background: #43513d; z-index: 40; pointer-events: none; opacity: .6; }
+.device-bottom-label { margin-top: 16px; justify-content: space-between; font-size: 9px; }
+#app { --rpx: .573333px; color: #303B30; font-size: calc(28 * var(--rpx)); }
+#app img { object-fit: contain; }
+#app .bottom-nav { position: fixed; padding-bottom: calc(30 * var(--rpx)); }
+#app .app-shell { min-height: 100%; }
+#app .sheet-backdrop { height: 100%; }
+#app .sheet { max-height: 94%; padding-bottom: calc(42 * var(--rpx)); scrollbar-width: thin; scrollbar-color: #d1d9c2 transparent; }
+#app .editor-scroll { max-height: 40vh; overflow: auto; scrollbar-width: thin; scrollbar-color: #d1d9c2 transparent; }
+#app .category-scroll { overflow-x: auto; scrollbar-width: none; }
+#app .category-scroll::-webkit-scrollbar { display: none; }
+#app input { min-width: 0; outline: none; line-height: normal; }
+#app input::placeholder { color: #a5ac97; font-weight: 400; }
+#app input:focus { border-color: #9eaf88; }
+#app .form-input { flex-shrink: 0; }
+#app .nav-space { height: 27px !important; }
+#app .top-nav { height: 45px !important; }
+#app button { transition: background-color .15s, opacity .15s; }
+#app button:hover { filter: brightness(.975); }
+#app .search-input { border: 0; background: transparent; padding: 0; }
+#app button:disabled { cursor: default; }
+.boot-message { padding: 100px 20px; text-align: center; font-size: 14px; color: #8d9c79; }
+.confirm-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: #27321e80; z-index: 80; padding: 30px; backdrop-filter: blur(3px); }
+.confirm-dialog { width: 100%; background: #faf9f5; border-radius: 20px; padding: 27px; box-shadow: 0 10px 50px #27341b30; }
+.confirm-dialog h2 { font-size: 19px; margin: 0 0 15px; }
+.confirm-dialog p { font-size: 13px; color: #929c83; line-height: 1.9; margin-bottom: 24px; }
+.confirm-actions { display: flex; gap: 12px; }
+.confirm-actions button { border: 0; background: #e9eddf; color: #839371; border-radius: 10px; padding: 12px; flex: 1; font-size: 13px; }
+.confirm-actions .confirm-yes { color: white; background: #627951; }
+@media (min-width: 1600px) { .preview-layout { gap: 120px; } }
+@media (max-width: 1000px) and (min-width: 701px) { .preview-layout { padding: 35px 4%; gap: 35px; } .studio-brand sup { display: none; } .story-pills { gap: 7px; } .story-pills > span { padding: 8px; font-size: 10px; } h1 { font-size: 38px; letter-spacing: 0; } }
+@media (max-width: 700px) {
+  :root { background: #FAF9F5; }
+  .preview-layout { display: block; padding: 0; min-height: 100dvh; }
+  .preview-story, .device-top-label, .device-bottom-label { display: none; }
+  .device-area { width: 100%; max-width: 480px; margin: 0 auto; }
+  .mini-device { border-radius: 0; box-shadow: none; min-height: 100dvh; }
+  .mini-screen { height: 100dvh; min-height: 0; }
+  .preview-status { top: 9px; }
+  #app .sheet { max-height: 94%; }
+  #app .editor-scroll { max-height: 46vh; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
