@@ -1,0 +1,106 @@
+[
+  {
+    "names": [
+      "宫保鸡丁"
+    ],
+    "title": "宫保鸡丁",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/宫保鸡丁/宫保鸡丁.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81.jpg",
+    "originalFile": "data-sources/photo-originals/dish-3.source",
+    "localPath": "/assets/photos/dish-3.jpg"
+  },
+  {
+    "names": [
+      "糖醋排骨"
+    ],
+    "title": "糖醋排骨",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/糖醋排骨/糖醋排骨.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E7%B3%96%E9%86%8B%E6%8E%92%E9%AA%A8/1.jpeg",
+    "originalFile": "data-sources/photo-originals/dish-5.source",
+    "localPath": "/assets/photos/dish-5.jpg"
+  },
+  {
+    "names": [
+      "麻婆豆腐"
+    ],
+    "title": "麻婆豆腐",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/麻婆豆腐/麻婆豆腐.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90/1.jpeg",
+    "originalFile": "data-sources/photo-originals/dish-10.source",
+    "localPath": "/assets/photos/dish-10.jpg"
+  },
+  {
+    "names": [
+      "回锅肉"
+    ],
+    "title": "回锅肉",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/meat_dish/回锅肉/回锅肉.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%9B%9E%E9%94%85%E8%82%89/1.jpeg",
+    "originalFile": "data-sources/photo-originals/dish-11.source",
+    "localPath": "/assets/photos/dish-11.jpg"
+  },
+  {
+    "names": [
+      "手撕包菜"
+    ],
+    "title": "手撕包菜",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/手撕包菜/手撕包菜.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C/1.jpeg",
+    "originalFile": "data-sources/photo-originals/dish-12.source",
+    "localPath": "/assets/photos/dish-12.jpg"
+  },
+  {
+    "names": [
+      "地三鲜"
+    ],
+    "title": "地三鲜",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/vegetable_dish/地三鲜/地三鲜.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E5%9C%B0%E4%B8%89%E9%B2%9C/%E5%9C%B0%E4%B8%89%E9%B2%9C.jpg",
+    "originalFile": "data-sources/photo-originals/dish-14.source",
+    "localPath": "/assets/photos/dish-14.jpg"
+  },
+  {
+    "names": [
+      "清蒸鲈鱼"
+    ],
+    "title": "清蒸鲈鱼",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/aquatic/清蒸鲈鱼/清蒸鲈鱼.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC/%E6%94%B9%E5%88%80.jpg",
+    "originalFile": "data-sources/photo-originals/dish-15.source",
+    "localPath": "/assets/photos/dish-15.jpg"
+  },
+  {
+    "names": [
+      "油焖大虾"
+    ],
+    "title": "油焖大虾",
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+    "license": "Unlicense",
+    "recipePath": "dishes/aquatic/油焖大虾/油焖大虾.md",
+    "sourceUrl": "https://raw.githubusercontent.com/Anduin2017/HowToCook/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE.jpg",
+    "originalFile": "data-sources/photo-originals/dish-18.source",
+    "localPath": "/assets/photos/dish-18.jpg"
+  }
+]

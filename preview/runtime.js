@@ -19,13 +19,19 @@ new ResizeObserver(entries => app.style.setProperty('--rpx', `${entries[0].conte
 
 let page;
 let pendingRender = false;
+let renderCallbacks = [];
 const modules = new Map();
+modules.set('/data/catalog.json', await (await fetch('/mini/data/catalog.json')).json());
 const wx = {
   getStorageSync: key => JSON.parse(localStorage.getItem(key) || 'null'),
   setStorageSync: (key, value) => localStorage.setItem(key, JSON.stringify(value)),
   getWindowInfo: () => ({ statusBarHeight: 27 }),
   getMenuButtonBoundingClientRect: () => ({ top: 35, height: 29 }),
-  pageScrollTo: () => screen.scrollTo({ top: 0, behavior: 'instant' }),
+  pageScrollTo: options => {
+    const target = options.selector ? app.querySelector(options.selector) : null;
+    const top = target ? target.getBoundingClientRect().top - screen.getBoundingClientRect().top + screen.scrollTop - 16 : options.scrollTop || 0;
+    screen.scrollTo({ top, behavior: options.duration ? 'smooth' : 'instant' });
+  },
   vibrateShort: () => {},
   showToast: options => page.notify(options.title),
   showModal: options => {
@@ -46,7 +52,7 @@ function resolve(from, target) {
   for (const part of parts) { if (part === '..') result.pop(); else if (part !== '.' && part) result.push(part); }
   return '/' + result.join('/').replace(/\.js$/, '');
 }
-for (const id of ['/data/meals', '/utils/meal-engine', '/utils/storage', '/pages/index/index']) {
+for (const id of ['/data/legacy-meals', '/data/meals', '/utils/meal-engine', '/utils/storage', '/pages/index/index']) {
   const code = await (await fetch('/mini' + id + '.js')).text();
   const module = { exports: {} };
   const registerPage = definition => {
@@ -54,7 +60,8 @@ for (const id of ['/data/meals', '/utils/meal-engine', '/utils/storage', '/pages
     page.data = structuredClone(definition.data);
     page.setData = function (patch, callback) {
       Object.assign(this.data, patch);
-      if (!pendingRender) { pendingRender = true; queueMicrotask(() => { pendingRender = false; render(); callback?.(); }); }
+      if (callback) renderCallbacks.push(callback);
+      if (!pendingRender) { pendingRender = true; queueMicrotask(() => { pendingRender = false; render(); const callbacks = renderCallbacks; renderCallbacks = []; callbacks.forEach(fn => fn()); }); }
     };
   };
   new Function('module', 'exports', 'require', 'Page', 'App', 'wx', code)(module, module.exports, request => {
@@ -102,6 +109,7 @@ function renderChildren(nodes, scope, parent) {
   }
 }
 function renderElement(node, scope) {
+  if (node.localName === 'block') { const fragment = document.createDocumentFragment(); renderChildren(node.childNodes, scope, fragment); return fragment; }
   const tag = tagMap[node.localName] || node.localName;
   const element = document.createElement(tag);
   for (const attribute of node.attributes) {
@@ -118,7 +126,8 @@ function renderElement(node, scope) {
       element.addEventListener('input', () => page[value]?.call(page, { currentTarget: { dataset: { ...element.dataset } }, detail: { value: element.value } }));
       continue;
     }
-    if (['enhanced', 'scroll-x', 'scroll-y', 'show-scrollbar', 'placeholder-class', 'mode'].includes(name)) continue;
+    if (name === 'mode') { element.style.objectFit = expressionValue(value, scope) === 'aspectFill' ? 'cover' : 'contain'; continue; }
+    if (['enhanced', 'scroll-x', 'scroll-y', 'show-scrollbar', 'placeholder-class'].includes(name)) continue;
     const computed = expressionValue(value, scope);
     if (name === 'disabled') { element.disabled = Boolean(computed); continue; }
     if (name === 'value') { element.value = computed; continue; }
@@ -129,16 +138,22 @@ function renderElement(node, scope) {
   if (tag !== 'img' && tag !== 'input') renderChildren(node.childNodes, scope, element);
   return element;
 }
+let lastLibraryFilter = '';
 function render() {
   if (!page) return;
   const active = document.activeElement;
   const inputKey = active?.tagName === 'INPUT' ? { field: active.dataset.field, className: active.className, selection: active.selectionStart } : null;
-  const scrolls = [...app.querySelectorAll('.category-scroll, .editor-scroll')].map(el => ({ left: el.scrollLeft, top: el.scrollTop }));
+  const scrolls = new Map([...app.querySelectorAll('.category-scroll, .editor-scroll, .library-scroll')].map(el => [el.className, { left: el.scrollLeft, top: el.scrollTop }]));
+  const libraryFilter = [page.data.librarySearch, page.data.libraryCategory, page.data.libraryScope].join('|');
   const fragment = document.createDocumentFragment();
   renderChildren(source.content.childNodes, page.data, fragment);
   app.replaceChildren(fragment);
   screen.style.overflowY = page.data.sheet ? 'hidden' : 'auto';
-  app.querySelectorAll('.category-scroll, .editor-scroll').forEach((el, i) => { if (scrolls[i]) { el.scrollLeft = scrolls[i].left; el.scrollTop = scrolls[i].top; } });
+  app.querySelectorAll('.category-scroll, .editor-scroll, .library-scroll').forEach(el => {
+    const saved = scrolls.get(el.className);
+    if (saved) { el.scrollLeft = saved.left; el.scrollTop = el.classList.contains('library-scroll') && libraryFilter !== lastLibraryFilter ? 0 : saved.top; }
+  });
+  lastLibraryFilter = libraryFilter;
   if (inputKey) {
     const next = [...app.querySelectorAll('input')].find(el => inputKey.field ? el.dataset.field === inputKey.field : el.className === inputKey.className);
     if (next) { next.focus({ preventScroll: true }); try { next.setSelectionRange(inputKey.selection, inputKey.selection); } catch (error) {} }

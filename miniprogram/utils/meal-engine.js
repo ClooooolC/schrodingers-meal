@@ -1,76 +1,75 @@
-const { meals, categories } = require('../data/meals');
-const EMPTY_STATE = { version: 1, customMeals: [], favorites: [], hidden: [], history: [], preferences: { noRepeat: true, exclude: [] } };
-
+const { meals, categories, starterIds } = require('../data/meals');
+const { meals: legacyMeals } = require('../data/legacy-meals');
+const baseById = new Map(meals.map(x => [x.id, x]));
+const allowedExclusions = ['辣', '海鲜', '肉类', '菌菇', '蛋奶'];
+const categoryAliases = { chinese: 'rice', light: 'light', world: 'world', noodles: 'noodles' };
+const nameKey = name => String(name || '').replace(/\s+/g, '');
+const legacyMap = new Map(legacyMeals.map(old => { const match = meals.find(x => nameKey(x.name) === nameKey(old.name)); return [old.id, match ? match.id : 'legacy-' + old.id]; }));
+const uniqueStrings = input => [...new Set(Array.isArray(input) ? input.filter(x => typeof x === 'string') : [])];
+function categoryFor(id) { return categories.find(x => x.id === id) || categories.find(x => x.id === categoryAliases[id]) || categories[0]; }
+function customMeal(raw) {
+  const category = categoryFor(raw.category);
+  const kcal = raw.kcal !== '' && raw.kcal !== null && Number.isFinite(Number(raw.kcal)) && Number(raw.kcal) > 0 && Number(raw.kcal) <= 5000 ? Math.round(Number(raw.kcal)) : null;
+  const servingGrams = Number(raw.servingGrams) > 0 && Number(raw.servingGrams) <= 5000 ? Number(raw.servingGrams) : null;
+  return { id: raw.id, name: raw.name.trim().slice(0, 30), category: category.id, cuisine: '我的添加', tags: uniqueStrings(raw.tags).map(x => x === '肉肉' ? '肉类' : x).filter(x => [...allowedExclusions, '素食', '清淡'].includes(x)), kcal, servingGrams, kcalPer100g: kcal && servingGrams ? Math.round(kcal / servingGrams * 100) : null, ingredients: typeof raw.ingredients === 'string' ? [raw.ingredients.slice(0, 200)] : Array.isArray(raw.ingredients) ? raw.ingredients.filter(x => typeof x === 'string').slice(0, 20) : [], note: String(raw.note || '').slice(0, 100), image: `/assets/food/${category.id}.png`, imageKind: 'illustration', emoji: raw.emoji || category.emoji, color: category.color, custom: true, nutritionQuality: 'user' };
+}
 function cleanState(value) {
-  const raw = value && typeof value === 'object' ? value : {};
-  const unique = input => [...new Set(Array.isArray(input) ? input.filter(x => typeof x === 'string') : [])];
-  const customMeals = Array.isArray(raw.customMeals) ? raw.customMeals.filter(x => x && typeof x.id === 'string' && typeof x.name === 'string' && categories.some(c => c.id === x.category && c.id !== 'all')).map(x => ({ ...x, name: x.name.slice(0, 20), tags: Array.isArray(x.tags) ? x.tags.filter(t => typeof t === 'string') : [], custom: true, emoji: x.emoji || '🍽️', color: x.color || '#E8ECDF', note: x.note || '你的私藏美味，值得被宇宙选中。', price: x.price || '随心' })) : [];
-  const history = Array.isArray(raw.history) ? raw.history.filter(x => x && typeof x.id === 'string' && typeof x.name === 'string' && Number.isFinite(x.time)).slice(0, 100) : [];
-  return { version: 1, customMeals, favorites: unique(raw.favorites), hidden: unique(raw.hidden), history, preferences: { noRepeat: raw.preferences ? raw.preferences.noRepeat !== false : true, exclude: unique(raw.preferences && raw.preferences.exclude).filter(x => ['辣', '海鲜', '肉肉', '菌菇'].includes(x)) } };
-}
-
-function catalog(state) {
-  return [...meals, ...state.customMeals].filter(x => !state.hidden.includes(x.id)).map(x => ({ ...x, favorite: state.favorites.includes(x.id), categoryName: (categories.find(c => c.id === x.category) || {}).name || '我的饭饭' }));
-}
-
-function candidates(state, options = {}, now = Date.now()) {
-  let pool = catalog(state).filter(x => (!options.category || options.category === 'all' || x.category === options.category) && (!options.favoritesOnly || x.favorite));
-  const excluded = state.preferences.exclude;
-  pool = pool.filter(x => !x.tags.some(tag => excluded.includes(tag) || (tag === '微辣' && excluded.includes('辣'))));
-  const beforeRepeat = pool.length;
-  if (state.preferences.noRepeat) {
-    const recent = new Set(state.history.filter(x => now - x.time < 3 * 86400000 && now >= x.time).map(x => x.mealId));
-    pool = pool.filter(x => !recent.has(x.id));
+  const raw = value && typeof value === 'object' && !Array.isArray(value) ? value : null;
+  let customMeals = []; const seen = new Set();
+  for (const item of raw && Array.isArray(raw.customMeals) ? raw.customMeals : []) {
+    if (!item || typeof item.id !== 'string' || typeof item.name !== 'string' || !item.name.trim() || baseById.has(item.id) || seen.has(item.id)) continue;
+    seen.add(item.id); customMeals.push(customMeal(item));
   }
+  let selectedIds;
+  if (!raw) selectedIds = [...starterIds];
+  else if (raw.version === 2) selectedIds = uniqueStrings(raw.selectedIds);
+  else {
+    const hidden = uniqueStrings(raw.hidden); const oldVisible = legacyMeals.filter(x => !hidden.includes(x.id));
+    for (const item of oldVisible) { const mapped = legacyMap.get(item.id); if (!baseById.has(mapped)) customMeals.push(customMeal({ ...item, id: mapped })); }
+    selectedIds = [...oldVisible.map(x => legacyMap.get(x.id)), ...customMeals.filter(x => !x.id.startsWith('legacy-') && !hidden.includes(x.id)).map(x => x.id)];
+  }
+  const available = new Map([...meals, ...customMeals].map(x => [x.id, x]));
+  selectedIds = [...new Set(selectedIds)].filter(id => available.has(id));
+  const history = (raw && Array.isArray(raw.history) ? raw.history : []).filter(x => x && typeof x.id === 'string' && typeof x.name === 'string' && Number.isFinite(x.time)).slice(0, 100).map(item => {
+    const mealId = legacyMap.get(item.mealId) || item.mealId; const matching = available.get(mealId);
+    return { ...item, mealId, image: typeof item.image === 'string' && item.image.startsWith('/assets/') ? item.image : matching ? matching.image : '/assets/food/rice.png', imageKind: item.imageKind || (matching ? matching.imageKind : 'illustration'), kcal: Object.prototype.hasOwnProperty.call(item, 'kcal') ? item.kcal : matching ? matching.kcal : null, servingGrams: Object.prototype.hasOwnProperty.call(item, 'servingGrams') ? item.servingGrams : matching ? matching.servingGrams : null };
+  });
+  const preferences = raw && raw.preferences || {};
+  return { version: 2, selectedIds, customMeals, history, favorites: uniqueStrings(raw && raw.favorites), preferences: { noRepeat: preferences.noRepeat !== false, exclude: uniqueStrings(preferences.exclude).map(x => x === '肉肉' ? '肉类' : x).filter(x => allowedExclusions.includes(x)) } };
+}
+function present(item, selectedIds) { return { ...item, categoryName: categoryFor(item.category).name, selected: selectedIds.includes(item.id), energyLabel: item.kcal ? `约 ${item.kcal} 千卡` : '热量未填写', portionLabel: item.servingGrams ? `每份 ${item.servingGrams}g` : '每份分量未填写', calorieNote: item.custom ? '用户填写' : '食谱估算' }; }
+function catalog(state) { return [...meals, ...state.customMeals].map(x => present(x, state.selectedIds)); }
+function myMeals(state) { const all = new Map([...meals, ...state.customMeals].map(x => [x.id, x])); return state.selectedIds.map(id => all.get(id)).filter(Boolean).map(x => present(x, state.selectedIds)); }
+function filterCatalog(state, options = {}) {
+  const query = String(options.search || '').trim().toLowerCase(); const list = options.scope === 'custom' ? state.customMeals : meals;
+  return list.filter(x => (!options.category || options.category === 'all' || x.category === options.category) && (!query || [x.name, x.cuisine, categoryFor(x.category).name, ...x.tags, ...x.ingredients].join(' ').toLowerCase().includes(query))).map(x => present(x, state.selectedIds));
+}
+function candidates(state, _options = {}, now = Date.now()) {
+  let pool = myMeals(state).filter(x => !x.tags.some(tag => state.preferences.exclude.includes(tag) || (tag === '微辣' && state.preferences.exclude.includes('辣')))); const beforeRepeat = pool.length;
+  if (state.preferences.noRepeat) { const recent = new Set(state.history.filter(x => now - x.time < 3 * 86400000 && now >= x.time).map(x => x.mealId)); pool = pool.filter(x => !recent.has(x.id)); }
   return { pool, excludedRecent: beforeRepeat - pool.length };
 }
-
-function choose(pool, previousId, random = Math.random) {
-  if (!pool.length) return null;
-  const alternatives = pool.filter(x => x.id !== previousId);
-  const eligible = alternatives.length ? alternatives : pool;
-  const index = Math.min(eligible.length - 1, Math.max(0, Math.floor(random() * eligible.length)));
-  return eligible[index];
-}
-
+function choose(pool, previousId, random = Math.random) { if (!pool.length) return null; const others = pool.filter(x => x.id !== previousId); const eligible = others.length ? others : pool; return eligible[Math.min(eligible.length - 1, Math.max(0, Math.floor(random() * eligible.length)))]; }
+function selectMeal(state, id, selected) { if (!baseById.has(id) && !state.customMeals.some(x => x.id === id)) return state; return { ...state, selectedIds: selected ? [...new Set([...state.selectedIds, id])] : state.selectedIds.filter(x => x !== id) }; }
 function validateMeal(form) {
   const name = String(form.name || '').trim();
-  if (!name) return { error: '给这份美味起个名字吧' };
-  if (name.length > 20) return { error: '名字最多 20 个字哦' };
-  if (!categories.some(x => x.id === form.category && x.id !== 'all')) return { error: '选一个饭饭分类吧' };
-  const price = String(form.price || '').trim();
-  if (price && !/^\d{1,3}(?:[-–]\d{1,3})?$/.test(price)) return { error: '预算填数字就好，例如 25 或 20–30' };
-  if (price.includes('-') || price.includes('–')) {
-    const [low, high] = price.split(/[-–]/).map(Number);
-    if (low > high) return { error: '预算下限要小于上限哦' };
-  }
-  return { value: { name, category: form.category, emoji: form.emoji || '🍽️', price: price || '随心', note: String(form.note || '').trim().slice(0, 60) || '你的私藏美味，值得被宇宙选中。', tags: Array.isArray(form.tags) ? form.tags.filter(x => ['清淡', '素食', '微辣', '辣', '海鲜', '肉肉', '菌菇'].includes(x)) : [], color: '#E8ECDF', custom: true } };
+  if (!name || name.length > 30) return { error: '菜名请填写 1–30 个字' };
+  if (!categories.some(x => x.id === form.category)) return { error: '请选择菜品分类' };
+  const hasKcal = form.kcal !== undefined && form.kcal !== null && String(form.kcal).trim() !== '';
+  const hasWeight = form.servingGrams !== undefined && form.servingGrams !== null && String(form.servingGrams).trim() !== '';
+  if (hasKcal && (!/^\d+$/.test(String(form.kcal)) || Number(form.kcal) <= 0 || Number(form.kcal) > 5000)) return { error: '热量请填写 1–5000 之间的整数（千卡）' };
+  if (hasWeight && (!/^\d+$/.test(String(form.servingGrams)) || Number(form.servingGrams) <= 0 || Number(form.servingGrams) > 5000)) return { error: '分量请填写 1–5000 之间的整数（克）' };
+  return { value: customMeal({ ...form, name }) };
 }
-
-function confirmMeal(state, meal, now = Date.now()) {
-  return { ...state, history: [{ id: 'h' + now + '-' + Math.random().toString(36).slice(2, 7), mealId: meal.id, name: meal.name, emoji: meal.emoji, color: meal.color, time: now }, ...state.history].slice(0, 100) };
-}
-
-function dateLabel(time, now = Date.now()) {
-  const date = new Date(time);
-  const today = new Date(now);
-  const start = new Date(today.getFullYear(), today.getMonth(), today.getDate()).getTime();
-  const day = new Date(date.getFullYear(), date.getMonth(), date.getDate()).getTime();
-  const diff = Math.round((start - day) / 86400000);
-  return diff === 0 ? '今天' : diff === 1 ? '昨天' : `${date.getMonth() + 1} 月 ${date.getDate()} 日`;
-}
-
+function confirmMeal(state, meal, now = Date.now()) { return { ...state, history: [{ id: 'h' + now + '-' + Math.random().toString(36).slice(2, 8), mealId: meal.id, name: meal.name, image: meal.image, imageKind: meal.imageKind, emoji: meal.emoji, color: meal.color, kcal: meal.kcal, servingGrams: meal.servingGrams, time: now }, ...state.history].slice(0, 100) }; }
 function historyGroups(state, now = Date.now()) {
-  const groups = [];
+  const today = new Date(now); const start = new Date(today.getFullYear(), today.getMonth(), today.getDate()).getTime(); const groups = [];
   state.history.forEach(item => {
-    const label = dateLabel(item.time, now);
-    const date = new Date(item.time);
-    const key = [date.getFullYear(), date.getMonth(), date.getDate()].join('-');
-    let group = groups.find(x => x.key === key);
-    if (!group) { group = { key, label, items: [] }; groups.push(group); }
-    group.items.push({ ...item, clock: String(date.getHours()).padStart(2, '0') + ':' + String(date.getMinutes()).padStart(2, '0') });
+    const date = new Date(item.time); const day = new Date(date.getFullYear(), date.getMonth(), date.getDate()).getTime(); const diff = Math.round((start - day) / 86400000);
+    const label = diff === 0 ? '今天' : diff === 1 ? '昨天' : `${date.getFullYear() === today.getFullYear() ? '' : date.getFullYear() + ' 年 '}${date.getMonth() + 1} 月 ${date.getDate()} 日`; const key = [date.getFullYear(), date.getMonth(), date.getDate()].join('-');
+    let group = groups.find(x => x.key === key); if (!group) { group = { key, label, items: [] }; groups.push(group); }
+    group.items.push({ ...item, clock: String(date.getHours()).padStart(2, '0') + ':' + String(date.getMinutes()).padStart(2, '0'), energyLabel: item.kcal ? `约 ${item.kcal} 千卡 / 份` : '未填写热量' });
   });
   return groups;
 }
-
-module.exports = { EMPTY_STATE, cleanState, catalog, candidates, choose, validateMeal, confirmMeal, historyGroups };
+module.exports = { cleanState, catalog, myMeals, filterCatalog, candidates, choose, selectMeal, validateMeal, confirmMeal, historyGroups, present, allowedExclusions };

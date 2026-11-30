@@ -1,156 +1,96 @@
-const { categories } = require('../../data/meals');
+const { meals, categories, source } = require('../../data/meals');
 const engine = require('../../utils/meal-engine');
 const storage = require('../../utils/storage');
-const selectedFlags = list => list.reduce((flags, item) => { flags[item] = true; return flags; }, {});
-
+const flags = list => list.reduce((map, item) => { map[item] = true; return map; }, {});
 Page({
   data: {
-    tab: 'home', statusTop: 24, navHeight: 44, categories,
-    category: 'all', menuCategory: 'all', favoritesOnly: false, menuFavorites: false,
-    search: '', menu: [], availableCount: 0, totalCount: 0, favoriteCount: 0,
-    opening: false, result: null, resultSaved: false, rerolls: 0,
-    sheet: '', form: {}, formError: '', editId: '',
-    formCategories: categories.filter(x => x.id !== 'all'),
-    emojis: ['🍚', '🍜', '🥗', '🍕', '🍔', '🥟', '🍲', '🍱', '🥪', '🍝', '🍣', '🍳'],
-    tags: ['清淡', '素食', '微辣', '辣', '海鲜', '肉肉', '菌菇'],
-    exclusions: ['辣', '海鲜', '肉肉', '菌菇'], preferenceDraft: { noRepeat: true, exclude: [] },
-    selectedTagLabels: {}, selectedExcludeLabels: {},
-    historyGroups: [], historyCount: 0, daysCount: 0, uniqueCount: 0,
-    toast: '', state: engine.cleanState(null), coupleA: '', coupleB: '', coupleResult: ''
+    tab: 'home', statusTop: 24, navHeight: 44, categories, sourceLicense: source.licenseText, baseCount: meals.length, myCount: 0, availableCount: 0, myVisible: [], myLimit: 6, mySearch: '', myFilteredCount: 0,
+    opening: false, result: null, resultSaved: false, sheet: '', toast: '', preferences: { noRepeat: true, exclude: [] }, exclusions: engine.allowedExclusions, excludeFlags: {}, preferenceSummary: '不限口味',
+    libraryScope: 'base', libraryCategory: 'all', librarySearch: '', libraryLimit: 30, libraryItems: [], libraryCount: 0, selectedBaseCount: 0, customCount: 0,
+    historyGroups: [], historyCount: 0, historyLimit: 10, daysCount: 0, detail: null, detailReturn: '', form: {}, editId: '', formError: '', formTagFlags: {}, tags: ['辣', '海鲜', '肉类', '菌菇', '蛋奶', '素食', '清淡']
   },
   onLoad() {
     this._state = storage.load();
-    try {
-      const windowInfo = wx.getWindowInfo();
-      const capsule = wx.getMenuButtonBoundingClientRect();
-      this.setData({ statusTop: windowInfo.statusBarHeight || 24, navHeight: capsule.height + (capsule.top - windowInfo.statusBarHeight) * 2 || 44 });
-    } catch (error) { /* Preview and older base libraries use the safe defaults. */ }
-    this.refresh();
-    if (wx.showShareMenu) wx.showShareMenu({ menus: ['shareAppMessage', 'shareTimeline'] });
+    try { const info = wx.getWindowInfo(); const capsule = wx.getMenuButtonBoundingClientRect(); this.setData({ statusTop: info.statusBarHeight || 24, navHeight: capsule.height + (capsule.top - info.statusBarHeight) * 2 || 44 }); } catch (error) { /* Safe defaults. */ }
+    this.refresh(); if (wx.showShareMenu) wx.showShareMenu({ menus: ['shareAppMessage', 'shareTimeline'] });
   },
   onUnload() { clearTimeout(this._openingTimer); clearTimeout(this._toastTimer); },
-  onShareAppMessage() { return { title: '今天吃什么？让饭饭帮你开个盒！', path: '/pages/index/index', imageUrl: '/assets/share-card.png' }; },
-  onShareTimeline() { return { title: '薛定谔的饭 · 开盒之前，每一顿都有无限可能' }; },
+  onShareAppMessage() { return { title: '今天吃什么？开个饭盒就知道。', path: '/pages/index/index', imageUrl: '/assets/share-card.png' }; },
+  onShareTimeline() { return { title: '薛定谔的饭 · 今天吃什么，开盒就知道' }; },
   refresh() {
-    const all = engine.catalog(this._state);
-    const query = this.data.search.trim().toLowerCase();
-    const menu = all.filter(x => (this.data.menuCategory === 'all' || x.category === this.data.menuCategory) && (!this.data.menuFavorites || x.favorite) && (!query || x.name.toLowerCase().includes(query) || x.tags.join('').includes(query)));
-    const { pool } = engine.candidates(this._state, { category: this.data.category, favoritesOnly: this.data.favoritesOnly });
-    const history = this._state.history;
-    this.setData({ state: this._state, menu, totalCount: all.length, favoriteCount: all.filter(x => x.favorite).length, availableCount: pool.length, historyGroups: engine.historyGroups(this._state), historyCount: history.length, daysCount: new Set(history.map(x => new Date(x.time).toDateString())).size, uniqueCount: new Set(history.map(x => x.mealId)).size });
+    const mine = engine.myMeals(this._state); const query = this.data.mySearch.trim(); const filteredMine = mine.filter(x => !query || [x.name, x.categoryName, x.cuisine].join(' ').includes(query));
+    const library = engine.filterCatalog(this._state, { scope: this.data.libraryScope, category: this.data.libraryCategory, search: this.data.librarySearch }); const preferences = this._state.preferences;
+    this.setData({ myCount: mine.length, availableCount: engine.candidates(this._state).pool.length, myVisible: filteredMine.slice(0, this.data.myLimit), myFilteredCount: filteredMine.length, preferences, excludeFlags: flags(preferences.exclude), preferenceSummary: preferences.exclude.length ? '不吃' + preferences.exclude.join('、') : '不限口味', libraryItems: library.slice(0, this.data.libraryLimit), libraryCount: library.length, selectedBaseCount: this._state.selectedIds.filter(x => x.startsWith('base-')).length, customCount: this._state.customMeals.length, historyGroups: engine.historyGroups({ history: this._state.history.slice(0, this.data.historyLimit) }), historyCount: this._state.history.length, daysCount: new Set(this._state.history.map(x => new Date(x.time).toDateString())).size });
   },
-  commit(next) { if (!storage.save(next)) return false; this._state = next; this.refresh(); return true; },
-  notify(message) { clearTimeout(this._toastTimer); this.setData({ toast: message }); this._toastTimer = setTimeout(() => this.setData({ toast: '' }), 2600); },
+  commit(next) {
+    if (!storage.save(next)) return false;
+    const choiceChanged = next.selectedIds !== this._state.selectedIds || next.preferences !== this._state.preferences || next.customMeals !== this._state.customMeals;
+    this._state = next;
+    if (choiceChanged) this.setData({ result: null, resultSaved: false });
+    this.refresh(); return true;
+  },
+  notify(message) { clearTimeout(this._toastTimer); this.setData({ toast: message }); this._toastTimer = setTimeout(() => this.setData({ toast: '' }), 2200); },
   switchTab(event) {
-    const tab = event.currentTarget.dataset.tab;
-    if (this.data.opening) { clearTimeout(this._openingTimer); this.setData({ opening: false }); }
-    this.setData({ tab, sheet: '' });
-    this.refresh();
-    wx.pageScrollTo({ scrollTop: 0, duration: 0 });
+    clearTimeout(this._openingTimer); const tab = event.currentTarget.dataset.tab || 'journal'; const section = event.currentTarget.dataset.section;
+    this.setData({ tab, opening: false, sheet: '' }); this.refresh(); this.setData({}, () => wx.pageScrollTo(section ? { selector: '#section-' + section, duration: 220 } : { scrollTop: 0, duration: 0 }));
   },
-  setCategory(event) { if (this.data.opening) return; this.setData({ category: event.currentTarget.dataset.id }); this.refresh(); },
-  setMenuCategory(event) { this.setData({ menuCategory: event.currentTarget.dataset.id }); this.refresh(); },
-  toggleHomeFavorites() { if (this.data.opening) return; this.setData({ favoritesOnly: !this.data.favoritesOnly }); this.refresh(); },
-  toggleMenuFavorites() { this.setData({ menuFavorites: !this.data.menuFavorites }); this.refresh(); },
-  searchInput(event) { this.setData({ search: event.detail.value }); this.refresh(); },
-  clearSearch() { this.setData({ search: '' }); this.refresh(); },
+  jumpSection(event) { wx.pageScrollTo({ selector: '#section-' + event.currentTarget.dataset.section, duration: 220 }); },
   openBox() {
-    if (this.data.opening) return;
-    const { pool } = engine.candidates(this._state, { category: this.data.category, favoritesOnly: this.data.favoritesOnly });
-    if (!pool.length) { this.notify('盒子里暂时空空的，试试放宽筛选或添加饭饭'); return; }
-    const previousId = this.data.result && this.data.result.id;
-    const next = engine.choose(pool, previousId);
-    this.setData({ opening: true, resultSaved: false, sheet: '' });
-    try { wx.vibrateShort({ type: 'light' }); } catch (error) { /* Vibration is optional. */ }
-    this._openingTimer = setTimeout(() => {
-      this.setData({ result: { ...next, favorite: this._state.favorites.includes(next.id) }, opening: false, sheet: 'result', rerolls: previousId ? this.data.rerolls + 1 : 0 });
-    }, 900);
+    if (this.data.opening) return; const { pool } = engine.candidates(this._state);
+    if (!pool.length) { this.notify(this.data.myCount ? '没有符合偏好的菜了，可调整饮食偏好' : '先把想吃的菜加入我的饭库'); return; }
+    const result = engine.choose(pool, this.data.result && this.data.result.id); this.setData({ opening: true });
+    try { wx.vibrateShort({ type: 'light' }); } catch (error) { /* Optional. */ }
+    this._openingTimer = setTimeout(() => this.setData({ result, resultSaved: false, opening: false }), 650);
   },
-  acceptMeal() {
-    if (!this.data.result || this.data.resultSaved) return;
-    if (this.commit(engine.confirmMeal(this._state, this.data.result))) {
-      this.setData({ resultSaved: true }); this.notify('决定好啦！这一餐已记进小饭记 ♡');
-    }
-  },
-  toggleFavorite(event) {
-    const id = event.currentTarget.dataset.id;
-    const favorites = this._state.favorites.includes(id) ? this._state.favorites.filter(x => x !== id) : [...this._state.favorites, id];
-    if (this.commit({ ...this._state, favorites }) && this.data.result && this.data.result.id === id) this.setData({ result: { ...this.data.result, favorite: favorites.includes(id) } });
-  },
-  openPreferences() {
-    const draft = { ...this._state.preferences, exclude: [...this._state.preferences.exclude] };
-    this.setData({ sheet: 'preferences', preferenceDraft: draft, selectedExcludeLabels: selectedFlags(draft.exclude) });
-  },
-  toggleNoRepeat() { this.setData({ preferenceDraft: { ...this.data.preferenceDraft, noRepeat: !this.data.preferenceDraft.noRepeat } }); },
+  acceptMeal() { if (!this.data.result || this.data.resultSaved || this.data.opening) return; if (this.commit(engine.confirmMeal(this._state, this.data.result))) { this.setData({ resultSaved: true }); this.notify('这一餐已记下，开饭吧'); } },
   toggleExclude(event) {
-    const tag = event.currentTarget.dataset.tag;
-    const list = this.data.preferenceDraft.exclude;
-    const exclude = list.includes(tag) ? list.filter(x => x !== tag) : [...list, tag];
-    this.setData({ preferenceDraft: { ...this.data.preferenceDraft, exclude }, selectedExcludeLabels: selectedFlags(exclude) });
+    const tag = event.currentTarget.dataset.tag; if (!engine.allowedExclusions.includes(tag)) return; const current = this._state.preferences.exclude;
+    this.commit({ ...this._state, preferences: { ...this._state.preferences, exclude: current.includes(tag) ? current.filter(x => x !== tag) : [...current, tag] } });
   },
-  savePreferences() { if (this.commit({ ...this._state, preferences: this.data.preferenceDraft })) { this.closeSheet(); this.notify('宇宙收到你的口味偏好啦'); } },
+  toggleNoRepeat() { this.commit({ ...this._state, preferences: { ...this._state.preferences, noRepeat: !this._state.preferences.noRepeat } }); },
+  openLibrary() { this.setData({ sheet: 'library', libraryScope: 'base', libraryCategory: 'all', librarySearch: '', libraryLimit: 30 }); this.refresh(); },
   closeSheet() { this.setData({ sheet: '', formError: '' }); },
   stopTap() {},
-  addMeal() { this.setData({ sheet: 'editor', editId: '', form: { name: '', category: 'chinese', emoji: '🍚', price: '', note: '', tags: [] }, selectedTagLabels: {}, formError: '' }); },
+  librarySearchInput(event) { this.setData({ librarySearch: event.detail.value, libraryLimit: 30 }); this.refresh(); },
+  clearLibrarySearch() { this.setData({ librarySearch: '', libraryLimit: 30 }); this.refresh(); },
+  setLibraryCategory(event) { this.setData({ libraryCategory: event.currentTarget.dataset.id, libraryLimit: 30 }); this.refresh(); },
+  setLibraryScope(event) { this.setData({ libraryScope: event.currentTarget.dataset.scope, libraryCategory: 'all', libraryLimit: 30 }); this.refresh(); },
+  loadMoreLibrary() { this.setData({ libraryLimit: this.data.libraryLimit + 30 }); this.refresh(); },
+  toggleMeal(event) { const id = event.currentTarget.dataset.id; this.commit(engine.selectMeal(this._state, id, !this._state.selectedIds.includes(id))); },
+  addFilteredMeals() {
+    const filtered = engine.filterCatalog(this._state, { scope: this.data.libraryScope, category: this.data.libraryCategory, search: this.data.librarySearch });
+    if (this.commit({ ...this._state, selectedIds: [...new Set([...this._state.selectedIds, ...filtered.map(x => x.id)])] })) this.notify(`已加入当前筛选的 ${filtered.length} 道菜`);
+  },
+  removeMeal(event) { if (this.commit(engine.selectMeal(this._state, event.currentTarget.dataset.id, false))) this.notify('已移出，可在选菜时重新加入'); },
+  mySearchInput(event) { this.setData({ mySearch: event.detail.value, myLimit: 6 }); this.refresh(); },
+  loadMoreMine() { this.setData({ myLimit: this.data.myLimit + 12 }); this.refresh(); },
+  clearMyMeals() { wx.showModal({ title: '清空我的饭库？', content: '基础库和自建菜品都会保留，之后可以重新选入。用餐记录不受影响。', confirmColor: '#54714C', success: result => { if (result.confirm && this.commit({ ...this._state, selectedIds: [] })) this.notify('我的饭库已清空'); } }); },
+  openDetails(event) {
+    const id = event.currentTarget.dataset.id || this.data.result && this.data.result.id; const meal = engine.catalog(this._state).find(x => x.id === id);
+    if (meal) this.setData({ detail: meal, detailReturn: this.data.sheet === 'library' ? 'library' : '', sheet: 'detail' });
+  },
+  closeDetails() { this.setData({ sheet: this.data.detailReturn }); },
+  openAbout() { this.setData({ sheet: 'about' }); },
+  addMeal() { this.setData({ sheet: 'editor', editId: '', form: { name: '', category: 'rice', kcal: '', servingGrams: '', ingredients: '', tags: [] }, formTagFlags: {}, formError: '' }); },
   editMeal(event) {
-    const meal = engine.catalog(this._state).find(x => x.id === event.currentTarget.dataset.id);
-    if (!meal || !meal.custom) return;
-    this.setData({ sheet: 'editor', editId: meal.id, form: { ...meal, tags: [...meal.tags], price: meal.price === '随心' ? '' : meal.price }, selectedTagLabels: selectedFlags(meal.tags), formError: '' });
+    const meal = this._state.customMeals.find(x => x.id === event.currentTarget.dataset.id); if (!meal) return;
+    this.setData({ sheet: 'editor', editId: meal.id, form: { ...meal, kcal: meal.kcal || '', servingGrams: meal.servingGrams || '', ingredients: meal.ingredients.join('；') }, formTagFlags: flags(meal.tags), formError: '' });
   },
   formInput(event) { this.setData({ form: { ...this.data.form, [event.currentTarget.dataset.field]: event.detail.value }, formError: '' }); },
-  formPick(event) { this.setData({ form: { ...this.data.form, [event.currentTarget.dataset.field]: event.currentTarget.dataset.value } }); },
-  toggleFormTag(event) {
-    const tag = event.currentTarget.dataset.tag;
-    const tags = this.data.form.tags.includes(tag) ? this.data.form.tags.filter(x => x !== tag) : [...this.data.form.tags, tag];
-    this.setData({ form: { ...this.data.form, tags }, selectedTagLabels: selectedFlags(tags) });
-  },
+  pickFormCategory(event) { this.setData({ form: { ...this.data.form, category: event.currentTarget.dataset.id } }); },
+  toggleFormTag(event) { const tag = event.currentTarget.dataset.tag; const old = this.data.form.tags; const tags = old.includes(tag) ? old.filter(x => x !== tag) : [...old, tag]; this.setData({ form: { ...this.data.form, tags }, formTagFlags: flags(tags) }); },
   saveMeal() {
-    const validated = engine.validateMeal(this.data.form);
-    if (validated.error) { this.setData({ formError: validated.error }); return; }
-    if (engine.catalog(this._state).some(x => x.name === validated.value.name && x.id !== this.data.editId)) { this.setData({ formError: '饭饭库里已经有这道美味啦' }); return; }
-    const id = this.data.editId || 'custom-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6);
-    const meal = { ...validated.value, id };
-    const customMeals = this.data.editId ? this._state.customMeals.map(x => x.id === id ? meal : x) : [...this._state.customMeals, meal];
-    if (this.commit({ ...this._state, customMeals })) { this.closeSheet(); this.notify(this.data.editId ? '这份美味已更新' : '新饭饭入库，宇宙又多一种可能！'); }
+    const validated = engine.validateMeal(this.data.form); if (validated.error) { this.setData({ formError: validated.error }); return; }
+    if (engine.catalog(this._state).some(x => x.name === validated.value.name && x.id !== this.data.editId)) { this.setData({ formError: '已有同名菜品，可以在基础库中搜索并加入' }); return; }
+    const id = this.data.editId || 'custom-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7); const item = { ...validated.value, id };
+    const customMeals = this.data.editId ? this._state.customMeals.map(x => x.id === id ? item : x) : [...this._state.customMeals, item]; const selectedIds = [id, ...this._state.selectedIds.filter(x => x !== id)];
+    if (this.commit({ ...this._state, customMeals, selectedIds })) { this.closeSheet(); this.notify('已保存到我的饭库'); }
   },
-  deleteMeal() {
-    const id = this.data.editId;
-    if (!id) return;
-    wx.showModal({ title: '删除这份饭饭？', content: '用餐记录会为你保留。', confirmColor: '#54715B', success: result => {
-      if (result.confirm && this.commit({ ...this._state, customMeals: this._state.customMeals.filter(x => x.id !== id), favorites: this._state.favorites.filter(x => x !== id) })) { this.closeSheet(); this.notify('这份饭饭已从菜单移走'); }
-    } });
+  deleteCustomMeal() {
+    const id = this.data.editId; if (!id) return;
+    wx.showModal({ title: '删除这道自建菜品？', content: '菜品会被删除，已记录的用餐历史会保留。', confirmColor: '#AD6B58', success: result => { if (result.confirm && this.commit({ ...this._state, customMeals: this._state.customMeals.filter(x => x.id !== id), selectedIds: this._state.selectedIds.filter(x => x !== id) })) { this.closeSheet(); this.notify('自建菜品已删除'); } } });
   },
-  toggleHidden(event) {
-    const id = event.currentTarget.dataset.id;
-    wx.showModal({ title: '暂时移出饭饭库？', content: '可以在「小设置」中恢复所有预设饭饭。', confirmColor: '#54715B', success: result => {
-      if (result.confirm && this.commit({ ...this._state, hidden: [...this._state.hidden, id], favorites: this._state.favorites.filter(x => x !== id) })) this.notify('已移出饭饭库');
-    } });
-  },
-  restoreMeals() { if (this.commit({ ...this._state, hidden: [] })) this.notify('预设饭饭都回来啦'); },
-  openSettings() { this.setData({ sheet: 'settings' }); },
-  clearHistory() {
-    wx.showModal({ title: '清空小饭记？', content: '用餐记录清空后无法恢复，菜单和收藏会保留。', confirmColor: '#CF7562', success: result => {
-      if (result.confirm && this.commit({ ...this._state, history: [] })) this.notify('饭记已清空，开启新的美味旅程');
-    } });
-  },
-  removeHistory(event) {
-    const id = event.currentTarget.dataset.id;
-    wx.showModal({ title: '删除这条饭记？', content: '只删除这一条用餐记录。', confirmColor: '#54715B', success: result => {
-      if (result.confirm && this.commit({ ...this._state, history: this._state.history.filter(x => x.id !== id) })) this.notify('这条饭记已删除');
-    } });
-  },
-  openCouple() { this.setData({ sheet: 'couple', coupleA: '', coupleB: '', coupleResult: '' }); },
-  coupleInput(event) { this.setData({ [event.currentTarget.dataset.field]: event.detail.value, coupleResult: '' }); },
-  decideCouple() {
-    const a = this.data.coupleA.trim(); const b = this.data.coupleB.trim();
-    if (!a || !b) { this.notify('两个人都写下想吃的，才好决定呀'); return; }
-    this.setData({ coupleResult: Math.random() < 0.5 ? a : b });
-  },
-  saveCouple() {
-    if (!this.data.coupleResult) return;
-    const name = this.data.coupleResult;
-    const existing = engine.catalog(this._state).find(x => x.name === name);
-    const meal = existing || { id: 'duo-' + name, name, emoji: '🧡', color: '#F5E3D6' };
-    if (this.commit(engine.confirmMeal(this._state, meal))) { this.setData({ coupleResult: '' }); this.closeSheet(); this.notify('两个人的这一餐，也记下来啦 ♡'); }
-  }
+  loadMoreHistory() { this.setData({ historyLimit: this.data.historyLimit + 20 }); this.refresh(); },
+  removeHistory(event) { const id = event.currentTarget.dataset.id; wx.showModal({ title: '删除这条记录？', content: '只删除这一餐，不影响饭库。', confirmColor: '#54714C', success: result => { if (result.confirm) this.commit({ ...this._state, history: this._state.history.filter(x => x.id !== id) }); } }); },
+  clearHistory() { wx.showModal({ title: '清空吃饭记录？', content: '记录清空后无法恢复，饭库和偏好会保留。', confirmColor: '#AD6B58', success: result => { if (result.confirm && this.commit({ ...this._state, history: [] })) this.notify('吃饭记录已清空'); } }); }
 });

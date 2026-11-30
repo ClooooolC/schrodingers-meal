@@ -2,3 +2,4 @@ node_modules/
 project.private.config.json
 test-results/
 .DS_Store
+data-sources/photo-originals/

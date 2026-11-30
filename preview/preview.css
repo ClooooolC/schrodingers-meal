@@ -54,6 +54,10 @@ h1 { font-size: clamp(37px, 4.1vw, 59px); line-height: 1.5; letter-spacing: 3px;
 #app .sheet-backdrop { height: 100%; }
 #app .sheet { max-height: 94%; padding-bottom: calc(42 * var(--rpx)); scrollbar-width: thin; scrollbar-color: #d1d9c2 transparent; }
 #app .editor-scroll { max-height: 40vh; overflow: auto; scrollbar-width: thin; scrollbar-color: #d1d9c2 transparent; }
+#app .library-scroll { overflow: auto; scrollbar-width: thin; scrollbar-color: #d1d9c2 transparent; }
+#app .library-sheet { height: 92%; }
+#app .home-stage { margin-top: 23px; }
+.story-body > p { max-width: 410px; }
 #app .category-scroll { overflow-x: auto; scrollbar-width: none; }
 #app .category-scroll::-webkit-scrollbar { display: none; }
 #app input { min-width: 0; outline: none; line-height: normal; }

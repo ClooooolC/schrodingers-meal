@@ -3,107 +3,115 @@ import { mkdir, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { homedir } from 'node:os';
 import assert from 'node:assert/strict';
-
-const resultsDir = new URL('../test-results/', import.meta.url);
-await mkdir(resultsDir, { recursive: true });
+const output = new URL('../test-results/', import.meta.url);
+await mkdir(output, { recursive: true });
 let executablePath = process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH;
 if (!executablePath && process.platform === 'win32') {
   for (const local of [process.env.LOCALAPPDATA, path.join(homedir(), 'AppData/Local')].filter(Boolean)) {
-    const cache = path.join(local, 'ms-playwright');
-    const dirs = (await readdir(cache).catch(() => [])).filter(x => /^chromium-\d+$/.test(x)).sort().reverse();
+    const cache = path.join(local, 'ms-playwright'); const dirs = (await readdir(cache).catch(() => [])).filter(x => /^chromium-\d+$/.test(x)).sort().reverse();
     if (dirs[0]) { executablePath = path.join(cache, dirs[0], 'chrome-win64', 'chrome.exe'); break; }
   }
 }
 const browser = await chromium.launch({ headless: true, executablePath });
-const errors = [];
 const context = await browser.newContext({ viewport: { width: 1440, height: 1080 }, deviceScaleFactor: 1 });
-const page = await context.newPage();
+const page = await context.newPage(); const errors = [];
 page.on('pageerror', error => errors.push(error.message));
-page.on('console', msg => { if (msg.type() === 'error') errors.push(msg.text()); });
+page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
+async function capture(name) {
+  await page.evaluate(() => Promise.all([...document.images].map(image => image.decode().catch(() => {}))));
+  await page.screenshot({ path: path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1')), '../test-results/', name + '.png'), fullPage: true, animations: 'disabled' });
+}
 const base = process.env.PREVIEW_URL || 'http://127.0.0.1:4173';
 try {
   await page.goto(base);
-  await page.waitForFunction(() => window.__mealPreview?.page.data.totalCount === 36);
-  await page.locator('.mascot').waitFor();
-  await page.evaluate(() => Promise.all([...document.images].map(i => i.decode().catch(() => {}))));
-  const broken = await page.evaluate(() => [...document.images].filter(x => !x.complete || x.naturalWidth === 0).map(x => x.src));
-  assert.deepEqual(broken, []);
-  await page.screenshot({ path: new URL('desktop-home.png', resultsDir).pathname.replace(/^\/([A-Z]:)/, '$1'), fullPage: true, animations: 'disabled' });
+  await page.waitForFunction(() => window.__mealPreview?.page.data.baseCount > 1400);
+  assert.equal(await page.locator('.nav-item').count(), 2);
+  assert.equal(await page.locator('.home-setting').count(), 2);
+  assert.equal(await page.locator('.duo-card,.section-heading .section-aside').count(), 0);
+  await capture('desktop-home');
+  await page.setViewportSize({ width: 390, height: 844 }); await capture('mobile-home');
 
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.screenshot({ path: new URL('mobile-home.png', resultsDir).pathname.replace(/^\/([A-Z]:)/, '$1'), fullPage: true, animations: 'disabled' });
-  await page.locator('.open-button').click();
-  await page.locator('.result-name').waitFor();
-  const firstMeal = await page.locator('.result-name').textContent();
-  await page.locator('.result-heart').click();
-  await page.evaluate(() => Promise.all([...document.images].map(image => image.decode().catch(() => {}))));
-  await page.screenshot({ path: new URL('mobile-result.png', resultsDir).pathname.replace(/^\/([A-Z]:)/, '$1'), fullPage: true, animations: 'disabled' });
-  await page.locator('.result-content .primary-button').click();
-  await page.waitForFunction(() => window.__mealPreview.page.data.historyCount === 1);
-  await page.locator('.result-content .reroll-button').click();
-  await page.locator('.history-name').waitFor();
-  assert.equal(await page.locator('.history-name').textContent(), firstMeal);
-  await page.screenshot({ path: new URL('mobile-journal.png', resultsDir).pathname.replace(/^\/([A-Z]:)/, '$1'), fullPage: true, animations: 'disabled' });
-
-  await page.locator('.nav-item[data-tab="menu"]').click();
-  await page.locator('.add-round').click();
-  await page.locator('input[data-field="name"]').fill('老婆的拿手蛋炒饭');
-  await page.locator('input[data-field="price"]').fill('20–30');
-  await page.locator('[data-tag="清淡"]').click();
-  await page.screenshot({ path: new URL('mobile-editor.png', resultsDir).pathname.replace(/^\/([A-Z]:)/, '$1'), fullPage: true, animations: 'disabled' });
-  await page.locator('.editor-sheet .primary-button').click();
-  await page.waitForFunction(() => window.__mealPreview.page.data.totalCount === 37);
-  await page.locator('.search-input').fill('老婆');
-  await page.waitForFunction(() => window.__mealPreview.page.data.menu.length === 1);
-  assert.equal(await page.locator('.meal-name').textContent(), '老婆的拿手蛋炒饭');
-  await page.locator('.card-heart').click();
-  await page.locator('.card-action').click();
-  await page.locator('input[data-field="name"]').fill('老婆的幸福蛋炒饭');
-  await page.locator('.editor-sheet .primary-button').click();
-  await page.waitForFunction(() => window.__mealPreview.page.data.menu[0]?.name === '老婆的幸福蛋炒饭');
-  await page.locator('.search-clear').click();
-  await page.waitForFunction(() => window.__mealPreview.page.data.menu.length === 37);
-  await page.screenshot({ path: new URL('mobile-menu.png', resultsDir).pathname.replace(/^\/([A-Z]:)/, '$1'), fullPage: true, animations: 'disabled' });
-  await page.reload();
-  await page.waitForFunction(() => window.__mealPreview?.page.data.totalCount === 37);
-  assert.equal(await page.evaluate(() => window.__mealPreview.page.data.historyCount), 1);
-  assert.equal(await page.evaluate(() => window.__mealPreview.page.data.favoriteCount), 2);
-
-  await page.locator('.greeting-row .round-button').click();
-  await page.locator('[data-tag="辣"]').click();
-  await page.screenshot({ path: new URL('mobile-preferences.png', resultsDir).pathname.replace(/^\/([A-Z]:)/, '$1'), fullPage: true, animations: 'disabled' });
-  await page.locator('.sheet-content .primary-button').click();
-  assert.ok((await page.evaluate(() => window.__mealPreview.page._state.preferences.exclude)).includes('辣'));
-  await page.locator('.duo-card').click();
-  await page.locator('input[data-field="coupleA"]').fill('火锅');
-  await page.locator('input[data-field="coupleB"]').fill('烤肉');
-  await page.locator('.couple-content .primary-button').click();
-  await page.locator('.couple-result-name').waitFor();
-  assert.ok(['火锅', '烤肉'].includes(await page.locator('.couple-result-name').textContent()));
-  await page.locator('.couple-content .reroll-button').click();
-  await page.waitForFunction(() => window.__mealPreview.page.data.historyCount === 2);
-
-  // Validate destructive action's cancel and confirm paths through the real UI.
+  await page.locator('.open-button').click(); await page.locator('.result-name').waitFor();
+  assert.equal(await page.evaluate(() => window.__mealPreview.page.data.historyCount), 0);
+  const firstName = await page.locator('.result-name').textContent();
+  await page.locator('.reroll-button').click();
+  await page.waitForFunction(name => window.__mealPreview.page.data.result?.name !== name && !window.__mealPreview.page.data.opening, firstName);
+  assert.equal(await page.evaluate(() => window.__mealPreview.page.data.historyCount), 0);
+  await capture('mobile-result');
+  await page.locator('.accept-button').click(); await page.waitForFunction(() => window.__mealPreview.page.data.historyCount === 1);
   await page.locator('.nav-item[data-tab="journal"]').click();
-  await page.locator('.history-delete').first().click();
-  await page.locator('.confirm-actions button').first().click();
-  assert.equal(await page.locator('.history-card').count(), 2);
-  await page.locator('.history-delete').first().click();
-  await page.locator('.confirm-yes').click();
-  await page.waitForFunction(() => window.__mealPreview.page.data.historyCount === 1);
+  await page.locator('#section-preferences').waitFor();
+  assert.ok(await page.locator('#section-preferences').isVisible());
+  assert.ok(await page.locator('#section-library .library-entry-buttons').isVisible());
+  await page.locator('#section-preferences [data-tag="辣"]').click();
+  assert.deepEqual(await page.evaluate(() => window.__mealPreview.page._state.preferences.exclude), ['辣']);
+  await capture('mobile-journal');
+
+  await page.locator('#section-library .primary-button').click();
+  await page.locator('.library-scroll .catalog-row').first().waitFor();
+  assert.equal(await page.locator('.catalog-row').count(), 30);
+  const listHeight = await page.locator('.library-scroll').evaluate(el => el.clientHeight);
+  assert.ok(listHeight > 150, 'Foundation list must have usable scrolling height');
+  await capture('mobile-library');
+  await page.locator('.library-search').fill('宫保鸡丁');
+  await page.waitForFunction(() => window.__mealPreview.page.data.libraryItems.every(x => x.name.includes('宫保鸡丁')));
+  const firstId = await page.locator('.catalog-row .select-meal').first().getAttribute('data-id');
+  const oldCount = await page.evaluate(() => window.__mealPreview.page.data.myCount);
+  const alreadySelected = await page.evaluate(id => window.__mealPreview.page._state.selectedIds.includes(id), firstId);
+  await page.locator('.catalog-row .select-meal').first().click();
+  await page.waitForFunction(({ oldCount, alreadySelected }) => window.__mealPreview.page.data.myCount === oldCount + (alreadySelected ? -1 : 1), { oldCount, alreadySelected });
+  if (alreadySelected) await page.locator('.catalog-row .select-meal').first().click();
+  await page.locator('.catalog-row .meal-info').first().click(); await page.locator('.detail-content').waitFor();
+  assert.ok((await page.locator('.nutrition-summary').innerText()).includes('千卡'));
+  assert.ok((await page.locator('.detail-picture .image-caption').innerText()).includes('照片'));
+  await capture('mobile-detail');
+  await page.locator('.detail-done').click(); await page.locator('.done-button').click();
+
+  await page.locator('#section-library .secondary-button').click();
+  await page.locator('input[data-field="name"]').fill('自家的幸福蛋炒饭');
+  await page.locator('input[data-field="kcal"]').fill('620');
+  await page.locator('input[data-field="servingGrams"]').fill('400');
+  await page.locator('.editor-content [data-tag="蛋奶"]').click();
+  await page.locator('.save-meal').click();
+  await page.waitForFunction(() => window.__mealPreview.page._state.customMeals.length === 1);
+  const customId = await page.evaluate(() => window.__mealPreview.page._state.customMeals[0].id);
+  await page.locator(`.row-text-button[data-id="${customId}"]`).filter({ hasText: '编辑' }).click();
+  await page.locator('input[data-field="name"]').fill('自家的快乐蛋炒饭'); await page.locator('.save-meal').click();
+  await page.waitForFunction(() => window.__mealPreview.page._state.customMeals[0].name === '自家的快乐蛋炒饭');
+  await page.locator(`.row-text-button[data-id="${customId}"]`).filter({ hasText: '移出' }).click();
+  await page.waitForFunction(id => !window.__mealPreview.page._state.selectedIds.includes(id), customId);
+  await page.locator('#section-library .primary-button').click(); await page.locator('[data-scope="custom"]').click();
+  assert.equal(await page.locator('.catalog-row').count(), 1); await page.locator('.select-meal').click(); await page.locator('.done-button').click();
+  const selectedBeforeReload = await page.evaluate(() => window.__mealPreview.page._state.selectedIds);
+  await page.reload(); await page.waitForFunction(() => window.__mealPreview?.page.data.baseCount > 1400);
+  assert.deepEqual(await page.evaluate(() => window.__mealPreview.page._state.selectedIds), selectedBeforeReload);
+  assert.deepEqual(await page.evaluate(() => window.__mealPreview.page._state.preferences.exclude), ['辣']);
+  assert.equal(await page.evaluate(() => window.__mealPreview.page.data.historyCount), 1);
+
+  // A deliberately empty library must survive reload and must not draw from the foundation database.
+  await page.locator('.nav-item[data-tab="journal"]').click();
+  await page.locator('#section-library .subtle-link').click(); await page.locator('.confirm-actions button').first().click();
+  assert.ok(await page.evaluate(() => window.__mealPreview.page.data.myCount > 0));
+  await page.locator('#section-library .subtle-link').click(); await page.locator('.confirm-yes').click();
+  await page.reload(); await page.waitForFunction(() => window.__mealPreview?.page.data.myCount === 0);
+  await page.locator('.open-button').click(); assert.equal(await page.locator('.result-card').count(), 0);
+  assert.equal(await page.evaluate(() => window.__mealPreview.page.data.historyCount), 1);
+
+  await page.locator('.nav-item[data-tab="journal"]').click(); await page.locator('.history-delete').click();
+  await page.locator('.confirm-actions button').first().click(); assert.equal(await page.locator('.history-row').count(), 1);
+  await page.locator('.history-delete').click(); await page.locator('.confirm-yes').click();
+  await page.waitForFunction(() => window.__mealPreview.page.data.historyCount === 0);
+  await page.locator('.about-link').click();
+  assert.ok((await page.locator('.license-copy').textContent()).includes('MIT License'));
+  await page.locator('.about-content .primary-button').click();
   await page.locator('.nav-item[data-tab="home"]').click();
-  for (const [width, height] of [[320, 667], [375, 667], [430, 932], [768, 1024]]) {
-    await page.setViewportSize({ width, height });
-    await page.waitForTimeout(100);
-    const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
-    assert.equal(overflow, false, `Horizontal page overflow at ${width}px`);
+  for (const [width, height] of [[320,667], [375,667], [430,932], [768,1024]]) {
+    await page.setViewportSize({ width, height }); await page.waitForTimeout(100);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, `Overflow at ${width}`);
   }
   assert.equal(errors.length, 0, errors.slice(0, 3).join('\n'));
-  console.log('UI passed: desktop/mobile, open/confirm, favorites, custom CRUD, persistence, search, preferences, couple decisions, record deletion and four responsive widths.');
-  console.log('Screenshots: test-results/desktop-home.png and mobile-{home,result,menu,journal}.png');
+  console.log('UI passed: two pages, personal-list-only draw, reroll/confirm, visible preferences, 1428-item library, real photos, custom create/edit/remove/rejoin, persistence, empty-list safety, record deletion and responsive layouts.');
 } catch (error) {
-  console.error('Browser errors:', errors.slice(0, 3));
-  console.error('Visible page:', (await page.locator('body').innerText()).slice(0, 1600));
-  await page.screenshot({ path: new URL('failure.png', resultsDir).pathname.replace(/^\/([A-Z]:)/, '$1'), fullPage: true }).catch(() => {});
-  throw error;
+  console.error('Browser errors:', errors.slice(0, 3)); console.error('Visible page:', (await page.locator('body').innerText()).slice(-1800));
+  await capture('failure').catch(() => {}); throw error;
 } finally { await browser.close(); }

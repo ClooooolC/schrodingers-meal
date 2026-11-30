@@ -1,0 +1,388 @@
+{
+  "source": {
+    "repository": "https://github.com/Jiayu-zheng1/EveryDay_Food",
+    "commit": "c207385590c1977ac878dd449cfef5a86fad76ce",
+    "path": "public/data/meals.json",
+    "retrievedAt": "2026-11-30T07:59:27.711Z",
+    "license": "MIT"
+  },
+  "upstreamCount": 1500,
+  "importedCount": 1428,
+  "photoCount": 8,
+  "categories": [
+    {
+      "id": "rice",
+      "name": "米饭套餐",
+      "color": "#EDE9DE",
+      "emoji": "🍚",
+      "count": 46
+    },
+    {
+      "id": "noodles",
+      "name": "面条米粉",
+      "color": "#F1E5D7",
+      "emoji": "🍜",
+      "count": 100
+    },
+    {
+      "id": "pastry",
+      "name": "饺子面点",
+      "color": "#F0EBDD",
+      "emoji": "🥟",
+      "count": 53
+    },
+    {
+      "id": "meat",
+      "name": "家常荤菜",
+      "color": "#F0E3DB",
+      "emoji": "🥘",
+      "count": 434
+    },
+    {
+      "id": "vegetable",
+      "name": "蔬菜豆品",
+      "color": "#E6ECDE",
+      "emoji": "🥬",
+      "count": 228
+    },
+    {
+      "id": "seafood",
+      "name": "水产海鲜",
+      "color": "#E3EBE9",
+      "emoji": "🐟",
+      "count": 151
+    },
+    {
+      "id": "soup",
+      "name": "汤羹炖煲",
+      "color": "#EEE9DF",
+      "emoji": "🥣",
+      "count": 123
+    },
+    {
+      "id": "breakfast",
+      "name": "粥与早餐",
+      "color": "#F1EDDE",
+      "emoji": "🍳",
+      "count": 42
+    },
+    {
+      "id": "light",
+      "name": "轻食沙拉",
+      "color": "#E4EBDF",
+      "emoji": "🥗",
+      "count": 8
+    },
+    {
+      "id": "world",
+      "name": "异国料理",
+      "color": "#EBE7EF",
+      "emoji": "🍝",
+      "count": 18
+    },
+    {
+      "id": "snack",
+      "name": "风味小吃",
+      "color": "#F1E6DA",
+      "emoji": "🥪",
+      "count": 105
+    },
+    {
+      "id": "dessert",
+      "name": "烘焙甜品",
+      "color": "#F1E5E3",
+      "emoji": "🍰",
+      "count": 120
+    }
+  ],
+  "rejected": [
+    {
+      "id": "steamed-cod-nutrition",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "broccoli-shrimp-stirfry",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "kelp-wood-ear-salad",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "hong-shao-pai-gu",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "suan-xiang-pai-gu",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "bai-zhuo-xia",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "home-cooked-tofu",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "shrimp-winter-melon-soup",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "braised-green-bean-noodles",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "tomato-egg-noodle-soup",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "therapy-1",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-2",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-3",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-4",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-5",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-6",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-7",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-8",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-9",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-10",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-11",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-12",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-13",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-14",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-15",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-16",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-17",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-18",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-19",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-20",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-21",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-22",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-23",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-24",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-25",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-26",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-27",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-28",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-29",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-30",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-31",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-32",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-33",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-34",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-35",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-36",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-37",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-38",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-39",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-40",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-41",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-42",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-43",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-44",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-45",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-46",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-47",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-48",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-49",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "therapy-50",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "snack-1",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "snack-12",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "snack-16",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "snack-49",
+      "reason": "duplicate-name"
+    },
+    {
+      "id": "bulk-宋嫂鱼羹",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "bulk-文思豆腐",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "bulk-腌笃鲜",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "bulk-西瓜鸡",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "bulk-藏书羊肉",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "bulk-莼菜羹",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "bulk-鲃肺汤",
+      "reason": "excluded-therapy-category"
+    },
+    {
+      "id": "lxj-therapy-1",
+      "reason": "excluded-therapy-category"
+    }
+  ]
+}
