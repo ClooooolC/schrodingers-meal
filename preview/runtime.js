@@ -21,7 +21,6 @@ let page;
 let pendingRender = false;
 let renderCallbacks = [];
 const modules = new Map();
-modules.set('/data/catalog.json', await (await fetch('/mini/data/catalog.json')).json());
 const wx = {
   getStorageSync: key => JSON.parse(localStorage.getItem(key) || 'null'),
   setStorageSync: (key, value) => localStorage.setItem(key, JSON.stringify(value)),
@@ -53,8 +52,10 @@ function resolve(from, target) {
   for (const part of parts) { if (part === '..') result.pop(); else if (part !== '.' && part) result.push(part); }
   return '/' + result.join('/').replace(/\.js$/, '');
 }
-for (const id of ['/data/legacy-meals', '/data/meals', '/utils/meal-engine', '/utils/storage', '/pages/index/index']) {
-  const code = await (await fetch('/mini' + id + '.js')).text();
+for (const id of ['/data/catalog', '/data/legacy-meals', '/data/meals', '/utils/meal-engine', '/utils/storage', '/pages/index/index']) {
+  const response = await fetch('/mini' + id + '.js');
+  if (!response.ok) throw new Error('Cannot load module ' + id);
+  const code = await response.text();
   const module = { exports: {} };
   const registerPage = definition => {
     page = definition;

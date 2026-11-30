@@ -6,7 +6,7 @@
 
 原始 1500 条。排除 58 条食疗分类，按标准化菜名去重 14 条，得到 1428 道；所有保留条目均包含正数每份热量、参考分量和食材列表。没有执行来自上游的任何代码，只读取 JSON 数据。
 
-导入脚本是 `scripts/build-catalog.mjs`，输出 `miniprogram/data/catalog.json`。原始快照、来源提交、许可证和逐条排除原因在 `data-sources/` 中，可离线复现整理结果。
+导入脚本是 `scripts/build-catalog.mjs`，输出 `miniprogram/data/catalog.js`，通过 `module.exports` 导出数据，兼容微信小程序的 JS 模块加载。原始快照、来源提交、许可证和逐条排除原因在 `data-sources/` 中，可离线复现整理结果。网页预览加载同一 JS 模块，不再额外注入 JSON 数据。
 
 ## 分类与筛选标签
 
@@ -48,4 +48,4 @@
 
 ## 授权
 
-完整许可证与说明见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。MIT 原文随 `catalog.json` 打包，并显示于小程序的数据说明页。重新处理照片需要 Python Pillow；运行小程序无需这些开发依赖。
+完整许可证与说明见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。MIT 原文随 `catalog.js` 打包，并显示于小程序的数据说明页。重新处理照片需要 Python Pillow；运行小程序无需这些开发依赖。

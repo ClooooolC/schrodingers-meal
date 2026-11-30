@@ -1,5 +1,6 @@
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
+import catalog from '../miniprogram/data/catalog.js';
 const root = new URL('../', import.meta.url);
 const queries = [
   ['蛋炒饭', '"egg fried rice"'], ['扬州炒饭', '"Yangzhou fried rice"'], ['牛肉炒饭', '"beef fried rice"'],
@@ -8,7 +9,6 @@ const queries = [
   ['韩式拌饭', '"bibimbap"'], ['鸡蛋三明治', '"egg sandwich"'], ['虾仁炒饭', '"shrimp fried rice"'],
   ['香煎牛排配土豆', '"steak" "potatoes"'], ['金枪鱼意面', '"tuna pasta"'], ['照烧鸡腿饭', '"teriyaki chicken" "rice"']
 ];
-const catalog = JSON.parse(await readFile(new URL('miniprogram/data/catalog.json', root), 'utf8'));
 const onlyName = process.argv[2];
 const output = onlyName ? JSON.parse(await readFile(new URL('data-sources/photo-candidates-commons.json', root), 'utf8').catch(() => '[]')).filter(x => !x.names.includes(onlyName)) : [];
 const errors = [];

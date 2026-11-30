@@ -6,7 +6,7 @@ Repository: https://github.com/Jiayu-zheng1/EveryDay_Food
 Commit: c207385590c1977ac878dd449cfef5a86fad76ce
 Data: public/data/meals.json
 
-The catalog adapts names, ingredients, serving sizes and estimated energy. Records are deduplicated and recategorized. No claim of measured nutritional accuracy is made. The original MIT notice is also bundled in miniprogram/data/catalog.json and displayed in the app.
+The catalog adapts names, ingredients, serving sizes and estimated energy. Records are deduplicated and recategorized. No claim of measured nutritional accuracy is made. The original MIT notice is also bundled in miniprogram/data/catalog.js and displayed in the app.
 
 MIT License
 

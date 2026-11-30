@@ -60,7 +60,7 @@ npm run dev
 ## 开发与检查
 
 ```powershell
-npm test                 # 13 项数据、迁移、偏好、饭库和记录检查
+npm test                 # 14 项原生模块加载、数据、迁移、偏好、饭库和记录检查
 npm run test:ui          # 先 npm run dev；检查双页与完整操作流程
 npm run assets           # 从选定原图导出品牌图片，并重建图标与兼容素材
 npm run catalog:build    # 用已保存的快照重新整理基础库，离线可执行

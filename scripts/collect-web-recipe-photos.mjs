@@ -1,8 +1,8 @@
 import OpenCC from 'opencc-js';
+import catalog from '../miniprogram/data/catalog.js';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 const root = new URL('../', import.meta.url);
-const catalog = JSON.parse(await readFile(new URL('miniprogram/data/catalog.json', root), 'utf8'));
 const toTW = OpenCC.Converter({ from: 'cn', to: 'tw' });
 const toCN = OpenCC.Converter({ from: 'tw', to: 'cn' });
 const key = text => toCN(String(text)).replace(/蕃茄|西红柿/g, '番茄').replace(/鸡蛋/g, '蛋').replace(/马铃薯/g, '土豆').replace(/高丽菜/g, '包菜').replace(/鲑鱼/g, '三文鱼').replace(/鲔鱼/g, '金枪鱼').replace(/酪梨/g, '牛油果').replace(/鸡胸肉/g, '鸡胸').replace(/炊饭/g, '焖饭').replace(/水饺|饺子/g, '饺').replace(/[^\p{Script=Han}\dA-Za-z]/gu, '');

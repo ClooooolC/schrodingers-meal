@@ -1,8 +1,8 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { writeFile } from 'node:fs/promises';
+import catalog from '../miniprogram/data/catalog.js';
 const commit = '58c1b9af7900a9489c340bca39ef94a9a62314b1';
 const root = `https://raw.githubusercontent.com/Anduin2017/HowToCook/${commit}/`;
 const readme = await (await fetch(root + 'README.md', { signal: AbortSignal.timeout(25000) })).text();
-const catalog = JSON.parse(await readFile(new URL('../miniprogram/data/catalog.json', import.meta.url), 'utf8'));
 const names = new Set(catalog.meals.map(x => x.name));
 const links = [...readme.matchAll(/\[([^\]]+)\]\(([^)]+\.md)\)/g)].map(m => ({ name: m[1], file: m[2].replace(/^\.\//, '') })).filter(x => x.file.startsWith('dishes/'));
 const matching = links.filter(x => names.has(x.name));
