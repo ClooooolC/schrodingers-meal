@@ -16,7 +16,9 @@ function customMeal(raw) {
 function cleanState(value) {
   const raw = value && typeof value === 'object' && !Array.isArray(value) ? value : null;
   let customMeals = []; const seen = new Set();
-  for (const item of raw && Array.isArray(raw.customMeals) ? raw.customMeals : []) {
+  const storedCustom = raw && Array.isArray(raw.customMeals) ? raw.customMeals : [];
+  const snapshots = raw && Array.isArray(raw.selectedSnapshots) ? raw.selectedSnapshots.filter(item => item && !baseById.has(item.id) && Array.isArray(raw.selectedIds) && raw.selectedIds.includes(item.id)) : [];
+  for (const item of [...storedCustom, ...snapshots]) {
     if (!item || typeof item.id !== 'string' || typeof item.name !== 'string' || !item.name.trim() || baseById.has(item.id) || seen.has(item.id)) continue;
     seen.add(item.id); customMeals.push(customMeal(item));
   }
@@ -30,7 +32,7 @@ function cleanState(value) {
   }
   const available = new Map([...meals, ...customMeals].map(x => [x.id, x]));
   selectedIds = [...new Set(selectedIds)].filter(id => available.has(id));
-  const history = (raw && Array.isArray(raw.history) ? raw.history : []).filter(x => x && typeof x.id === 'string' && typeof x.name === 'string' && Number.isFinite(x.time)).slice(0, 100).map(item => {
+  const history = (raw && Array.isArray(raw.history) ? raw.history : []).filter(x => x && typeof x.id === 'string' && typeof x.name === 'string' && Number.isFinite(x.time)).map(item => {
     const mealId = legacyMap.get(item.mealId) || item.mealId; const matching = available.get(mealId);
     return { ...item, mealId, image: matching ? matching.image : item.imageKind === 'photo' && typeof item.image === 'string' && item.image.startsWith('/assets/') ? item.image : '/assets/bowl-muted.png', imageKind: matching ? matching.imageKind : item.imageKind === 'photo' ? 'photo' : 'placeholder', kcal: Object.prototype.hasOwnProperty.call(item, 'kcal') ? item.kcal : matching ? matching.kcal : null, servingGrams: Object.prototype.hasOwnProperty.call(item, 'servingGrams') ? item.servingGrams : matching ? matching.servingGrams : null };
   });
@@ -40,6 +42,11 @@ function cleanState(value) {
 function present(item, selectedIds) { return { ...item, categoryName: categoryFor(item.category).name, selected: selectedIds.includes(item.id), energyLabel: item.kcal ? `约 ${item.kcal} 千卡` : '热量未填写', portionLabel: item.servingGrams ? `每份 ${item.servingGrams}g` : '每份分量未填写', calorieNote: item.custom ? '用户填写' : '食谱估算' }; }
 function catalog(state) { return [...meals, ...state.customMeals].map(x => present(x, state.selectedIds)); }
 function myMeals(state) { const all = new Map([...meals, ...state.customMeals].map(x => [x.id, x])); return state.selectedIds.map(id => all.get(id)).filter(Boolean).map(x => present(x, state.selectedIds)); }
+function prepareState(state) {
+  const cleaned = cleanState(state);
+  const selectedSnapshots = myMeals(cleaned).filter(item => !item.custom).map(({ id, name, category, cuisine, tags, kcal, servingGrams, ingredients }) => ({ id, name, category, cuisine, tags, kcal, servingGrams, ingredients }));
+  return { ...cleaned, selectedSnapshots };
+}
 function filterCatalog(state, options = {}) {
   const query = String(options.search || '').trim().toLowerCase(); const list = options.scope === 'custom' ? state.customMeals : meals;
   return list.filter(x => (!options.category || options.category === 'all' || x.category === options.category) && (!query || [x.name, x.cuisine, categoryFor(x.category).name, ...x.tags, ...x.ingredients].join(' ').toLowerCase().includes(query))).sort((a, b) => Number(b.imageKind === 'photo') - Number(a.imageKind === 'photo')).map(x => present(x, state.selectedIds));
@@ -61,7 +68,7 @@ function validateMeal(form) {
   if (hasWeight && (!/^\d+$/.test(String(form.servingGrams)) || Number(form.servingGrams) <= 0 || Number(form.servingGrams) > 5000)) return { error: '分量请填写 1–5000 之间的整数（克）' };
   return { value: customMeal({ ...form, name }) };
 }
-function confirmMeal(state, meal, now = Date.now()) { return { ...state, history: [{ id: 'h' + now + '-' + Math.random().toString(36).slice(2, 8), mealId: meal.id, name: meal.name, image: meal.image, imageKind: meal.imageKind, emoji: meal.emoji, color: meal.color, kcal: meal.kcal, servingGrams: meal.servingGrams, time: now }, ...state.history].slice(0, 100) }; }
+function confirmMeal(state, meal, now = Date.now()) { return { ...state, history: [{ id: 'h' + now + '-' + Math.random().toString(36).slice(2, 8), mealId: meal.id, name: meal.name, image: meal.image, imageKind: meal.imageKind, emoji: meal.emoji, color: meal.color, kcal: meal.kcal, servingGrams: meal.servingGrams, time: now }, ...state.history] }; }
 function historyGroups(state, now = Date.now()) {
   const today = new Date(now); const start = new Date(today.getFullYear(), today.getMonth(), today.getDate()).getTime(); const groups = [];
   state.history.forEach(item => {
@@ -72,4 +79,4 @@ function historyGroups(state, now = Date.now()) {
   });
   return groups;
 }
-module.exports = { cleanState, catalog, myMeals, filterCatalog, candidates, choose, selectMeal, validateMeal, confirmMeal, historyGroups, present, allowedExclusions };
+module.exports = { cleanState, prepareState, catalog, myMeals, filterCatalog, candidates, choose, selectMeal, validateMeal, confirmMeal, historyGroups, present, allowedExclusions };

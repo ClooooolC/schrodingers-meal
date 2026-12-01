@@ -5,12 +5,13 @@ const flags = list => list.reduce((map, item) => { map[item] = true; return map;
 Page({
   data: {
     tab: 'home', activeSection: 'preferences', statusTop: 24, navHeight: 44, categories, sourceLicense: source.licenseText, baseCount: meals.length, photoCount: meals.filter(x => x.imageKind === 'photo').length, myCount: 0, availableCount: 0, myVisible: [], myLimit: 6, mySearch: '', myFilteredCount: 0,
-    opening: false, result: null, resultSaved: false, sheet: '', toast: '', preferences: { noRepeat: true, exclude: [] }, exclusions: engine.allowedExclusions, excludeFlags: {}, preferenceSummary: '不限口味',
+    opening: false, result: null, resultSaved: false, sheet: '', toast: '', storageReadOnly: false, storageMessage: '', preferences: { noRepeat: true, exclude: [] }, exclusions: engine.allowedExclusions, excludeFlags: {}, preferenceSummary: '不限口味',
     libraryScope: 'base', libraryCategory: 'all', librarySearch: '', libraryLimit: 30, libraryItems: [], libraryCount: 0, selectedBaseCount: 0, customCount: 0,
     historyGroups: [], historyCount: 0, historyLimit: 10, daysCount: 0, detail: null, detailReturn: '', form: {}, editId: '', formError: '', formTagFlags: {}, tags: ['辣', '海鲜', '肉类', '菌菇', '蛋奶', '素食', '清淡']
   },
   onLoad() {
     this._state = storage.load();
+    this.refreshStorageStatus();
     try { const info = wx.getWindowInfo(); const capsule = wx.getMenuButtonBoundingClientRect(); this.setData({ statusTop: info.statusBarHeight || 24, navHeight: capsule.height + (capsule.top - info.statusBarHeight) * 2 || 44 }); } catch (error) { /* Safe defaults. */ }
     this.refresh(); if (wx.showShareMenu) wx.showShareMenu({ menus: ['shareAppMessage', 'shareTimeline'] });
   },
@@ -23,12 +24,15 @@ Page({
     this.setData({ myCount: mine.length, availableCount: engine.candidates(this._state).pool.length, myVisible: filteredMine.slice(0, this.data.myLimit), myFilteredCount: filteredMine.length, preferences, excludeFlags: flags(preferences.exclude), preferenceSummary: preferences.exclude.length ? '不吃' + preferences.exclude.join('、') : '不限口味', libraryItems: library.slice(0, this.data.libraryLimit), libraryCount: library.length, selectedBaseCount: this._state.selectedIds.filter(x => x.startsWith('base-')).length, customCount: this._state.customMeals.length, historyGroups: engine.historyGroups({ history: this._state.history.slice(0, this.data.historyLimit) }), historyCount: this._state.history.length, daysCount: new Set(this._state.history.map(x => new Date(x.time).toDateString())).size });
   },
   commit(next) {
-    if (!storage.save(next)) return false;
+    const saved = storage.save(next); this.refreshStorageStatus();
+    if (!saved) return false;
     const choiceChanged = next.selectedIds !== this._state.selectedIds || next.preferences !== this._state.preferences || next.customMeals !== this._state.customMeals;
     this._state = next;
     if (choiceChanged) this.setData({ result: null, resultSaved: false });
     this.refresh(); return true;
   },
+  refreshStorageStatus() { const status = storage.getStatus(); this.setData({ storageReadOnly: status.readOnly, storageMessage: status.message }); },
+  retryStorage() { this._state = storage.load(); this.refreshStorageStatus(); this.refresh(); this.setData({ result: null, resultSaved: false }); },
   notify(message) { clearTimeout(this._toastTimer); this.setData({ toast: message }); this._toastTimer = setTimeout(() => this.setData({ toast: '' }), 2200); },
   switchTab(event) {
     clearTimeout(this._openingTimer); const tab = event.currentTarget.dataset.tab || 'journal'; const section = event.currentTarget.dataset.section;

@@ -22,7 +22,21 @@ async function capture(name) {
   await page.screenshot({ path: path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1')), '../test-results/', name + '.png'), fullPage: true, animations: 'disabled' });
 }
 const base = process.env.PREVIEW_URL || 'http://127.0.0.1:4173';
+async function nativeWidth(selector, expectedRpx) {
+  const bounds = await page.locator(selector).first().evaluate(el => ({ width: el.getBoundingClientRect().width, screen: document.querySelector('#app').getBoundingClientRect().width }));
+  assert.ok(Math.abs(bounds.width - expectedRpx * bounds.screen / 750) < 2, `${selector} width ${bounds.width} must follow ${expectedRpx}rpx`);
+}
 try {
+  // Reproduce the reported v2 fixed-width button failure without changing files.
+  const probe = await context.newPage(); await probe.setViewportSize({ width: 390, height: 844 });
+  await probe.route('**/mini/app.json', async route => {
+    const response = await route.fetch(); const config = await response.json();
+    await route.fulfill({ response, json: { ...config, style: 'v2' } });
+  });
+  await probe.goto(base); await probe.waitForFunction(() => window.__mealPreview?.page.data.baseCount > 1400);
+  await probe.locator('.nav-item[data-tab="journal"]').click();
+  assert.ok((await probe.locator('.toggle-switch').boundingBox()).width > 150, 'Native v2 preset must reproduce the oversized switch');
+  await probe.close();
   await page.goto(base);
   await page.waitForFunction(() => window.__mealPreview?.page.data.baseCount > 1400);
   assert.equal(await page.locator('.nav-item').count(), 2);
@@ -43,12 +57,18 @@ try {
   await page.locator('#section-preferences').waitFor();
   assert.ok(await page.locator('#section-preferences').isVisible());
   assert.ok(await page.locator('#section-library .library-entry-buttons').isVisible());
+  await nativeWidth('.toggle-switch', 92);
+  const preferencePositions = await page.locator('#section-preferences .option-chip').evaluateAll(els => els.map(el => ({ width: el.getBoundingClientRect().width, top: Math.round(el.getBoundingClientRect().top) })));
+  assert.ok(preferencePositions.every(item => item.width < 140));
+  assert.ok(new Set(preferencePositions.map(item => item.top)).size < 5, 'Preference chips must wrap instead of becoming five wide rows');
   await page.locator('#section-preferences [data-tag="辣"]').click();
   assert.deepEqual(await page.evaluate(() => window.__mealPreview.page._state.preferences.exclude), ['辣']);
   await capture('mobile-journal');
 
   await page.locator('#section-library .primary-button').click();
   await page.locator('.library-scroll .catalog-row').first().waitFor();
+  await nativeWidth('.sheet-close', 56);
+  assert.ok((await page.locator('.select-meal').first().boundingBox()).width < 100, 'Select action must not take the native 184px width');
   assert.equal(await page.locator('.catalog-row').count(), 30);
   assert.ok(await page.evaluate(() => window.__mealPreview.page.data.libraryItems.every(x => x.imageKind === 'photo')));
   const listHeight = await page.locator('.library-scroll').evaluate(el => el.clientHeight);
@@ -69,6 +89,12 @@ try {
   await page.locator('.detail-done').click(); await page.locator('.done-button').click();
 
   await page.locator('#section-library .secondary-button').click();
+  const editorBounds = await page.locator('.form-category-grid .option-chip').evaluateAll(els => els.map(el => ({ left: el.getBoundingClientRect().left, right: el.getBoundingClientRect().right, top: Math.round(el.getBoundingClientRect().top) })));
+  assert.equal(new Set(editorBounds.slice(0, 3).map(item => item.top)).size, 1);
+  assert.ok(editorBounds[0].right <= editorBounds[1].left + 1 && editorBounds[1].right <= editorBounds[2].left + 1, 'Editor category buttons must not overlap');
+  const saveWidth = await page.locator('.save-meal').evaluate(el => ({ button: el.getBoundingClientRect().width, parent: el.parentElement.getBoundingClientRect().width }));
+  assert.ok(Math.abs(saveWidth.button - saveWidth.parent) < 2, 'Save button must fill the editor');
+  await capture('mobile-editor');
   await page.locator('input[data-field="name"]').fill('自家的幸福蛋炒饭');
   await page.locator('input[data-field="kcal"]').fill('620');
   await page.locator('input[data-field="servingGrams"]').fill('400');
@@ -106,12 +132,21 @@ try {
   assert.ok((await page.locator('.license-copy').textContent()).includes('MIT License'));
   await page.locator('.about-content .primary-button').click();
   await page.locator('.nav-item[data-tab="home"]').click();
+  const primaryData = await page.evaluate(() => localStorage.getItem('schrodingers-meal-v1'));
+  await page.evaluate(() => localStorage.setItem('schrodingers-meal-v1', '{broken'));
+  await page.reload(); await page.waitForFunction(() => window.__mealPreview?.page.data.storageReadOnly);
+  await page.locator('.storage-retry').waitFor();
+  await page.locator('.nav-item[data-tab="journal"]').click(); await page.locator('#section-preferences [data-tag="辣"]').click();
+  assert.equal(await page.evaluate(() => localStorage.getItem('schrodingers-meal-v1')), '{broken', 'Read failure must not overwrite saved data');
+  await page.evaluate(value => localStorage.setItem('schrodingers-meal-v1', value), primaryData);
+  await page.locator('.storage-retry').click();
+  assert.equal(await page.evaluate(() => window.__mealPreview.page.data.storageReadOnly), false);
   for (const [width, height] of [[320,667], [375,667], [430,932], [768,1024]]) {
     await page.setViewportSize({ width, height }); await page.waitForTimeout(100);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, `Overflow at ${width}`);
   }
   assert.equal(errors.length, 0, errors.slice(0, 3).join('\n'));
-  console.log('UI passed: two pages, personal-list-only draw, reroll/confirm, visible preferences, 1428-item library, real photos, custom create/edit/remove/rejoin, persistence, empty-list safety, record deletion and responsive layouts.');
+  console.log('UI passed: native button sizing regression, non-overlapping editor, full interaction flow, persistence, read-failure write protection and responsive layouts.');
 } catch (error) {
   console.error('Browser errors:', errors.slice(0, 3)); console.error('Visible page:', (await page.locator('body').innerText()).slice(-1800));
   await capture('failure').catch(() => {}); throw error;

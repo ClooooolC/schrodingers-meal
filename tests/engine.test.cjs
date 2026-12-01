@@ -94,21 +94,22 @@ test('custom calories are optional and validated; unknown values are never inven
   assert.equal(valid.value.name, '家里的饭'); assert.equal(valid.value.kcalPer100g, 150);
 });
 
-test('history snapshots survive custom edits and reload; records are capped and grouped by actual date', () => {
+test('history snapshots survive custom edits and reload without silently dropping older records', () => {
   let state = engine.cleanState(null); const custom = { ...engine.validateMeal({ name: '私房饭', category: 'rice', kcal: '500', servingGrams: '300' }).value, id: 'custom-test' };
-  state.customMeals.push(custom); state = engine.confirmMeal(state, custom);
+  state.customMeals.push(custom); state = engine.confirmMeal(state, custom, new Date(2026, 10, 30, 11).getTime());
   state.customMeals[0] = { ...custom, name: '改名的饭', kcal: 800 };
   const loaded = engine.cleanState(JSON.parse(JSON.stringify(state)));
   assert.equal(loaded.history[0].name, '私房饭'); assert.equal(loaded.history[0].kcal, 500);
   for (let i = 0; i < 105; i++) state = engine.confirmMeal(state, meals[0], new Date(2026, 10, 30, 12, i).getTime());
-  assert.equal(state.history.length, 100); assert.equal(engine.historyGroups(state).length, 1);
+  assert.equal(state.history.length, 106); assert.equal(engine.cleanState(JSON.parse(JSON.stringify(state))).history.length, 106); assert.equal(engine.historyGroups(state).length, 1);
   const twoYears = engine.historyGroups({ history: [{ id: 'a', name: 'a', time: new Date(2026, 0, 1).getTime() }, { id: 'b', name: 'b', time: new Date(2025, 0, 1).getTime() }] });
   assert.equal(twoYears.length, 2);
 });
 
 function controller(failingSave = false) {
   let definition; let saved; const file = path.resolve(__dirname, '../miniprogram/pages/index/index.js'); const nativeRequire = request => require(path.resolve(path.dirname(file), request));
-  const sandbox = { require: nativeRequire, Page: value => { definition = value; }, wx: { getStorageSync: () => null, setStorageSync: (_key, value) => { if (failingSave) throw new Error('disk full'); saved = value; }, showToast: () => {}, pageScrollTo: () => {} }, setTimeout: () => 1, clearTimeout: () => {}, console };
+  const memory = new Map();
+  const sandbox = { require: nativeRequire, Page: value => { definition = value; }, wx: { getStorageSync: key => memory.get(key), setStorageSync: (key, value) => { if (failingSave) throw new Error('disk full'); const copy = JSON.parse(JSON.stringify(value)); memory.set(key, copy); if (key === 'schrodingers-meal-v1') saved = copy; }, showToast: () => {}, pageScrollTo: () => {} }, setTimeout: () => 1, clearTimeout: () => {}, console };
   const storageFile = path.resolve(__dirname, '../miniprogram/utils/storage.js'); const storageModule = { exports: {} };
   vm.runInNewContext(fs.readFileSync(storageFile, 'utf8'), { ...sandbox, module: storageModule, require: request => require(path.resolve(path.dirname(storageFile), request)) });
   sandbox.require = request => request.endsWith('/storage') ? storageModule.exports : nativeRequire(request);

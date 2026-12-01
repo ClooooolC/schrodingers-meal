@@ -4,13 +4,20 @@ const app = document.querySelector('#app');
 const screen = document.querySelector('#mini-screen');
 const device = document.querySelector('#device');
 const rpx = value => value.replace(/(-?[\d.]+)rpx/g, 'calc($1 * var(--rpx))');
-const resources = ['/app.wxss', '/pages/index/index.wxss', '/pages/index/index.wxml'];
-const [globalCss, pageCss, wxml] = await Promise.all(resources.map(async path => {
+const resources = ['/app.wxss', '/pages/index/index.wxss', '/pages/index/index.wxml', '/app.json'];
+const [globalCss, pageCss, wxml, configText] = await Promise.all(resources.map(async path => {
   const response = await fetch('/mini' + path);
   if (!response.ok) throw new Error('Cannot load ' + path);
   return response.text();
 }));
 const style = document.createElement('style');
+// Reproduce the native button defaults that previously escaped browser tests.
+// This remains a limited preview, not a substitute for WeChat device testing.
+const nativeButtons = 'button { display: block; margin-left: auto; margin-right: auto; }';
+const v2Buttons = JSON.parse(configText).style === 'v2' ? 'button:not([size="mini"]) { width: 184px; margin-left: auto; margin-right: auto; }' : '';
+const nativeStyle = document.createElement('style');
+nativeStyle.textContent = nativeButtons + v2Buttons;
+document.head.insertBefore(nativeStyle, document.querySelector('link[rel="stylesheet"]'));
 const cssTags = { page: '#app', view: 'div', text: 'span', image: 'img', 'scroll-view': 'div' };
 const browserCss = (globalCss + '\n' + pageCss).replace(/(^|[\s,>+~])(page|view|text|image|scroll-view)(?=[\s,.#:[>{+~])/g, (_match, prefix, tag) => prefix + cssTags[tag]);
 style.textContent = rpx(browserCss);

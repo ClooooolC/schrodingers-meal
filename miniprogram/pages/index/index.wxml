@@ -7,6 +7,10 @@
     </view>
   </view>
 
+  <view wx:if="{{storageMessage}}" class="storage-status">
+    <text>{{storageMessage}}</text>
+    <button wx:if="{{storageReadOnly}}" class="storage-retry" bindtap="retryStorage">重新读取</button>
+  </view>
   <view wx:if="{{tab === 'home'}}" class="page home-page">
     <view class="home-heading">
       <text class="main-title">今天吃什么？</text>
@@ -194,7 +198,7 @@
         <text>还没有记录，先去好好吃一顿。</text>
       </view>
       <view class="record-explanation">
-        <text>保留最近 100 餐，仅存当前设备。清理缓存或更换设备可能丢失记录。</text>
+        <text>记录持续保存在本机，不自动删除旧记录。正常版本更新会保留数据，并有本地备份；清除微信数据或更换设备无法自动恢复。</text>
       </view>
     </view>
 
@@ -352,7 +356,7 @@
         <view class="about-section">
           <text class="field-label">菜品与图片</text>
           <text>基础菜谱整理自「每日食光 EveryDay Food」（MIT 授权），保留食材、参考份量和热量字段，并按日常选菜方式重新分类。原始 1500 条，经去重和筛选后保留 {{baseCount}} 道。</text>
-          <text>已配 8 张对应菜品照片，来自 HowToCook（Unlicense）。其余使用本项目制作的分类插画，并明确标注；分类插画不代表菜品实际外观。</text>
+          <text>已为 {{photoCount}} 道菜配有对应成品照片，图片来源按菜品记录。尚无照片的条目显示中性占位，照片均随小程序本地加载。</text>
         </view>
         <view class="about-section">
           <text class="field-label">热量说明</text>
@@ -362,7 +366,7 @@
         <view class="about-section">
           <text class="field-label">吃饭记录与隐私</text>
           <text>只有点击「就吃这个」才会记一餐，随机和换一个不记录。最近 3 天不重复按过去 72 小时计算。</text>
-          <text>无需登录。饭库、偏好和最近 100 餐记录仅存当前设备，不上传服务器。清理缓存或更换设备可能丢失记录。</text>
+          <text>无需登录。饭库、偏好和吃饭记录保存在微信为当前用户和小程序隔离的本地存储中，不上传服务器。普通版本更新沿用同一个存储键，并保留本地备份；清除微信数据、卸载微信或换设备后无法自动恢复。</text>
         </view>
         <view class="about-section license-section">
           <text class="field-label">开源许可 · EveryDay Food</text>
