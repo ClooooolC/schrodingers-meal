@@ -36,9 +36,13 @@ Page({
   notify(message) { clearTimeout(this._toastTimer); this.setData({ toast: message }); this._toastTimer = setTimeout(() => this.setData({ toast: '' }), 2200); },
   switchTab(event) {
     clearTimeout(this._openingTimer); const tab = event.currentTarget.dataset.tab || 'journal'; const section = event.currentTarget.dataset.section;
-    this.setData({ tab, opening: false, sheet: '', activeSection: section || 'preferences' }); this.refresh(); this.setData({}, () => wx.pageScrollTo(section ? { selector: '#section-' + section, duration: 220 } : { scrollTop: 0, duration: 0 }));
+    this.setData({ tab, opening: false, sheet: '', activeSection: ['preferences', 'library', 'history'].includes(section) ? section : this.data.activeSection }); this.refresh(); this.setData({}, () => wx.pageScrollTo({ scrollTop: 0, duration: 0 }));
   },
-  jumpSection(event) { const section = event.currentTarget.dataset.section; this.setData({ activeSection: section }); wx.pageScrollTo({ selector: '#section-' + section, duration: 220 }); },
+  selectSection(event) {
+    const section = event.currentTarget.dataset.section;
+    if (!['preferences', 'library', 'history'].includes(section) || section === this.data.activeSection) return;
+    this.setData({ activeSection: section }, () => wx.pageScrollTo({ scrollTop: 0, duration: 0 }));
+  },
   openBox() {
     if (this.data.opening) return; const { pool } = engine.candidates(this._state);
     if (!pool.length) { this.notify(this.data.myCount ? '没有符合偏好的菜了，可调整饮食偏好' : '先把想吃的菜加入我的饭库'); return; }

@@ -26,6 +26,14 @@ async function nativeWidth(selector, expectedRpx) {
   const bounds = await page.locator(selector).first().evaluate(el => ({ width: el.getBoundingClientRect().width, screen: document.querySelector('#app').getBoundingClientRect().width }));
   assert.ok(Math.abs(bounds.width - expectedRpx * bounds.screen / 750) < 2, `${selector} width ${bounds.width} must follow ${expectedRpx}rpx`);
 }
+async function selectJournal(section) {
+  await page.locator(`.section-shortcuts [data-section="${section}"]`).click();
+  await page.locator(`#section-${section}`).waitFor();
+  assert.equal(await page.locator('.section-card').count(), 1, 'Only the selected journal module should be rendered');
+  assert.equal(await page.locator('.section-shortcuts button').count(), 3);
+  assert.equal(await page.locator('.shortcut-active').getAttribute('data-section'), section);
+  assert.equal(await page.evaluate(() => window.scrollY), 0, 'Switching modules must show their beginning');
+}
 try {
   // Reproduce the reported v2 fixed-width button failure without changing files.
   const probe = await context.newPage(); await probe.setViewportSize({ width: 390, height: 844 });
@@ -56,7 +64,8 @@ try {
   await page.locator('.nav-item[data-tab="journal"]').click();
   await page.locator('#section-preferences').waitFor();
   assert.ok(await page.locator('#section-preferences').isVisible());
-  assert.ok(await page.locator('#section-library .library-entry-buttons').isVisible());
+  assert.equal(await page.locator('.section-card').count(), 1);
+  assert.equal(await page.locator('#section-library,#section-history').count(), 0);
   await nativeWidth('.toggle-switch', 92);
   const preferencePositions = await page.locator('#section-preferences .option-chip').evaluateAll(els => els.map(el => ({ width: el.getBoundingClientRect().width, top: Math.round(el.getBoundingClientRect().top) })));
   assert.ok(preferencePositions.every(item => item.width < 140));
@@ -65,6 +74,20 @@ try {
   assert.deepEqual(await page.evaluate(() => window.__mealPreview.page._state.preferences.exclude), ['辣']);
   await capture('mobile-journal');
 
+  await selectJournal('history');
+  assert.equal(await page.locator('.history-row').count(), 1);
+  await capture('mobile-journal-history');
+  await selectJournal('library');
+  await capture('mobile-journal-library');
+  await selectJournal('preferences');
+  assert.ok(await page.locator('#section-preferences [data-tag="辣"]').evaluate(el => el.classList.contains('option-selected')), 'Preferences must survive switching modules');
+  await page.locator('.nav-item[data-tab="home"]').click();
+  await page.locator('.home-setting[data-section="library"]').click();
+  assert.equal(await page.locator('.section-card').count(), 1);
+  assert.ok(await page.locator('#section-library').isVisible(), 'Home shortcut must open the library directly');
+  await page.locator('.nav-item[data-tab="home"]').click();
+  await page.locator('.nav-item[data-tab="journal"]').click();
+  assert.ok(await page.locator('#section-library').isVisible(), 'Returning to journal must preserve the selected module');
   await page.locator('#section-library .primary-button').click();
   await page.locator('.library-scroll .catalog-row').first().waitFor();
   await nativeWidth('.sheet-close', 56);
@@ -116,7 +139,7 @@ try {
   assert.equal(await page.evaluate(() => window.__mealPreview.page.data.historyCount), 1);
 
   // A deliberately empty library must survive reload and must not draw from the foundation database.
-  await page.locator('.nav-item[data-tab="journal"]').click();
+  await page.locator('.home-setting[data-section="library"]').click();
   await page.locator('#section-library .subtle-link').click(); await page.locator('.confirm-actions button').first().click();
   assert.ok(await page.evaluate(() => window.__mealPreview.page.data.myCount > 0));
   await page.locator('#section-library .subtle-link').click(); await page.locator('.confirm-yes').click();
@@ -124,7 +147,7 @@ try {
   await page.locator('.open-button').click(); assert.equal(await page.locator('.result-card').count(), 0);
   assert.equal(await page.evaluate(() => window.__mealPreview.page.data.historyCount), 1);
 
-  await page.locator('.nav-item[data-tab="journal"]').click(); await page.locator('.history-delete').click();
+  await page.locator('.nav-item[data-tab="journal"]').click(); await selectJournal('history'); await page.locator('.history-delete').click();
   await page.locator('.confirm-actions button').first().click(); assert.equal(await page.locator('.history-row').count(), 1);
   await page.locator('.history-delete').click(); await page.locator('.confirm-yes').click();
   await page.waitForFunction(() => window.__mealPreview.page.data.historyCount === 0);
@@ -136,7 +159,9 @@ try {
   await page.evaluate(() => localStorage.setItem('schrodingers-meal-v1', '{broken'));
   await page.reload(); await page.waitForFunction(() => window.__mealPreview?.page.data.storageReadOnly);
   await page.locator('.storage-retry').waitFor();
-  await page.locator('.nav-item[data-tab="journal"]').click(); await page.locator('#section-preferences [data-tag="辣"]').click();
+  await page.locator('.home-setting[data-section="preferences"]').click();
+  assert.equal(await page.locator('.section-card').count(), 1);
+  await page.locator('#section-preferences [data-tag="辣"]').click();
   assert.equal(await page.evaluate(() => localStorage.getItem('schrodingers-meal-v1')), '{broken', 'Read failure must not overwrite saved data');
   await page.evaluate(value => localStorage.setItem('schrodingers-meal-v1', value), primaryData);
   await page.locator('.storage-retry').click();
@@ -146,7 +171,7 @@ try {
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, `Overflow at ${width}`);
   }
   assert.equal(errors.length, 0, errors.slice(0, 3).join('\n'));
-  console.log('UI passed: native button sizing regression, non-overlapping editor, full interaction flow, persistence, read-failure write protection and responsive layouts.');
+  console.log('UI passed: exclusive journal menus, direct home shortcuts, preserved module selection, native button sizing, full interaction flow, persistence and responsive layouts.');
 } catch (error) {
   console.error('Browser errors:', errors.slice(0, 3)); console.error('Visible page:', (await page.locator('body').innerText()).slice(-1800));
   await capture('failure').catch(() => {}); throw error;

@@ -103,12 +103,12 @@
     </view>
 
     <view class="section-shortcuts">
-      <button class="{{activeSection === 'preferences' ? 'shortcut-active' : ''}}" bindtap="jumpSection" data-section="preferences">饮食偏好</button>
-      <button class="{{activeSection === 'library' ? 'shortcut-active' : ''}}" bindtap="jumpSection" data-section="library">我的饭库 <text class="shortcut-count">{{myCount}}</text></button>
-      <button class="{{activeSection === 'history' ? 'shortcut-active' : ''}}" bindtap="jumpSection" data-section="history">吃饭记录 <text class="shortcut-count">{{historyCount}}</text></button>
+      <button class="{{activeSection === 'preferences' ? 'shortcut-active' : ''}}" bindtap="selectSection" data-section="preferences">饮食偏好</button>
+      <button class="{{activeSection === 'library' ? 'shortcut-active' : ''}}" bindtap="selectSection" data-section="library">我的饭库 <text class="shortcut-count">{{myCount}}</text></button>
+      <button class="{{activeSection === 'history' ? 'shortcut-active' : ''}}" bindtap="selectSection" data-section="history">吃饭记录 <text class="shortcut-count">{{historyCount}}</text></button>
     </view>
 
-    <view class="section-card" id="section-preferences">
+    <view wx:if="{{activeSection === 'preferences'}}" class="section-card" id="section-preferences">
       <view class="section-heading">
         <text class="section-title">饮食偏好</text>
         <view class="saved-badge"><view class="saved-dot"></view><text class="saved-label">自动保存</text></view>
@@ -128,7 +128,7 @@
       </view>
     </view>
 
-    <view class="section-card" id="section-library">
+    <view wx:if="{{activeSection === 'library'}}" class="section-card" id="section-library">
       <view class="section-heading">
         <view class="heading-with-count">
           <text class="section-title">我的饭库</text>
@@ -170,7 +170,7 @@
       <button wx:if="{{myFilteredCount > myVisible.length}}" class="load-more" bindtap="loadMoreMine">查看更多（共 {{myFilteredCount}} 道）⌄</button>
     </view>
 
-    <view class="section-card" id="section-history">
+    <view wx:if="{{activeSection === 'history'}}" class="section-card" id="section-history">
       <view class="section-heading">
         <view class="heading-with-count">
           <text class="section-title">吃饭记录</text>
