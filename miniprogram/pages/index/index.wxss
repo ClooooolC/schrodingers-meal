@@ -87,8 +87,7 @@
 .nav-active { background: #F5F4F0; color: #18181B; font-weight: 700; }
 
 /* Journal Page */
-.journal-header { padding-top: 8rpx; }
-.section-shortcuts { display: flex; background: #EFECE6; border-radius: 999rpx; margin: 28rpx 0 30rpx; padding: 7rpx; gap: 6rpx; }
+.section-shortcuts { display: flex; background: #EFECE6; border-radius: 999rpx; margin: 0 0 30rpx; padding: 7rpx; gap: 6rpx; }
 .section-shortcuts button { flex: 1; padding: 15rpx 8rpx; font-size: 23rpx; font-weight: 500; color: #78716C; text-align: center; border-radius: 999rpx; transition: background-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease; white-space: nowrap; }
 .section-shortcuts .shortcut-active { background: #FFFFFF; color: #18181B; font-weight: 700; box-shadow: 0 4rpx 12rpx rgba(24, 23, 20, 0.07); }
 .shortcut-count { font-size: 19rpx; padding-left: 4rpx; color: #EA580C; font-weight: 700; font-variant-numeric: tabular-nums; }

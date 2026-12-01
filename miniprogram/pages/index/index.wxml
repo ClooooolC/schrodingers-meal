@@ -97,11 +97,6 @@
   </view>
 
   <view wx:else class="page journal-page">
-    <view class="journal-header">
-      <text class="main-title">小饭记</text>
-      <text class="page-description">偏好、饭库和每一餐，都在这里。</text>
-    </view>
-
     <view class="section-shortcuts">
       <button class="{{activeSection === 'preferences' ? 'shortcut-active' : ''}}" bindtap="selectSection" data-section="preferences">饮食偏好</button>
       <button class="{{activeSection === 'library' ? 'shortcut-active' : ''}}" bindtap="selectSection" data-section="library">我的饭库 <text class="shortcut-count">{{myCount}}</text></button>
