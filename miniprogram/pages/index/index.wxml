@@ -108,9 +108,10 @@
         <text class="section-title">饮食偏好</text>
         <view class="saved-badge"><view class="saved-dot"></view><text class="saved-label">自动保存</text></view>
       </view>
-      <text class="section-description">不想吃的先排除，开盒时会自动避开。</text>
+      <text class="section-description">选择不吃的项，可多选，再点取消。</text>
       <view class="preference-options">
-        <button wx:for="{{exclusions}}" wx:key="*this" class="option-chip {{excludeFlags[item] ? 'option-selected' : ''}}" bindtap="toggleExclude" data-tag="{{item}}">不吃{{item}}<text wx:if="{{excludeFlags[item]}}" class="chip-check"> ✓</text></button>
+        <button class="option-chip {{!preferences.exclude.length ? 'option-selected' : ''}}" bindtap="clearExclusions" aria-pressed="{{!preferences.exclude.length}}">不限口味<text wx:if="{{!preferences.exclude.length}}" class="chip-check"> ✓</text></button>
+        <button wx:for="{{exclusions}}" wx:key="*this" class="option-chip {{excludeFlags[item] ? 'option-selected' : ''}}" bindtap="toggleExclude" data-tag="{{item}}" aria-pressed="{{!!excludeFlags[item]}}">不吃{{item}}<text wx:if="{{excludeFlags[item]}}" class="chip-check"> ✓</text></button>
       </view>
       <view class="preference-toggle">
         <view class="toggle-copy">

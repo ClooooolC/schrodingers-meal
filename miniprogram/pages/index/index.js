@@ -55,6 +55,10 @@ Page({
     const tag = event.currentTarget.dataset.tag; if (!engine.allowedExclusions.includes(tag)) return; const current = this._state.preferences.exclude;
     this.commit({ ...this._state, preferences: { ...this._state.preferences, exclude: current.includes(tag) ? current.filter(x => x !== tag) : [...current, tag] } });
   },
+  clearExclusions() {
+    if (!this._state.preferences.exclude.length) return;
+    this.commit({ ...this._state, preferences: { ...this._state.preferences, exclude: [] } });
+  },
   toggleNoRepeat() { this.commit({ ...this._state, preferences: { ...this._state.preferences, noRepeat: !this._state.preferences.noRepeat } }); },
   openLibrary() { this.setData({ sheet: 'library', libraryScope: 'base', libraryCategory: 'all', librarySearch: '', libraryLimit: 30 }); this.refresh(); },
   closeSheet() { this.setData({ sheet: '', formError: '' }); },

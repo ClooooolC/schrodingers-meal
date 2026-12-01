@@ -70,8 +70,21 @@ try {
   const preferencePositions = await page.locator('#section-preferences .option-chip').evaluateAll(els => els.map(el => ({ width: el.getBoundingClientRect().width, top: Math.round(el.getBoundingClientRect().top) })));
   assert.ok(preferencePositions.every(item => item.width < 140));
   assert.ok(new Set(preferencePositions.map(item => item.top)).size < 5, 'Preference chips must wrap instead of becoming five wide rows');
+  const unrestrictedButton = page.locator('#section-preferences .option-chip').filter({ hasText: '不限口味' });
+  assert.equal(await unrestrictedButton.getAttribute('aria-pressed'), 'true', 'No exclusions must have a visible selected default');
   await page.locator('#section-preferences [data-tag="辣"]').click();
   assert.deepEqual(await page.evaluate(() => window.__mealPreview.page._state.preferences.exclude), ['辣']);
+  assert.equal(await unrestrictedButton.getAttribute('aria-pressed'), 'false');
+  await page.locator('#section-preferences [data-tag="海鲜"]').click();
+  assert.deepEqual(await page.evaluate(() => window.__mealPreview.page._state.preferences.exclude), ['辣', '海鲜']);
+  await page.locator('#section-preferences [data-tag="海鲜"]').click();
+  assert.deepEqual(await page.evaluate(() => window.__mealPreview.page._state.preferences.exclude), ['辣']);
+  const noRepeatBeforeReset = await page.evaluate(() => window.__mealPreview.page._state.preferences.noRepeat);
+  await unrestrictedButton.click();
+  assert.deepEqual(await page.evaluate(() => window.__mealPreview.page._state.preferences.exclude), []);
+  assert.equal(await unrestrictedButton.getAttribute('aria-pressed'), 'true');
+  assert.equal(await page.evaluate(() => window.__mealPreview.page._state.preferences.noRepeat), noRepeatBeforeReset);
+  await page.locator('#section-preferences [data-tag="辣"]').click();
   await capture('mobile-journal');
 
   await selectJournal('history');
@@ -161,6 +174,8 @@ try {
   await page.locator('.storage-retry').waitFor();
   await page.locator('.home-setting[data-section="preferences"]').click();
   assert.equal(await page.locator('.section-card').count(), 1);
+  await page.locator('#section-preferences .option-chip').filter({ hasText: '不限口味' }).click();
+  assert.deepEqual(await page.evaluate(() => window.__mealPreview.page._state.preferences.exclude), ['辣'], 'A failed reset must keep the saved preference selected');
   await page.locator('#section-preferences [data-tag="辣"]').click();
   assert.equal(await page.evaluate(() => localStorage.getItem('schrodingers-meal-v1')), '{broken', 'Read failure must not overwrite saved data');
   await page.evaluate(value => localStorage.setItem('schrodingers-meal-v1', value), primaryData);
