@@ -50,7 +50,7 @@ Page({
     try { wx.vibrateShort({ type: 'light' }); } catch (error) { /* Optional. */ }
     this._openingTimer = setTimeout(() => this.setData({ result, resultSaved: false, opening: false }), 650);
   },
-  acceptMeal() { if (!this.data.result || this.data.resultSaved || this.data.opening) return; if (this.commit(engine.confirmMeal(this._state, this.data.result))) { this.setData({ resultSaved: true }); this.notify('这一餐已记下，开饭吧'); } },
+  acceptMeal() { if (!this.data.result || this.data.resultSaved || this.data.opening) return; if (this.commit(engine.confirmMeal(this._state, this.data.result))) this.setData({ resultSaved: true }); },
   toggleExclude(event) {
     const tag = event.currentTarget.dataset.tag; if (!engine.allowedExclusions.includes(tag)) return; const current = this._state.preferences.exclude;
     this.commit({ ...this._state, preferences: { ...this._state.preferences, exclude: current.includes(tag) ? current.filter(x => x !== tag) : [...current, tag] } });

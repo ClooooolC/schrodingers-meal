@@ -11,12 +11,7 @@
     <text>{{storageMessage}}</text>
     <button wx:if="{{storageReadOnly}}" class="storage-retry" bindtap="retryStorage">重新读取</button>
   </view>
-  <view wx:if="{{tab === 'home'}}" class="page home-page">
-    <view class="home-heading">
-      <text class="main-title">今天吃什么？</text>
-      <text class="page-description">打开饭盒，就有答案。</text>
-    </view>
-
+  <view wx:if="{{tab === 'home'}}" class="page home-page" style="min-height: calc(100vh - {{statusTop + navHeight}}px);">
     <view wx:if="{{!result}}" class="home-stage {{opening ? 'is-opening' : ''}}">
       <image class="mascot" src="/assets/fanfan.jpg" mode="aspectFit" />
     </view>
@@ -24,55 +19,46 @@
     <view wx:else class="result-card">
       <view class="result-picture {{result.imageKind === 'placeholder' ? 'is-placeholder-stage' : ''}}" style="background: {{result.color}};">
         <view wx:if="{{result.imageKind !== 'photo'}}" class="picture-glow"></view>
-        <image class="result-image {{result.imageKind === 'placeholder' ? 'is-placeholder-icon' : ''}}" src="{{result.image}}" mode="{{result.imageKind === 'photo' ? 'aspectFill' : 'aspectFit'}}" />
+        <image class="result-image {{result.imageKind === 'placeholder' ? 'is-placeholder-icon' : ''}}" src="{{result.image}}" mode="aspectFit" />
         <text wx:if="{{result.imageKind !== 'photo'}}" class="image-caption">{{result.imageKind === 'placeholder' ? '暂无实拍' : '分类插画'}}</text>
       </view>
       <view class="result-copy">
-        <view class="result-top-row">
-          <text class="result-overline">今天就吃</text>
-          <text class="result-category-pill">{{result.categoryName}}</text>
-        </view>
         <text class="result-name">{{result.name}}</text>
         <view class="result-energy">
           <text class="energy-value">{{result.energyLabel}}</text>
           <text class="portion-pill">{{result.portionLabel}}</text>
         </view>
         <view class="result-bottom">
-          <text class="muted">{{result.calorieNote}} · {{result.categoryName}}</text>
-          <button class="text-link detail-trigger" bindtap="openDetails" data-id="{{result.id}}">菜品详情 →</button>
+          <text class="muted">{{result.categoryName}}</text>
+          <button class="text-link detail-trigger" bindtap="openDetails" data-id="{{result.id}}">详情 →</button>
         </view>
       </view>
     </view>
 
-    <view class="home-pool">
-      <view class="pool-line">
-        <text>从我的 <text class="emphasis">{{myCount}}</text> 道菜里，选一份喜欢的</text>
-      </view>
+    <view wx:if="{{!result}}" class="home-pool">
       <view class="pool-pill">
         <view class="pool-dot {{availableCount ? 'pool-dot-ready' : 'pool-dot-empty'}}"></view>
-        <text class="pool-status">{{opening ? '正在开盒…' : availableCount + ' 道符合当前偏好'}}</text>
+        <text class="pool-status">{{availableCount ? availableCount + ' 道可选' : myCount ? '暂无可选，试试调整偏好' : '先添加喜欢的菜'}}</text>
       </view>
     </view>
 
     <view wx:if="{{!result}}" class="home-actions">
       <button class="primary-button open-button" bindtap="openBox" disabled="{{opening}}">
         <image class="button-icon" src="/assets/box-light.png" />
-        <text>{{opening ? '正在打开饭盒…' : '开个饭盒，决定吃啥'}}</text>
+        <text>{{opening ? '开盒中…' : '开个饭盒'}}</text>
       </button>
     </view>
 
     <view wx:else class="result-actions">
       <button class="primary-button accept-button {{resultSaved ? 'is-saved' : ''}}" bindtap="acceptMeal" disabled="{{resultSaved || opening}}">
         <image wx:if="{{resultSaved}}" class="icon-small" src="/assets/check-light.png" />
-        <text>{{resultSaved ? '已记下，开饭吧' : '就吃这个'}}</text>
+        <text>{{resultSaved ? '已记录' : '就吃这个'}}</text>
       </button>
       <button class="secondary-button reroll-button" bindtap="openBox" disabled="{{opening}}">
         <image class="icon-small" src="/assets/refresh.png" />
         <text>{{opening ? '开盒中…' : '换一个'}}</text>
       </button>
     </view>
-
-    <text class="home-record-note">{{resultSaved ? '这一餐已保存到小饭记' : '选好后再确认，才会记入吃饭记录'}}</text>
 
     <view class="home-settings">
       <button class="home-setting" bindtap="switchTab" data-tab="journal" data-section="preferences">
@@ -87,13 +73,13 @@
         <view class="setting-badge"><image class="icon-small" src="/assets/bowl.png" /></view>
         <view class="setting-copy">
           <text class="setting-title">我的饭库</text>
-          <text class="setting-note">{{myCount}} 道菜 · 去管理</text>
+          <text class="setting-note">{{myCount}} 道菜</text>
         </view>
         <text class="chevron">›</text>
       </button>
     </view>
 
-    <button wx:if="{{resultSaved}}" class="journal-link" bindtap="switchTab" data-tab="journal" data-section="history">查看这一餐的记录 →</button>
+    <button wx:if="{{resultSaved}}" class="journal-link" bindtap="switchTab" data-tab="journal" data-section="history">查看记录 →</button>
   </view>
 
   <view wx:else class="page journal-page">

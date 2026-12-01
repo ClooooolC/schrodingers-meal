@@ -54,6 +54,17 @@ try {
   await page.setViewportSize({ width: 390, height: 844 }); await capture('mobile-home');
 
   await page.locator('.open-button').click(); await page.locator('.result-name').waitFor();
+  for (const [width, height] of [[320, 667], [390, 844], [430, 932]]) {
+    await page.setViewportSize({ width, height });
+    const photo = await page.locator('.result-picture').boundingBox();
+    assert.ok(Math.abs(photo.width - photo.height) < 1, 'Result photo must stay square at every mobile width');
+    assert.ok(photo.width < 120, 'Small catalog photos must not be enlarged into banners');
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, `Result overflows at ${width}`);
+    const settings = await page.locator('.home-settings').boundingBox();
+    const navigation = await page.locator('.bottom-nav').boundingBox();
+    assert.ok(settings.y + settings.height <= navigation.y, 'Result actions and settings must stay above bottom navigation');
+  }
+  await page.setViewportSize({ width: 390, height: 844 });
   assert.equal(await page.evaluate(() => window.__mealPreview.page.data.historyCount), 0);
   const firstName = await page.locator('.result-name').textContent();
   await page.locator('.reroll-button').click();
@@ -61,7 +72,10 @@ try {
   assert.equal(await page.evaluate(() => window.__mealPreview.page.data.historyCount), 0);
   await capture('mobile-result');
   await page.locator('.accept-button').click(); await page.waitForFunction(() => window.__mealPreview.page.data.historyCount === 1);
-  await page.locator('.nav-item[data-tab="journal"]').click();
+  await capture('mobile-result-saved');
+  await page.locator('.journal-link').click();
+  await page.locator('#section-history .history-row').waitFor();
+  await selectJournal('preferences');
   await page.locator('#section-preferences').waitFor();
   assert.ok(await page.locator('#section-preferences').isVisible());
   assert.equal(await page.locator('.section-card').count(), 1);
